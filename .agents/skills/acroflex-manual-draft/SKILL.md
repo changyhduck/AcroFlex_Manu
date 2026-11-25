@@ -1,4 +1,5 @@
 ---
+
 name: acroflex-manual-draft
 description: 依 AcroFlex 章節的 index.md 與 assets 圖片建立或更新 content.md 專業使用手冊草稿。適用於綱要轉正式說明、截圖欄位解說與操作流程撰寫，輸出可供後續網頁製作的 Markdown。
 ---

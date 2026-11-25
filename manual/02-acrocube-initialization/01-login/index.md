@@ -23,7 +23,7 @@ AcroCube的出廠預設IP是192.168.1.88，所以請用https://192.168.1.88登�
 
 AcroCube管理介面稱為AcroCube Client，它的管理帳號是"admin"。
 
-AcroCube的出廠預設密碼為"000000"
+請由系統管理員安全提供 AcroCube 登入密碼；首次登入後，應依組織密碼政策設定新密碼。
 
 ## 操作綱要
 

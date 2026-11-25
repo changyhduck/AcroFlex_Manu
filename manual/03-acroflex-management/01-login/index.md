@@ -16,7 +16,7 @@ status: outline
 1. 若使用者和AcroVMS的IP在同一個防火牆的同一個網段之中，請使用建立AcroFlex系統時的AcroVMS IP位址來連接AcroClient Client。例如：https://192.168.95.108 (內部私有IP位址)。
 2. 若使用者和AcroVMS的IP在不在同一個防火牆的同一個網段之中或使用者從網際網路登入AcroFlex Client，請使用AcroVMS 的外部IP位址來連接AcroFlex Client。例如：https://59.130.154.11 (公有IP位址)。
 3. 登入帳號：預設為admin
-4. 登入密碼：預設為000000。第一次登入後，建議修改admin密碼。
+4. 登入密碼：由系統管理員安全提供。第一次登入後，應依組織密碼政策設定新密碼。
 
 ## 操作綱要
 
