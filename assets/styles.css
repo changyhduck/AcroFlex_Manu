@@ -95,7 +95,11 @@ p { margin: 0 0 16px; }
 .hardware-figures .figure-card img { height: auto; max-height: 330px; padding: 12px; }
 .figure-card figcaption { padding: 11px 13px; color: #53677a; font-size: .86rem; }
 .manual-screenshot { max-width: 1120px; margin: 18px 0 30px; }
+.manual-screenshot a { display: block; cursor: zoom-in; }
 .manual-screenshot img { height: auto; max-height: none; padding: 0; }
+.manual-screenshot figcaption::after { content: "　點圖可檢視原尺寸"; color: #175e98; }
+.architecture-figure { max-width: 1120px; margin: 18px 0 30px; }
+.architecture-figure img { height: auto; max-height: none; padding: 12px; }
 .fault-tolerant-host-screenshot img { width: auto; max-width: 100%; height: auto; max-height: none; margin-inline: auto; object-fit: initial; }
 .table-scroll { max-width: 100%; overflow-x: auto; }
 .table-scroll .feature-table { min-width: 100%; }
@@ -171,7 +175,7 @@ p { margin: 0 0 16px; }
 
 @media (max-width: 760px) {
   .app-shell { display: block; }
-  .sidebar { position: relative; height: auto; min-height: 0; padding: 18px 16px; overflow: visible; }
+  .sidebar { position: relative; height: 42vh; max-height: 380px; min-height: 0; padding: 18px 16px; overflow-y: auto; overscroll-behavior: contain; }
   .brand { margin-bottom: 18px; }
   .chapter-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 4px; }
   .chapter-group { min-width: 0; }
@@ -182,3 +186,5 @@ p { margin: 0 0 16px; }
   .content { padding: 38px 22px 54px; }
   .feature-table th, .feature-table td { padding: 11px; }
 }
+
+.firmware-update-screen > a { display: block; cursor: zoom-in; }

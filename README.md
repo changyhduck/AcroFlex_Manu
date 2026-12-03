@@ -96,6 +96,8 @@ AcroFlex 超融合系統使用手冊
 
 撰寫文件時，請先在 [`manual`](manual/) 對應章節的 `index.md` 補上內容綱要。產品圖片放在該章節的 `assets/images/`，操作截圖放在 `assets/screenshots/`；綱要完成後，我會依據內容與素材產出對應的使用手冊網頁。完整流程請見 [manual/README.md](manual/README.md)。
 
+操作截圖須來自實際執行的產品介面，禁止使用 mock 產生的畫面。詳見[手冊素材規範](manual/README.md#素材規範)。
+
 ## 後續工作
 
 1. 確認手冊網站使用的技術與文件框架。
