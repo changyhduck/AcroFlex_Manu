@@ -98,6 +98,8 @@ p { margin: 0 0 16px; }
 .manual-screenshot a { display: block; cursor: zoom-in; }
 .manual-screenshot img { height: auto; max-height: none; padding: 0; }
 .manual-screenshot figcaption::after { content: "　點圖可檢視原尺寸"; color: #175e98; }
+.compact-screenshot { max-width: 700px; }
+.compact-screenshot img { width: auto; max-width: 100%; margin-inline: auto; }
 .architecture-figure { max-width: 1120px; margin: 18px 0 30px; }
 .architecture-figure img { height: auto; max-height: none; padding: 12px; }
 .fault-tolerant-host-screenshot img { width: auto; max-width: 100%; height: auto; max-height: none; margin-inline: auto; object-fit: initial; }
