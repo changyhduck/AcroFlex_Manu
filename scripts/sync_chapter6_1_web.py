@@ -15,13 +15,13 @@ END = "  // END generated chapter 6.1\n"
 PARENT_OLD = (
     '  { id: "6", number: "6.", title: "雲主機和雲桌面備份", level: 1, '
     'keywords: "備份 快照 雲主機 使用者磁碟 雲桌面 VM VDI", '
-    'lead: "本章規劃雲主機與使用者磁碟的快照及復原流程。", '
+    'lead: "本章規劃雲主機與使用者磁碟的快照及還原流程。", '
     'body: `<div class="empty-state">內容準備中。</div>` },'
 )
 PARENT_NEW = (
     '  { id: "6", number: "6.", title: "雲主機和雲桌面備份", level: 1, '
     'keywords: "備份 快照 雲主機 使用者磁碟 雲桌面 VM VDI", '
-    'lead: "說明雲主機與使用者磁碟的快照及復原流程。", '
+    'lead: "說明雲主機與使用者磁碟的快照及還原流程。", '
     'body: `<h2>雲主機快照</h2><p>先認識雲主機快照的模式、管理入口與快照層欄位。</p>'
     '<ul><li><a href="#6.1">6.1 雲主機快照說明</a></li></ul>` },'
 )
@@ -50,7 +50,7 @@ def chapter() -> str:
             "現場畫面可確認「永久保留」與到期時間兩種列表顯示，但本次沒有等待快照到期，"
             "**自動移除的實際時點與處理結果仍待驗證**。",
             "列表可顯示「永久保留」或到期時間。設定期限前，請確認快照保留政策；"
-            "到期後可能自動移除，操作時應預留所需的復原點。",
+            "到期後可能自動移除，操作時應預留所需的還原點。",
         ),
         (
             "](../../05-vm-vdi-management/22-set-snapshot-mode/content.md)",
@@ -84,7 +84,7 @@ def chapter() -> str:
     return (
         "  {\n"
         f'    id: "{number}", number: "{number}.", title: {json.dumps(title, ensure_ascii=False)}, level: 2,\n'
-        '    keywords: "雲主機 快照 快照層 僅磁碟 完整系統 DiskOnly 保留期限 描述 復原 6.1",\n'
+        '    keywords: "雲主機 快照 快照層 僅磁碟 完整系統 DiskOnly 保留期限 描述 還原 6.1",\n'
         '    lead: "辨識雲主機快照模式、摘要入口與快照層列表，確認保留期限及描述欄位。",\n'
         f"    body: {json.dumps(body, ensure_ascii=False)},\n"
         "  },\n"

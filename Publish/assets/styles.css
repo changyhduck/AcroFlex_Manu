@@ -114,6 +114,10 @@ p { margin: 0 0 16px; }
 .feature-table th { color: #274c6e; font-size: .9rem; background: #eff6fc; }
 .feature-table th:first-child, .feature-table td:first-child { width: 29%; font-weight: 700; }
 .table-scroll .feature-table.hardware-table-wide { min-width: 38rem; }
+.table-scroll .feature-table.bitmap-catalog { min-width: max(100%, 48rem); }
+.feature-table.bitmap-catalog tr > :first-child { width: 4rem; }
+.feature-table.bitmap-catalog tr > :nth-child(2),
+.feature-table.bitmap-catalog tr > :nth-child(3) { white-space: nowrap; }
 .feature-table.hardware-table-wide th:first-child { width: auto; white-space: nowrap; }
 .hardware-model-comparison tr > :nth-child(-n + 4) { white-space: nowrap; }
 .feature-table tr:last-child td { border-bottom: 0; }
