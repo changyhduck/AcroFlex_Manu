@@ -22,11 +22,11 @@ AcroFlex 系統管理員，以及負責網路、告警、監控與授權的維�
 - [8.1 AcroGateway說明](01-acrogateway-overview/index.md)
 - [8.2 AcroGateway列表說明](02-acrogateway-list/index.md)
 - [8.3 新增一台AcroGateway(閘道)](03-create-acrogateway/index.md)
-- [8.4 修改閘道IP設定](04-edit-acrogateway-ip/index.md)
-- [8.5 修改DHCP 設定](05-edit-acrogateway-dhcp/index.md)
-- [8.6 修改轉送埠號設定](06-edit-acrogateway-port-forwarding/index.md)
-- [8.7 修改AcroGateway的資源](07-edit-acrogateway-resources/index.md)
-- [8.8 啟動一台AcroGateway](08-start-acrogateway/index.md)
+- [8.4 啟動一台AcroGateway](04-start-acrogateway/index.md)
+- [8.5 修改閘道IP設定](05-edit-acrogateway-ip/index.md)
+- [8.6 修改DHCP 設定](06-edit-acrogateway-dhcp/index.md)
+- [8.7 修改轉送埠號設定](07-edit-acrogateway-port-forwarding/index.md)
+- [8.8 修改AcroGateway的資源](08-edit-acrogateway-resources/index.md)
 - [8.9 關閉一台AcroGateway](09-shut-down-acrogateway/index.md)
 - [8.10 強制關閉一台AcroGateway](10-force-shut-down-acrogateway/index.md)
 - [8.11 刪除一台AcroGateway](11-delete-acrogateway/index.md)
@@ -61,10 +61,12 @@ AcroFlex 系統管理員，以及負責網路、告警、監控與授權的維�
 
 ## 操作流程
 
-先讀 8.1–8.2 辨識 AcroGateway 及列表，依 8.3–8.6 建立閘道與設定 IP、DHCP 和轉送埠號，再由 8.7–8.11 查閱資源、電源與刪除操作。電子郵件通知見 8.12–8.16；蜂鳴器與 Syslog 見 8.17–8.20；SNMP 查詢與 Trap 通知見 8.21–8.24；授權與用戶端版本見 8.25–8.27。
+先讀 8.1–8.2 認識 AcroGateway 和列表。依 8.3 建立閘道，接著依 8.4 開機。確認主機已開機且服務就緒後，再依 8.5–8.7 設定 IP、DHCP 和轉送埠號。若需依 8.8 修改運算資源，先安排正常關機，修改後再開機查核。關機、強制關機及刪除見 8.9–8.11。
+
+電子郵件通知見 8.12–8.16。蜂鳴器與 Syslog 見 8.17–8.20。SNMP 查詢與 Trap 通知見 8.21–8.24。授權與用戶端版本見 8.25–8.27。
 
 ## 注意事項與限制
 
-- 8.4–8.6 的位址、遮罩、埠號及範圍是規劃稿指定的範例。實際環境應先核對交換機、位址配置與現有連線。
+- 8.5–8.7 的位址、遮罩、埠號及範圍是規劃稿指定的範例。實際環境應先核對交換機、位址配置與現有連線。
 - 介面欄位、預設值、狀態與設定生效時點依各節的待確認事項實機核對。
 - 通知、監控及授權畫面使用測試資料，憑證及授權金鑰的素材按各節規劃準備。

@@ -29,8 +29,8 @@ AcroFlex 管理員與負責備份及還原的維運人員。
 ## 注意事項與待確認事項
 
 - 以連線狀態或系統回應確認是否已連接，若需查核讀寫能力，應依後續備份工作結果判讀。
-- 實際支援的分享協定、帳號權限及欄位格式待實機核對。截圖不顯示明文密碼。
+- 已核對 Samba 表單與分享路徑格式。實際讀寫權限應依備份工作查核。表單截圖使用遮蔽的示意密碼。
 
 ## 素材規劃
 
-- 待擷取NAS 連線表單、連線結果與可用空間畫面。
+- 已擷取 [填妥資料的 NAS 連線表單](assets/screenshots/6.25-nas-connection-input.png)、[先前已套用的 Samba 設定](assets/screenshots/6.25-01-nas-configured.jpg) 與 [容量及既有備份紀錄](assets/screenshots/6.25-02-existing-backup.png)。

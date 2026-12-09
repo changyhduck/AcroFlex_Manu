@@ -88,6 +88,8 @@ p { margin: 0 0 16px; }
 .callout strong { color: #13588f; }
 .content ol, .content ul { padding-left: 1.4rem; }
 .content li { margin: 7px 0; }
+.content .chapter-directory { padding-left: 0; list-style: none; }
+.chapter-directory a { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .42em; width: fit-content; max-width: 100%; }
 .image-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 22px; }
 .hardware-figures { display: grid; gap: 18px; margin: 22px 0 32px; }
 .figure-card { margin: 0; overflow: hidden; background: var(--white); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 3px 14px rgb(31 53 72 / .06); }
@@ -98,6 +100,8 @@ p { margin: 0 0 16px; }
 .manual-screenshot a { display: block; cursor: zoom-in; }
 .manual-screenshot img { height: auto; max-height: none; padding: 0; }
 .manual-screenshot figcaption::after { content: "　點圖可檢視原尺寸"; color: #175e98; }
+.deep-maintenance-screen { width: fit-content; }
+.deep-maintenance-screen img { width: auto; max-width: 100%; }
 .compact-screenshot { max-width: 700px; }
 .compact-screenshot img { width: auto; max-width: 100%; margin-inline: auto; }
 .architecture-figure { max-width: 1120px; margin: 18px 0 30px; }

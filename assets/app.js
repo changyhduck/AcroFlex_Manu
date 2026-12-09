@@ -3,7 +3,10 @@ const chapters = [
     id: "1", number: "1.", title: "AcroCube 超融合主機說明", level: 1,
     keywords: "AcroCube 硬體 伺服器 超融合主機",
     lead: "認識 AcroCube 超融合主機的定位、型號與硬體組成。",
-    body: `<p>AcroCube 是 AcroRed 公司超融合主機硬體（伺服器）的英文名稱。AcroFlex 系統可由一台或多台 AcroCube 主機建立。</p><div class="callout"><strong>名詞提示：</strong>描述單一實體伺服器時使用「AcroCube」；描述由主機組成的超融合環境時使用「AcroFlex」。</div>`
+    body: `<p>AcroCube 是 AcroRed 公司超融合主機硬體（伺服器）的英文名稱。AcroFlex 系統可由一台或多台 AcroCube 主機建立。</p><div class="callout"><strong>名詞提示：</strong>描述單一實體伺服器時使用「AcroCube」；描述由主機組成的超融合環境時使用「AcroFlex」。</div>
+<h2>章節導覽</h2>
+<h3>主機型號與硬體配置</h3><p>依主機型號查閱硬體規格、前後面板、磁碟槽位及供電配置，供辨識設備和規劃安裝時參考。</p>
+<ul class="chapter-directory" data-start="1"></ul>`
   },
   {
     id: "1.1", number: "1.1.", title: "AHC-F3000 超融合主機", level: 2,
@@ -25,7 +28,20 @@ const chapters = [
     lead: "認識 AHC-F2000 的外觀、快取模組、混合式儲存架構、PCIe 網路擴充，以及基本安裝與供電注意事項。",
     body: `<p>AHC-F2000 是 AcroCube 系列的 2U 機架式超融合主機。它與 AHC-F3000 的主要差異在於 AHC-F2000 安裝磁碟陣列快取模組，因此通常用於 HDD + SSD Cache 的混合式儲存架構；AHC-F3000 則不具備此快取模組。其他硬體組態，例如磁碟槽位與 PCIe 網路擴充卡，則依採購規格而異。</p><div class="callout"><strong>重要：</strong>快取模組是混合式儲存架構的一部分。更換、拔除或維護資料磁碟與快取模組前，必須先依 AcroFlex 儲存維護程序確認影響範圍，切勿只依前面板燈號直接操作。</div><h2>AHC-F2000 與 AHC-F3000 的主要差異</h2><table class="feature-table"><thead><tr><th scope="col">項目</th><th scope="col">AHC-F2000</th><th scope="col">AHC-F3000</th></tr></thead><tbody><tr><td>機箱規格</td><td>2U AcroCube 超融合主機。</td><td>2U AcroCube 超融合主機。</td></tr><tr><td>磁碟陣列快取模組</td><td>配置快取模組，可用於 HDD + SSD Cache 的混合式儲存架構。</td><td>不配置磁碟陣列快取模組。</td></tr><tr><td>儲存維護重點</td><td>除資料磁碟外，尚須依程序管理與維護快取模組。</td><td>依資料磁碟組態與維護程序處理。</td></tr></tbody></table><div class="callout"><strong>提醒：</strong>上表僅說明本章綱要定義的主要差異。實際磁碟、快取模組、處理器、記憶體、電源與網路組態，仍應以採購規格、主機標籤及出貨文件為準。</div><h2>主機外觀</h2><p>AHC-F2000 的前面板提供資料磁碟槽、系統控制與狀態區、前置維護介面及機架把手。依訂購組態，可採用 3.5 吋 12-bay、2.5 吋 24-bay 或 2.5 吋 16-bay 的磁碟槽配置；下列圖片展示 12-bay 與 24-bay 前面板範例。</p><div class="hardware-figures"><figure class="figure-card"><img src="manual/01-acrocube-overview/02-ahc-f2000/assets/images/AHC-F2000-12b-front.png" alt="AHC-F2000 12-bay 前面板"><figcaption>圖 1.2-1　AHC-F2000 12-bay 前面板。</figcaption></figure><figure class="figure-card"><img src="manual/01-acrocube-overview/02-ahc-f2000/assets/images/AHC-F2000-24b-front.png" alt="AHC-F2000 24-bay 前面板"><figcaption>圖 1.2-2　AHC-F2000 24-bay 前面板。</figcaption></figure></div><p>後面板配置備援電源供應器、散熱模組、I/O／管理連接埠及 PCIe 擴充卡插槽。實際可見的網路連接埠與快取模組配置會隨已安裝硬體而不同。</p><div class="hardware-figures"><figure class="figure-card"><img src="manual/01-acrocube-overview/02-ahc-f2000/assets/images/AHC-F2000-Back.png" alt="AHC-F2000 後面板"><figcaption>圖 1.2-3　AHC-F2000 後面板。</figcaption></figure></div><h2>主機組態重點</h2><table class="feature-table"><thead><tr><th scope="col">項目</th><th scope="col">說明</th></tr></thead><tbody><tr><td>機箱規格</td><td>2U 機架式 AcroCube 超融合主機。</td></tr><tr><td>磁碟陣列快取模組</td><td>配置快取模組，通常搭配資料磁碟建立 HDD + SSD Cache 的混合式儲存架構。實際數量、容量與介面依出貨組態而異。</td></tr><tr><td>磁碟槽位變體</td><td>可依組態提供 3.5 吋 12-bay、2.5 吋 24-bay 或 2.5 吋 16-bay 的配置。</td></tr><tr><td>PCIe 擴充</td><td>可利用 PCIe 擴充槽安裝多張網路卡，實際數量受主機出貨組態與擴充卡規格影響。</td></tr><tr><td>網路介面選項</td><td>可採用 1Gbps RJ45、10Gbps RJ45、10Gbps SFP+ 光纖、25Gbps SFP28 光纖或 100Gbps QSFP28 光纖等網路卡。</td></tr></tbody></table><h2>前面板功能</h2><table class="feature-table"><thead><tr><th scope="col">區域</th><th scope="col">功能說明</th></tr></thead><tbody><tr><td>資料磁碟槽</td><td>安裝混合式儲存架構中的資料磁碟。各槽位指示燈可協助辨識活動與異常狀態，但不應單獨作為拔除或更換磁碟的依據。</td></tr><tr><td>系統控制與狀態區</td><td>提供電源控制、系統識別及狀態指示功能；實際燈號定義請以機身標示與出貨文件為準。</td></tr><tr><td>前置維護介面</td><td>提供現場維護時使用的 USB 與影像服務介面。正常運作期間不建議插拔非必要設備。</td></tr><tr><td>機架把手</td><td>用於主機安裝、抽拉與固定。抽拉或搬運時，須確認滑軌已正確安裝並由足夠人力支撐設備重量。</td></tr></tbody></table><h2>快取模組與混合式儲存架構</h2><p>AHC-F2000 的磁碟陣列快取模組可與 HDD 資料磁碟搭配使用，形成 HDD + SSD Cache 的混合式儲存架構。快取模組用於協助提升儲存存取效能；實際快取行為、快取磁碟規格與 RAID／儲存設定，應依 AcroFlex 系統設定及出貨規格確認。</p><p>在維護快取模組前，請先確認：</p><ol><li>已在 AcroFlex 管理介面辨識正確的故障元件與實體插槽。</li><li>已確認相關儲存服務、RAID 與工作負載的影響範圍。</li><li>已依原廠建議與維護程序完成必要的保護、備份或服務處理。</li><li>未將快取模組誤認為一般未使用的資料磁碟。</li></ol><h2>後面板與網路擴充</h2><table class="feature-table"><thead><tr><th scope="col">區域</th><th scope="col">功能說明</th></tr></thead><tbody><tr><td>備援電源供應器</td><td>後面板配置兩組電源供應器，提供備援電力。兩組電源應分別連接至不同的電源迴路或 UPS。</td></tr><tr><td>散熱模組</td><td>負責主機排風與溫度控制。應保持進、出風口暢通，不要遮擋或在未關機狀態下任意拆卸散熱元件。</td></tr><tr><td>I/O 與管理連接埠</td><td>提供管理、網路及維護用連接埠。接線前應依機身標籤、實際網路卡與網路規劃確認用途。</td></tr><tr><td>PCIe 擴充卡插槽</td><td>可安裝多張網路介面卡，提供不同速率與介面的網路連線。新增或更換擴充卡前，應確認相容性與維護安排。</td></tr></tbody></table><h2>安裝與接線建議</h2><ol><li>將主機固定於合適的機架與滑軌後，再進行資料磁碟、快取模組、電源與網路接線確認。</li><li>依實際網路卡與網路規劃，標示管理、儲存、叢集及其他用途的網路纜線，避免誤接。</li><li>兩組電源供應器應分接至獨立且具保護機制的 UPS、PDU 或供電迴路，使任一路電力異常時，另一路仍可供電。</li><li>初次開機前，確認資料磁碟、快取模組、電源模組、網路線與其他可插拔元件均已牢靠裝妥。</li></ol><h2>注意事項</h2><ul><li>快取模組為混合式儲存架構的一部分，未依程序拔除或更換可能影響資料與服務可用性。</li><li>不要僅依前面板燈號判斷要處理的磁碟或快取模組；應先在管理介面核對元件、插槽與狀態。</li><li>網路介面類型與速率依出貨組態不同；不要假設所有機器均配置相同的網路卡。</li><li>兩組電源不應共用同一斷路器、同一 UPS 或單一 PDU 上游電源，以維持備援效果。</li><li>實際支援的元件、快取組態、插槽與相容性，應以採購規格、出貨文件及 AcroRed 原廠建議為準。</li></ul>`
   },
-  { id: "2", number: "2.", title: "AcroCube 超融合主機初始化", level: 1, keywords: "初始化 設定 部署 AcroCube", lead: "本章將說明 AcroCube 主機的初始部署與必要設定。", body: `<div class="empty-state">內容準備中。提供初始化流程截圖與操作步驟後，即可在此建立完整說明。</div>` },
+  { id: "2", number: "2.", title: "AcroCube 超融合主機初始化", level: 1, keywords: "初始化 設定 部署 AcroCube", lead: "本章將說明 AcroCube 主機的初始部署與必要設定。", body: `<p>本章依序介紹 AcroCube 主機的登入、網路、磁碟陣列、叢集、快取與系統設定，並說明如何登出、關機及重新啟動。</p>
+<h2>章節導覽</h2>
+<h3>登入與系統資訊</h3><p>登入 AcroCube 管理頁面，辨識管理介面的功能與主機資訊。</p>
+<ul class="chapter-directory" data-start="1"></ul>
+<h3>網路、儲存與叢集建置</h3><p>設定主機網路，依部署需求建立磁碟陣列與叢集，並查閱快取設定。</p>
+<ul class="chapter-directory" data-start="3"></ul>
+<h3>主機設定與服務</h3><p>校對系統時間，管理密碼和主機名稱，並設定 SAMBA、SSH、蜂鳴器及管理介面埠號。</p>
+<ul class="chapter-directory" data-start="7"></ul>
+<h3>韌體與主機維護</h3><p>查閱韌體更新方式，以及將主機強制切換為主要主機、一般模式或維護模式和移除主機雲設定的流程。</p>
+<ul class="chapter-directory" data-start="14"></ul>
+<h3>磁碟定位與監控</h3><p>定位實體磁碟，管理磁碟監控，並設定磁碟機的最大佇列數量。</p>
+<ul class="chapter-directory" data-start="19"></ul>
+<h3>登出與電源操作</h3><p>結束管理連線，或依維護需求關閉與重新啟動 AcroCube 主機。</p>
+<ul class="chapter-directory" data-start="22"></ul>` },
   {
     id: "2.1", number: "2.1.", title: "登入 AcroCube 管理頁面", level: 2,
     keywords: "登入 AcroCube Client 管理頁面 admin 密碼 IP 位址 https ping",
@@ -170,7 +186,22 @@ const chapters = [
     lead: "透過 AcroCube Client 正常重新啟動主機，並於啟動後驗證系統與服務狀態。",
     body: `<div class="callout"><strong>重要：</strong>重新開機會影響該 AcroCube 主機上的虛擬機器、儲存作業與 AcroFlex 主機雲管理服務。請僅在已安排的維護時段，且完成工作負載、叢集與服務持續性處理後執行。</div><h2>重開機功能位置</h2><p>重開機功能位於 AcroCube Client 右上角的電源圖示選單。點選電源圖示後，選單會顯示「關機」與「<strong>重開機</strong>」兩個項目。本節僅說明「重開機」功能。</p><figure class="figure-card reboot-screen"><img src="manual/02-acrocube-initialization/24-restart/assets/screenshots/AcroCube_reboot_chinese.png" alt="AcroCube Client 電源選單中的重開機功能"><figcaption>圖 2.24-1　AcroCube Client 電源選單中的重開機功能。</figcaption></figure><h2>前置條件</h2><ul><li>已以具管理權限的帳號登入 AcroCube Client。</li><li>已安排維護時段，並通知可能受影響的使用者與管理者。</li><li>已依組織維護程序處理或確認該主機承載的虛擬機器、工作負載、儲存作業與管理服務。</li><li>已確認沒有正在進行的韌體更新、磁碟／RAID 作業、備份、還原或其他不可中斷的工作。</li><li>已評估重新開機對 AcroFlex 主機雲與其他節點的影響，並完成必要的服務移轉或保護措施。</li></ul><h2>重新啟動主機步驟</h2><ol><li>確認所有前置條件已完成，且目前沒有未儲存的管理設定變更。</li><li>點選 AcroCube Client 右上角的電源圖示。</li><li>在選單中點選「<strong>重開機</strong>」。</li><li>系統會顯示「您是否現在要重新開機？」確認對話框。</li></ol><figure class="figure-card reboot-confirm-screen"><img src="manual/02-acrocube-initialization/24-restart/assets/screenshots/AcroCube_reboot_confirm_chinese.png" alt="確認重新啟動 AcroCube 主機"><figcaption>圖 2.24-2　確認重新啟動 AcroCube 主機。</figcaption></figure><ol start="5"><li>再次確認重新開機目標與服務影響無誤後，按下「<strong>好</strong>」開始重新開機；若不確定或尚未完成前置作業，請按「取消」。</li><li>等待 AcroCube 主機完成關機與啟動流程。重新開機期間，管理介面會暫時無法連線；請勿強制中斷電源或重複發送重開機指令。</li></ol><h2>重新開機後確認</h2><p>待主機重新啟動並恢復可連線後，重新登入 AcroCube Client，確認系統資訊、主機雲狀態、磁碟／儲存狀態及相關服務均已恢復正常。若本次重開機是為套用設定或更新，請依該作業的驗證程序確認結果。</p><h2>注意事項</h2><ul><li>請使用管理頁面的「重開機」功能執行正常重新啟動，避免直接切斷電源造成資料或系統狀態風險。</li><li>不要在未確認工作負載、儲存作業或叢集服務狀態前重新開機。</li><li>若此主機是 AcroFlex 主機雲的重要節點或執行 VMS 服務，重新開機前應先確認管理與服務持續性安排。</li><li>主機啟動完成所需時間會因硬體組態與系統狀態而異；在確認主機已完成啟動前，不要重複執行電源操作。</li><li>若確認對話框出現後發現尚有未完成事項，請按「取消」，待所有前置作業完成後再執行。</li></ul>`
   },
-  { id: "3", number: "3.", title: "AcroFlex 超融合系統管理", level: 1, keywords: "AcroFlex 管理 叢集 節點 系統", lead: "本章說明 AcroFlex 超融合系統的日常管理功能。", body: `<p>本章說明 AcroFlex 超融合系統的硬體管理、系統資源配置、故障排除與維護。</p><p><a href="#3.13">3.13. 增加運算主機</a></p><p><a href="#3.14">3.14. 移除運算主機</a></p>` },
+  { id: "3", number: "3.", title: "AcroFlex 超融合系統管理", level: 1, keywords: "AcroFlex 管理 叢集 節點 系統", lead: "本章說明 AcroFlex 超融合系統的日常管理功能。", body: `<p>本章說明 AcroFlex 超融合系統的硬體管理、系統資源配置、故障排除與維護。</p>
+<h2>章節導覽</h2>
+<h3>登入與管理介面</h3><p>登入 AcroFlex Client，辨識功能入口，並開啟整體營運總覽和基礎架構管理頁面。</p>
+<ul class="chapter-directory" data-start="1"></ul>
+<h3>主機雲狀態與監控</h3><p>從主機雲總覽查看整體狀態，再查閱混合主機的個別狀態與監控資訊。</p>
+<ul class="chapter-directory" data-start="5"></ul>
+<h3>主機配置、配對與 VMS</h3><p>查閱主機定位、容錯配對與主機角色轉換流程，並管理運算主機及 VMS 執行主機。</p>
+<ul class="chapter-directory" data-start="8"></ul>
+<h3>維護模式與深度維護</h3><p>依維護需求切換正常、維護與深度維護模式，並核對進入及解除深度維護的條件。</p>
+<ul class="chapter-directory" data-start="16"></ul>
+<h3>主機韌體</h3><p>上傳韌體檔案，再依目標主機的更新流程核對版本與更新結果。</p>
+<ul class="chapter-directory" data-start="20"></ul>
+<h3>混合主機資訊與資源</h3><p>查閱混合主機的基本資訊、資源使用情況及虛擬交換器資訊。</p>
+<ul class="chapter-directory" data-start="22"></ul>
+<h3>主機雲電源與移除</h3><p>依作業目的查閱重新啟動、關閉或移除主機雲的流程，先核對操作範圍。</p>
+<ul class="chapter-directory" data-start="25"></ul>` },
   {
     id: "3.1", number: "3.1.", title: "登入 AcroFlex Client 管理系統", level: 2,
     keywords: "登入 AcroFlex Client AcroVMS VMS 內部 IP 外部 IP HTTPS 管理系統 帳號 密碼",
@@ -193,18 +224,18 @@ const chapters = [
     id: "3.4", number: "3.4.", title: "超融合基礎架構管理頁面說明", level: 2,
     keywords: "AcroFlex Client AcroCube 超融合基礎架構 硬體管理 混合主機 運算主機 儲存主機 智慧工作站 VMS RAID UPS 韌體 下拉選單",
     lead: "認識基礎架構管理的裝置導覽、主機資訊與硬體管理範圍，並確認操作前的必要檢查。",
-    body: "<p>超融合基礎架構管理頁面用於查看及管理構成 AcroFlex 系統的硬體裝置。管理範圍包含混合主機、運算主機、儲存主機、智慧文書工作站及智慧繪圖工作站，並延伸至相關網路設定、電源狀態、不斷電系統（UPS）、硬體效能設定、磁碟陣列狀態及韌體管理。</p>\n<p>AcroCube 指實體超融合主機硬體；AcroFlex 指由一台或多台 AcroCube 建立的超融合系統。本節以 AcroFlex Client 的基礎架構頁面說明「選擇裝置 → 查看狀態 → 核對操作範圍」的基本流程，個別設定與具風險的變更仍依對應章節執行。</p>\n<p>與第 3.3 節「整體營運總覽」不同，本頁以主機雲及硬體裝置為管理對象，可由裝置分類、主機配對與個別主機逐層定位資訊。</p>\n<h2>前置條件</h2>\n<ul>\n<li>已成功登入 AcroFlex Client，且具有基礎架構管理權限。</li>\n<li>確認目前連線的 AcroFlex 系統是預期環境。</li>\n<li>查看資訊前，先辨識目標裝置的名稱、類型及所屬配對。</li>\n<li>執行設定或變更前，確認相關工作負載、主機連線與儲存狀態，並檢查是否有尚未完成或可能衝突的任務。</li>\n<li>影響網路、電源、主機角色、磁碟陣列或韌體的操作，須先依對應章節確認影響範圍與必要維護安排。</li>\n</ul>\n<h2>開啟基礎架構管理頁面</h2>\n<ol>\n<li>在 AcroFlex Client 左側主功能列選取主機雲基礎架構管理圖示。圖 3.4-1 中為由上往下第二個、呈選取狀態的圖示。</li>\n<li>在其右側的裝置樹狀目錄選取「超融合主機雲」。</li>\n<li>確認右側工作區標題同樣為「超融合主機雲」。</li>\n<li>選取「主機雲資訊」，查看主機資訊及下方統計卡片。</li>\n<li>若要查看個別裝置，展開對應分類與配對，再選取目標裝置；切換後先核對工作區標題與管理對象。</li>\n</ol>\n<p>預期結果是顯示圖 3.4-1 的主機雲管理畫面。進入頁面只代表可檢視資訊，不代表所有裝置均正常，也不代表已取得所有變更操作的權限。</p>\n<h2>畫面分區與裝置導覽</h2>\n<figure class=\"figure-card system-info-screen\"><img src=\"manual/03-acroflex-management/04-infrastructure-management/assets/screenshots/infra_manager_chinese.png\" alt=\"超融合基礎架構的裝置樹狀目錄、主機雲頁籤、混合主機列表及統計卡片\"><figcaption>圖 3.4-1　超融合基礎架構管理頁面。圖中選取「超融合主機雲」及「主機雲資訊」；主機名稱、資源數值與狀態均為截圖示例。</figcaption></figure>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">區域</th>\n<th scope=\"col\">畫面內容</th>\n<th scope=\"col\">使用方式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>主功能列</td>\n<td>最左側的功能圖示</td>\n<td>選擇主機雲基礎架構管理。</td>\n</tr>\n<tr>\n<td>裝置樹狀目錄</td>\n<td>超融合主機雲、主機類別、配對及智慧工作站分類</td>\n<td>選擇要查看的管理範圍；展開分類不等於已選取個別主機。</td>\n</tr>\n<tr>\n<td>右側資訊與操作區</td>\n<td>標題、動作入口、頁籤、主機列表及資訊卡片</td>\n<td>查看目前對象的詳細狀況，核對可操作項目與影響範圍。</td>\n</tr>\n</tbody></table>\n<p>選取「超融合主機雲」，查看主機雲層級的硬體資訊。裝置依類別與頁籤呈現；圖中的混合主機列表是一台主機的示例，實際裝置數量依部署組態而異。</p>\n<h3>裝置類型及階層關係</h3>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">類型或項目</th>\n<th scope=\"col\">用途與辨識方式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>超融合主機雲</td>\n<td>主機雲層級的管理入口，適合先掌握整體裝置與統計資訊。</td>\n</tr>\n<tr>\n<td>混合主機</td>\n<td>同時提供運算與儲存功能的超融合主機。圖中依「混合主機 → 配對 1 → AcroFlex-01 (VMS)」排列。</td>\n</tr>\n<tr>\n<td>儲存主機</td>\n<td>以儲存功能為主要角色的超融合主機分類；角色轉換及限制應依對應章節確認。</td>\n</tr>\n<tr>\n<td>運算主機</td>\n<td>提供運算功能的超融合主機分類。</td>\n</tr>\n<tr>\n<td>智慧工作站</td>\n<td>下分「智慧文書工作站」與「智慧繪圖工作站」，用於選擇相應工作站管理類別。</td>\n</tr>\n</tbody></table>\n<p>「配對 1」與「AcroFlex-01」是示例名稱。「(VMS)」為主機標示，請配合右側 VMS 欄位查看角色資訊；執行角色切換後，仍須核對任務結果與實際狀態。</p>\n<p>分類旁的箭頭可用於展開或收折下層項目；「超融合主機雲」旁的「…」是下拉選單，點選後可展開選項。後續章節將說明並使用此選單，本節先介紹其位置與用途。</p>\n<h3>右側頁籤與動作入口</h3>\n<p>圖中標題旁有「動作」下拉入口，下方頁籤依序為「主機雲資訊」「主機雲設定」「主機雲容量」「資源群組」，目前選取「主機雲資訊」。</p>\n<ul>\n<li>主機雲資訊：圖中顯示主機資訊、混合主機列表及四張統計卡片。</li>\n<li>主機雲設定、主機雲容量、資源群組：提供相應主題的頁籤入口。</li>\n<li>動作：目前對象的操作入口。使用前先核對是主機雲、配對、單一主機還是工作站，不假設同名入口在不同對象上提供相同功能。</li>\n</ul>\n<h2>混合主機列表的欄位判讀</h2>\n<p>圖 3.4-1 的「主機資訊」中列出一台混合主機。下表保留畫面中的欄位字樣；含「…」的表頭表示文字因欄寬而省略。</p>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">截圖示例</th>\n<th scope=\"col\">說明與限制</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>核取方塊</td>\n<td>未勾選</td>\n<td>選取列表中的項目。操作前須核對選取對象，不能只看所在頁面標題。</td>\n</tr>\n<tr>\n<td>主機名稱</td>\n<td>AcroFlex-01</td>\n<td>識別主機，文字呈連結樣式；可由此辨識欲查看的裝置。</td>\n</tr>\n<tr>\n<td>VMS</td>\n<td>Master</td>\n<td>顯示主機的 VMS 角色；Master 是此圖的值，不代表所有主機皆使用相同角色。</td>\n</tr>\n<tr>\n<td>主機狀態</td>\n<td>正常</td>\n<td>主機狀態摘要。仍須配合連線、儲存、網路與事件資訊判讀。</td>\n</tr>\n<tr>\n<td>連線</td>\n<td>就緒</td>\n<td>顯示連線狀態，不應直接解讀為所有實體網路介面與所有服務均正常。</td>\n</tr>\n<tr>\n<td>執行中的虛…</td>\n<td>0</td>\n<td>顯示執行中的虛擬資源相關數量。</td>\n</tr>\n<tr>\n<td>智慧工作站…</td>\n<td>0</td>\n<td>顯示智慧工作站相關統計。</td>\n</tr>\n<tr>\n<td>CPU 使…</td>\n<td>7.01%</td>\n<td>顯示 CPU 使用相關百分比；圖中為 7.01%。</td>\n</tr>\n<tr>\n<td>記憶體使用率</td>\n<td>2.5%</td>\n<td>顯示主機記憶體使用百分比。</td>\n</tr>\n<tr>\n<td>未同步物件</td>\n<td>0</td>\n<td>尚未同步的物件數；數值為 0 不等同已完成備份或已通過所有資料保護檢查。</td>\n</tr>\n<tr>\n<td>RAID 狀態</td>\n<td>RAID #1 – 就緒</td>\n<td>顯示磁碟陣列及狀態；仍須到相關詳細頁面確認磁碟與陣列資訊。</td>\n</tr>\n<tr>\n<td>RAID 空間使…</td>\n<td>0.00%</td>\n<td>顯示 RAID 空間使用相關百分比。</td>\n</tr>\n</tbody></table>\n<p>表頭旁的「…」按鈕也是下拉選單入口，相關選項與操作將於後續章節說明。</p>\n<h2>下方資訊卡片</h2>\n<h3>智慧工作站快取</h3>\n<p>此卡片按「智慧文書工作站」「智慧繪圖工作站」及「合計」列出資料，欄位為「已授權」「未授權」「合計」，截圖中各值均為 0。</p>\n<p>此卡片呈現智慧工作站快取相關統計，與下方「雲桌面授權資訊」分開閱讀。卡片數值不代表快取容量或命中率。</p>\n<h3>雲桌面授權資訊</h3>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">截圖示例</th>\n<th scope=\"col\">判讀方式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>授權數量</td>\n<td>15</td>\n<td>此環境顯示的授權數量，不是產品預設授權。</td>\n</tr>\n<tr>\n<td>已開機數量</td>\n<td>0</td>\n<td>目前顯示的已開機數量，應與雲桌面實際狀態核對。</td>\n</tr>\n<tr>\n<td>剩餘數量</td>\n<td>15</td>\n<td>此時的剩餘數量，不是任何組態下都可再建立或啟動 15 台的保證；仍須確認資源與適用授權條件。</td>\n</tr>\n</tbody></table>\n<h3>雲主機／雲桌面狀態資訊</h3>\n<p>畫面卡片名稱為「雲主機/雲桌面狀態資訊」，按「雲主機」「種子桌面」「雲桌面」及「合計」分類，顯示「開機中」「關機」「暫停」「合計」四種統計欄，截圖數值均為 0。</p>\n<p>需要確認個別工作負載時，進入雲主機／雲桌面管理核對目標資源的目前狀態。這張卡片的數值是狀態統計，不是歷史任務的成功紀錄。</p>\n<h3>不斷電系統資訊</h3>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">說明</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>不斷電系統 IP</td>\n<td>UPS 的連線位址資訊。截圖為 N/A，未提供可套用的位址。</td>\n</tr>\n<tr>\n<td>觸發斷電通知前的延遲時間 (秒)</td>\n<td>顯示斷電通知前的延遲設定，單位為秒；不是保證可維持供電的時間。</td>\n</tr>\n<tr>\n<td>電池狀態</td>\n<td>顯示 UPS 電池相關狀態。</td>\n</tr>\n<tr>\n<td>剩餘電量</td>\n<td>顯示剩餘電量資訊；圖中沒有有效值，不能據此計算續航時間。</td>\n</tr>\n<tr>\n<td>已供電時間 (秒)</td>\n<td>顯示供電時間資訊，單位為秒。</td>\n</tr>\n</tbody></table>\n<p>圖中五項均為 N/A，表示此畫面未提供可判讀值。不能直接認定 UPS 已故障、未安裝或已正確設定；應到停電防護相關設定及實際 UPS 狀態核對。</p>\n<h2>硬體管理範圍與操作前檢查</h2>\n<p>下表整理硬體管理範圍、操作前檢查項目及相關章節。進行變更前，請閱讀對應的操作說明。</p>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">管理範圍</th>\n<th scope=\"col\">操作前應核對的內容</th>\n<th scope=\"col\">後續閱讀</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>主機角色與配對</td>\n<td>主機名稱、角色、配對關係、同步狀態、工作負載及未完成任務。</td>\n<td>第 3.8 節增加容錯主機、第 3.10 節新增主機配對、第 3.11／3.12 節角色轉換。</td>\n</tr>\n<tr>\n<td>運算主機</td>\n<td>欲增加或移除的對象，以及其上的執行中工作負載。</td>\n<td><a href=\"#3.13\">第 3.13 節增加運算主機</a>、<a href=\"#3.14\">第 3.14 節移除運算主機</a>。</td>\n</tr>\n<tr>\n<td>網路與管理連線</td>\n<td>變更對象、目前位址及連線狀態；評估是否會中斷管理連線或工作負載通訊。</td>\n<td>第 3.22 節虛擬交換器說明及相關網路設定章節。</td>\n</tr>\n<tr>\n<td>主機電源與執行模式</td>\n<td>主機角色、VMS 所在位置、工作負載、維護安排與任務狀態。</td>\n<td>第 3.15 節切換 VMS、第 3.16／3.17 節維護與正常模式。</td>\n</tr>\n<tr>\n<td>UPS 與停電防護</td>\n<td>UPS 連線、電池狀態、通知設定與實際供電條件；不可用 N/A 當成正常值。</td>\n<td>第 7 章停電防護系統。</td>\n</tr>\n<tr>\n<td>硬體資源與效能設定</td>\n<td>CPU、記憶體與使用情況；先確認設定的作用範圍，不將數值摘要當成調校依據。</td>\n<td>第 3.20／3.21 節主機資訊與資源說明。</td>\n</tr>\n<tr>\n<td>磁碟陣列與同步</td>\n<td>RAID 狀態、磁碟狀況、未同步物件與相關記錄；變更前確認資料保護及影響。</td>\n<td>第 2.4 節及主機儲存相關說明。</td>\n</tr>\n<tr>\n<td>系統與工作站韌體</td>\n<td>正確裝置、適用韌體、版本、工作負載、維護安排及更新任務。</td>\n<td>第 3.18–3.19 節韌體上傳與更新。</td>\n</tr>\n</tbody></table>\n<h2>基本檢查流程與結果驗證</h2>\n<ol>\n<li><strong>選擇管理範圍：</strong> 先選「超融合主機雲」掌握資訊，再由裝置樹定位類別、配對與個別裝置。</li>\n<li><strong>辨識目標：</strong> 對照左側選取項目、右側標題及主機名稱，避免在主機雲層級誤以為只操作單一主機。</li>\n<li><strong>檢視狀態：</strong> 依序查看角色、主機狀態、連線、CPU、記憶體、同步與 RAID 資訊；需要時進入詳細頁面核對。</li>\n<li><strong>確認條件：</strong> 進行變更前，查閱對應章節，核對權限、工作負載及維護條件，並確認選單項目的作用範圍。</li>\n<li><strong>執行對應操作：</strong> 依對應章節的操作步驟輸入設定，再次核對目標裝置與變更內容。</li>\n<li><strong>追蹤任務：</strong> 若操作產生背景任務，至任務與記錄區確認進度及結果。按下按鈕不等於完成；任務未結束前不要反覆提交相同作業。</li>\n<li><strong>驗證結果：</strong> 返回目標裝置頁面，核對設定與狀態，並確認預期服務可用。若資訊不一致，保留事件時間、對象及完整訊息，先確認原因再進行後續變更。</li>\n</ol>\n<h2>注意事項</h2>\n<ul>\n<li>本圖是主機雲資訊頁，未顯示個別裝置的全部設定。不可將未展開分類或空白處直接解讀為沒有該類資源。</li>\n<li>不僅依「正常」「就緒」或單一百分比判定系統健康；應配合工作負載、儲存、網路與相關記錄。</li>\n<li>不將截圖中的主機名稱、授權數量、使用率與 N/A 套用為其他環境的設定或預設值。</li>\n<li>主機角色、配對、網路、電源、韌體及儲存變更可能影響服務與資料可用性。操作前須核對影響範圍，並依對應章節安排必要維護。</li>\n<li>「…」下拉選單的選項與操作將於後續章節說明；本節不重複展開其詳細流程。</li>\n</ul>\n"
+    body: "<p>超融合基礎架構管理頁面用於查看及管理構成 AcroFlex 系統的硬體裝置。管理範圍包含混合主機、運算主機、儲存主機、智慧文書工作站及智慧繪圖工作站，並延伸至相關網路設定、電源狀態、不斷電系統（UPS）、硬體效能設定、磁碟陣列狀態及韌體管理。</p>\n<p>AcroCube 指實體超融合主機硬體；AcroFlex 指由一台或多台 AcroCube 建立的超融合系統。本節以 AcroFlex Client 的基礎架構頁面說明「選擇裝置 → 查看狀態 → 核對操作範圍」的基本流程，個別設定與具風險的變更仍依對應章節執行。</p>\n<p>與第 3.3 節「整體營運總覽」不同，本頁以主機雲及硬體裝置為管理對象，可由裝置分類、主機配對與個別主機逐層定位資訊。</p>\n<h2>前置條件</h2>\n<ul>\n<li>已成功登入 AcroFlex Client，且具有基礎架構管理權限。</li>\n<li>確認目前連線的 AcroFlex 系統是預期環境。</li>\n<li>查看資訊前，先辨識目標裝置的名稱、類型及所屬配對。</li>\n<li>執行設定或變更前，確認相關工作負載、主機連線與儲存狀態，並檢查是否有尚未完成或可能衝突的任務。</li>\n<li>影響網路、電源、主機角色、磁碟陣列或韌體的操作，須先依對應章節確認影響範圍與必要維護安排。</li>\n</ul>\n<h2>開啟基礎架構管理頁面</h2>\n<ol>\n<li>在 AcroFlex Client 左側主功能列選取主機雲基礎架構管理圖示。圖 3.4-1 中為由上往下第二個、呈選取狀態的圖示。</li>\n<li>在其右側的裝置樹狀目錄選取「超融合主機雲」。</li>\n<li>確認右側工作區標題同樣為「超融合主機雲」。</li>\n<li>選取「主機雲資訊」，查看主機資訊及下方統計卡片。</li>\n<li>若要查看個別裝置，展開對應分類與配對，再選取目標裝置；切換後先核對工作區標題與管理對象。</li>\n</ol>\n<p>預期結果是顯示圖 3.4-1 的主機雲管理畫面。進入頁面只代表可檢視資訊，不代表所有裝置均正常，也不代表已取得所有變更操作的權限。</p>\n<h2>畫面分區與裝置導覽</h2>\n<figure class=\"figure-card system-info-screen\"><img src=\"manual/03-acroflex-management/04-infrastructure-management/assets/screenshots/infra_manager_chinese.png\" alt=\"超融合基礎架構的裝置樹狀目錄、主機雲頁籤、混合主機列表及統計卡片\"><figcaption>圖 3.4-1　超融合基礎架構管理頁面。圖中選取「超融合主機雲」及「主機雲資訊」；主機名稱、資源數值與狀態均為截圖示例。</figcaption></figure>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">區域</th>\n<th scope=\"col\">畫面內容</th>\n<th scope=\"col\">使用方式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>主功能列</td>\n<td>最左側的功能圖示</td>\n<td>選擇主機雲基礎架構管理。</td>\n</tr>\n<tr>\n<td>裝置樹狀目錄</td>\n<td>超融合主機雲、主機類別、配對及智慧工作站分類</td>\n<td>選擇要查看的管理範圍；展開分類不等於已選取個別主機。</td>\n</tr>\n<tr>\n<td>右側資訊與操作區</td>\n<td>標題、動作入口、頁籤、主機列表及資訊卡片</td>\n<td>查看目前對象的詳細狀況，核對可操作項目與影響範圍。</td>\n</tr>\n</tbody></table>\n<p>選取「超融合主機雲」，查看主機雲層級的硬體資訊。裝置依類別與頁籤呈現；圖中的混合主機列表是一台主機的示例，實際裝置數量依部署組態而異。</p>\n<h3>裝置類型及階層關係</h3>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">類型或項目</th>\n<th scope=\"col\">用途與辨識方式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>超融合主機雲</td>\n<td>主機雲層級的管理入口，適合先掌握整體裝置與統計資訊。</td>\n</tr>\n<tr>\n<td>混合主機</td>\n<td>同時提供運算與儲存功能的超融合主機。圖中依「混合主機 → 配對 1 → AcroFlex-01 (VMS)」排列。</td>\n</tr>\n<tr>\n<td>儲存主機</td>\n<td>以儲存功能為主要角色的超融合主機分類；角色轉換及限制應依對應章節確認。</td>\n</tr>\n<tr>\n<td>運算主機</td>\n<td>提供運算功能的超融合主機分類。</td>\n</tr>\n<tr>\n<td>智慧工作站</td>\n<td>下分「智慧文書工作站」與「智慧繪圖工作站」，用於選擇相應工作站管理類別。</td>\n</tr>\n</tbody></table>\n<p>「配對 1」與「AcroFlex-01」是示例名稱。「(VMS)」為主機標示，請配合右側 VMS 欄位查看角色資訊；執行角色切換後，仍須核對任務結果與實際狀態。</p>\n<p>分類旁的箭頭可用於展開或收折下層項目；「超融合主機雲」旁的「…」是下拉選單，點選後可展開選項。後續章節將說明並使用此選單，本節先介紹其位置與用途。</p>\n<h3>右側頁籤與動作入口</h3>\n<p>圖中標題旁有「動作」下拉入口，下方頁籤依序為「主機雲資訊」「主機雲設定」「主機雲容量」「資源群組」，目前選取「主機雲資訊」。</p>\n<ul>\n<li>主機雲資訊：圖中顯示主機資訊、混合主機列表及四張統計卡片。</li>\n<li>主機雲設定、主機雲容量、資源群組：提供相應主題的頁籤入口。</li>\n<li>動作：目前對象的操作入口。使用前先核對是主機雲、配對、單一主機還是工作站，不假設同名入口在不同對象上提供相同功能。</li>\n</ul>\n<h2>混合主機列表的欄位判讀</h2>\n<p>圖 3.4-1 的「主機資訊」中列出一台混合主機。下表保留畫面中的欄位字樣；含「…」的表頭表示文字因欄寬而省略。</p>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">截圖示例</th>\n<th scope=\"col\">說明與限制</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>核取方塊</td>\n<td>未勾選</td>\n<td>選取列表中的項目。操作前須核對選取對象，不能只看所在頁面標題。</td>\n</tr>\n<tr>\n<td>主機名稱</td>\n<td>AcroFlex-01</td>\n<td>識別主機，文字呈連結樣式；可由此辨識欲查看的裝置。</td>\n</tr>\n<tr>\n<td>VMS</td>\n<td>Master</td>\n<td>顯示主機的 VMS 角色；Master 是此圖的值，不代表所有主機皆使用相同角色。</td>\n</tr>\n<tr>\n<td>主機狀態</td>\n<td>正常</td>\n<td>主機狀態摘要。仍須配合連線、儲存、網路與事件資訊判讀。</td>\n</tr>\n<tr>\n<td>連線</td>\n<td>就緒</td>\n<td>顯示連線狀態，不應直接解讀為所有實體網路介面與所有服務均正常。</td>\n</tr>\n<tr>\n<td>執行中的虛…</td>\n<td>0</td>\n<td>顯示執行中的虛擬資源相關數量。</td>\n</tr>\n<tr>\n<td>智慧工作站…</td>\n<td>0</td>\n<td>顯示智慧工作站相關統計。</td>\n</tr>\n<tr>\n<td>CPU 使…</td>\n<td>7.01%</td>\n<td>顯示 CPU 使用相關百分比；圖中為 7.01%。</td>\n</tr>\n<tr>\n<td>記憶體使用率</td>\n<td>2.5%</td>\n<td>顯示主機記憶體使用百分比。</td>\n</tr>\n<tr>\n<td>未同步物件</td>\n<td>0</td>\n<td>尚未同步的物件數；數值為 0 不等同已完成備份或已通過所有資料保護檢查。</td>\n</tr>\n<tr>\n<td>RAID 狀態</td>\n<td>RAID #1 – 就緒</td>\n<td>顯示磁碟陣列及狀態；仍須到相關詳細頁面確認磁碟與陣列資訊。</td>\n</tr>\n<tr>\n<td>RAID 空間使…</td>\n<td>0.00%</td>\n<td>顯示 RAID 空間使用相關百分比。</td>\n</tr>\n</tbody></table>\n<p>表頭旁的「…」按鈕也是下拉選單入口，相關選項與操作將於後續章節說明。</p>\n<h2>下方資訊卡片</h2>\n<h3>智慧工作站快取</h3>\n<p>此卡片按「智慧文書工作站」「智慧繪圖工作站」及「合計」列出資料，欄位為「已授權」「未授權」「合計」，截圖中各值均為 0。</p>\n<p>此卡片呈現智慧工作站快取相關統計，與下方「雲桌面授權資訊」分開閱讀。卡片數值不代表快取容量或命中率。</p>\n<h3>雲桌面授權資訊</h3>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">截圖示例</th>\n<th scope=\"col\">判讀方式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>授權數量</td>\n<td>15</td>\n<td>此環境顯示的授權數量，不是產品預設授權。</td>\n</tr>\n<tr>\n<td>已開機數量</td>\n<td>0</td>\n<td>目前顯示的已開機數量，應與雲桌面實際狀態核對。</td>\n</tr>\n<tr>\n<td>剩餘數量</td>\n<td>15</td>\n<td>此時的剩餘數量，不是任何組態下都可再建立或啟動 15 台的保證；仍須確認資源與適用授權條件。</td>\n</tr>\n</tbody></table>\n<h3>雲主機／雲桌面狀態資訊</h3>\n<p>畫面卡片名稱為「雲主機/雲桌面狀態資訊」，按「雲主機」「種子桌面」「雲桌面」及「合計」分類，顯示「開機中」「關機」「暫停」「合計」四種統計欄，截圖數值均為 0。</p>\n<p>需要確認個別工作負載時，進入雲主機／雲桌面管理核對目標資源的目前狀態。這張卡片的數值是狀態統計，不是歷史任務的成功紀錄。</p>\n<h3>不斷電系統資訊</h3>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">說明</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>不斷電系統 IP</td>\n<td>UPS 的連線位址資訊。截圖為 N/A，未提供可套用的位址。</td>\n</tr>\n<tr>\n<td>觸發斷電通知前的延遲時間 (秒)</td>\n<td>顯示斷電通知前的延遲設定，單位為秒；不是保證可維持供電的時間。</td>\n</tr>\n<tr>\n<td>電池狀態</td>\n<td>顯示 UPS 電池相關狀態。</td>\n</tr>\n<tr>\n<td>剩餘電量</td>\n<td>顯示剩餘電量資訊；圖中沒有有效值，不能據此計算續航時間。</td>\n</tr>\n<tr>\n<td>已供電時間 (秒)</td>\n<td>顯示供電時間資訊，單位為秒。</td>\n</tr>\n</tbody></table>\n<p>圖中五項均為 N/A，表示此畫面未提供可判讀值。不能直接認定 UPS 已故障、未安裝或已正確設定；應到停電防護相關設定及實際 UPS 狀態核對。</p>\n<h2>硬體管理範圍與操作前檢查</h2>\n<p>下表整理硬體管理範圍、操作前檢查項目及相關章節。進行變更前，請閱讀對應的操作說明。</p>\n<table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">管理範圍</th>\n<th scope=\"col\">操作前應核對的內容</th>\n<th scope=\"col\">後續閱讀</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>主機角色與配對</td>\n<td>主機名稱、角色、配對關係、同步狀態、工作負載及未完成任務。</td>\n<td>第 3.8 節增加容錯主機、第 3.10 節新增主機配對、第 3.11／3.12 節角色轉換。</td>\n</tr>\n<tr>\n<td>運算主機</td>\n<td>欲增加或移除的對象，以及其上的執行中工作負載。</td>\n<td><a href=\"#3.13\">第 3.13 節增加運算主機</a>、<a href=\"#3.14\">第 3.14 節移除運算主機</a>。</td>\n</tr>\n<tr>\n<td>網路與管理連線</td>\n<td>變更對象、目前位址及連線狀態；評估是否會中斷管理連線或工作負載通訊。</td>\n<td><a href=\"#3.24\">第 3.24 節虛擬交換器說明</a>及相關網路設定章節。</td>\n</tr>\n<tr>\n<td>主機電源與執行模式</td>\n<td>主機角色、VMS 所在位置、工作負載、維護安排與任務狀態。</td>\n<td>第 3.15 節切換 VMS、第 3.16／3.17 節維護與正常模式。</td>\n</tr>\n<tr>\n<td>UPS 與停電防護</td>\n<td>UPS 連線、電池狀態、通知設定與實際供電條件；不可用 N/A 當成正常值。</td>\n<td>第 7 章停電防護系統。</td>\n</tr>\n<tr>\n<td>硬體資源與效能設定</td>\n<td>CPU、記憶體與使用情況；先確認設定的作用範圍，不將數值摘要當成調校依據。</td>\n<td><a href=\"#3.22\">第 3.22 節主機資訊</a>與<a href=\"#3.23\">第 3.23 節主機資源</a>。</td>\n</tr>\n<tr>\n<td>磁碟陣列與同步</td>\n<td>RAID 狀態、磁碟狀況、未同步物件與相關記錄；變更前確認資料保護及影響。</td>\n<td>第 2.4 節及主機儲存相關說明。</td>\n</tr>\n<tr>\n<td>系統與工作站韌體</td>\n<td>正確裝置、適用韌體、版本、工作負載、維護安排及更新任務。</td>\n<td><a href=\"#3.20\">第 3.20 節上傳韌體</a>與<a href=\"#3.21\">第 3.21 節更新韌體</a>。</td>\n</tr>\n</tbody></table>\n<h2>基本檢查流程與結果驗證</h2>\n<ol>\n<li><strong>選擇管理範圍：</strong> 先選「超融合主機雲」掌握資訊，再由裝置樹定位類別、配對與個別裝置。</li>\n<li><strong>辨識目標：</strong> 對照左側選取項目、右側標題及主機名稱，避免在主機雲層級誤以為只操作單一主機。</li>\n<li><strong>檢視狀態：</strong> 依序查看角色、主機狀態、連線、CPU、記憶體、同步與 RAID 資訊；需要時進入詳細頁面核對。</li>\n<li><strong>確認條件：</strong> 進行變更前，查閱對應章節，核對權限、工作負載及維護條件，並確認選單項目的作用範圍。</li>\n<li><strong>執行對應操作：</strong> 依對應章節的操作步驟輸入設定，再次核對目標裝置與變更內容。</li>\n<li><strong>追蹤任務：</strong> 若操作產生背景任務，至任務與記錄區確認進度及結果。按下按鈕不等於完成；任務未結束前不要反覆提交相同作業。</li>\n<li><strong>驗證結果：</strong> 返回目標裝置頁面，核對設定與狀態，並確認預期服務可用。若資訊不一致，保留事件時間、對象及完整訊息，先確認原因再進行後續變更。</li>\n</ol>\n<h2>注意事項</h2>\n<ul>\n<li>本圖是主機雲資訊頁，未顯示個別裝置的全部設定。不可將未展開分類或空白處直接解讀為沒有該類資源。</li>\n<li>不僅依「正常」「就緒」或單一百分比判定系統健康；應配合工作負載、儲存、網路與相關記錄。</li>\n<li>不將截圖中的主機名稱、授權數量、使用率與 N/A 套用為其他環境的設定或預設值。</li>\n<li>主機角色、配對、網路、電源、韌體及儲存變更可能影響服務與資料可用性。操作前須核對影響範圍，並依對應章節安排必要維護。</li>\n<li>「…」下拉選單的選項與操作將於後續章節說明；本節不重複展開其詳細流程。</li>\n</ul>\n"
   },
   {
     id: "3.5", number: "3.5.", title: "超融合主機雲狀態總覽", level: 2,
     keywords: "AcroFlex 主機雲 超融合主機雲 主機雲資訊 主機狀態 連線 VMS RAID 未同步物件 智慧工作站 快取 授權 雲主機 雲桌面 UPS 不斷電系統 重新啟動 關閉 移除 韌體 AcroDesk",
     lead: "檢視主機雲內主機、智慧工作站、虛擬資源、授權與 UPS 狀態，並掌握主機雲層級的管理動作。",
-    body: "<p>「超融合主機雲」的「主機雲資訊」頁籤集中呈現 AcroFlex 主機雲內的主機、智慧工作站、虛擬機器、雲桌面授權及不斷電系統（UPS）資訊。管理人員可先檢視整體狀態，再由列表開啟個別節點的管理頁面。</p>\n<p>本節說明狀態總覽及主機雲層級的「動作」選單。<a href=\"#3.3\">第 3.3 節「整體營運總覽」</a>以營運卡片與趨勢為主；本節則以主機雲內的裝置及其狀態為主。</p>\n<h2>前置條件</h2>\n<ul>\n<li>已建立 AcroFlex 主機雲，並登入 AcroFlex Client。</li>\n<li>帳號具備主機雲資訊的檢視權限；執行變更時另須具有相應操作權限。</li>\n<li>已確認目前連線的系統及欲查看的主機雲。</li>\n<li>執行重新啟動、關閉、移除或韌體作業前，先確認操作範圍，並檢查執行中的虛擬機器、重要任務、資料同步及維護安排。</li>\n</ul>\n<h2>開啟狀態總覽</h2>\n<ol>\n<li>在 AcroFlex Client 主功能列開啟「主機雲基礎架構管理」。</li>\n<li>在左側裝置目錄選取「超融合主機雲」。</li>\n<li>確認右側標題為「超融合主機雲」，再選取「主機雲資訊」。</li>\n<li>檢查主機列表與智慧工作站列表，核對裝置名稱、角色、連線及狀態。</li>\n<li>查看下方的快取、授權、虛擬資源及 UPS 資訊卡片。</li>\n</ol>\n<figure class=\"figure-card cloud-status-overview-screen\"><img src=\"manual/03-acroflex-management/05-cloud-status/assets/screenshots/infra_cloud_status_chinese.png\" alt=\"主機雲資訊總覽的主機、工作站與統計卡片\"><figcaption>圖 3.5-1　超融合主機雲狀態總覽。主機名稱、帳號名稱、資源數值與狀態均為示例，應以實際環境為準。</figcaption></figure>\n<p>頁面上方提供「主機雲資訊」「主機雲設定」「主機雲容量」及「資源群組」頁籤。圖中目前選取「主機雲資訊」；左側目錄依混合主機、儲存主機、運算主機及智慧工作站分類列出裝置。</p>\n<h2>主機列表</h2>\n<p>總覽畫面的「混合主機」列表顯示一台名為 AcroFlex-65 的主機。統計主機數量時，應一併檢視各主機類別及配對關係，不要只計算目前顯示的混合主機。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">截圖示例</th>\n<th scope=\"col\">說明</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>核取方塊</td>\n<td>未勾選</td>\n<td>用於選取主機項目，操作前須核對選取對象。</td>\n</tr>\n<tr>\n<td>主機名稱</td>\n<td>AcroFlex-65</td>\n<td>主機的識別名稱；點選名稱可快速進入該主機的管理頁面。</td>\n</tr>\n<tr>\n<td>VMS</td>\n<td>Master</td>\n<td>標示 VMS 服務執行於這台主機。圖中主機亦在左側標示「(VMS)」。</td>\n</tr>\n<tr>\n<td>主機狀態</td>\n<td>正常</td>\n<td>顯示主機狀態摘要，應配合連線、RAID、同步與事件記錄判讀。</td>\n</tr>\n<tr>\n<td>連線</td>\n<td>就緒</td>\n<td>顯示主機連線狀態。</td>\n</tr>\n<tr>\n<td>執行中的虛…</td>\n<td>2</td>\n<td>「執行中的虛擬機器」數量，表示目前在此主機上運行的虛擬機器有 2 台。</td>\n</tr>\n<tr>\n<td>智慧工作站…</td>\n<td>0</td>\n<td>表示目前連接到此主機上運行的智慧工作站數量為 0。</td>\n</tr>\n<tr>\n<td>CPU 使…</td>\n<td>6.49%</td>\n<td>顯示主機的 CPU 使用情況。</td>\n</tr>\n<tr>\n<td>記憶體使用率</td>\n<td>13.4%</td>\n<td>顯示主機的記憶體使用比例。</td>\n</tr>\n<tr>\n<td>未同步物件</td>\n<td>0</td>\n<td>尚未同步至另一台主機的資料物件數量。具備 HA 容錯主機時，這是資料同步的重要檢查指標。</td>\n</tr>\n<tr>\n<td>RAID 狀態</td>\n<td>RAID #1 – 就緒</td>\n<td>顯示磁碟陣列及其狀態。</td>\n</tr>\n<tr>\n<td>RAID 空間使…</td>\n<td>40.60%</td>\n<td>顯示 RAID 空間使用相關百分比，應配合主機雲容量資訊評估剩餘空間。</td>\n</tr>\n</tbody></table></div>\n<p>表頭包含「…」的字樣是欄寬造成的文字省略，與表頭旁用來開啟下拉選單的「…」按鈕不同。</p>\n<h3>未同步物件的判讀</h3>\n<p>有 HA 容錯主機時，應優先核對配對兩端的連線與未同步物件數量：</p>\n<ol>\n<li>確認正在檢查正確的主機及所屬配對。</li>\n<li>查看「未同步物件」是否有尚未同步的資料。</li>\n<li>若數量不為 0，進入相關主機頁面，檢查連線、同步、儲存及事件資訊，追蹤數量與狀態變化。</li>\n<li>在資料同步狀態尚未釐清前，不應僅依主機顯示「正常」就進行角色轉換、關閉或重新啟動等變更。</li>\n</ol>\n<p>「未同步物件」為 0，僅表示此欄位目前沒有列出待同步物件；不代表已完成備份，也不代表所有容錯條件均已驗證。</p>\n<h2>智慧工作站列表</h2>\n<p>「智慧工作站」列表列出智慧文書工作站及智慧繪圖工作站。圖中兩台工作站的主機狀態皆為「正常」，但連線狀態為「離線」；判讀時應將主機狀態與連線狀態分開檢查。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">說明與截圖示例</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>核取方塊</td>\n<td>用於選取工作站項目。</td>\n</tr>\n<tr>\n<td>主機名稱</td>\n<td>工作站名稱，圖中為 IDV-E12 與 IDV-E21；點選名稱可進入該節點管理頁面。</td>\n</tr>\n<tr>\n<td>類型</td>\n<td>顯示智慧文書工作站或智慧繪圖工作站。</td>\n</tr>\n<tr>\n<td>主機狀態</td>\n<td>工作站狀態摘要，圖中為「正常」。</td>\n</tr>\n<tr>\n<td>連線</td>\n<td>工作站連線狀態，圖中為「離線」。</td>\n</tr>\n<tr>\n<td>CPU 使…</td>\n<td>工作站的 CPU 使用相關欄位，圖中顯示「–」，沒有可判讀的使用率。</td>\n</tr>\n<tr>\n<td>記憶體使用率</td>\n<td>工作站記憶體使用比例；圖中沒有顯示數值，不視為 0%。</td>\n</tr>\n<tr>\n<td>擁有者</td>\n<td>工作站所屬帳號，圖中分別為 IDV-E12 與 IDV-E21。</td>\n</tr>\n<tr>\n<td>綁定</td>\n<td>工作站綁定執行的虛擬機器，圖中分別為 IDV-E12-win10 與 IDV-E21-win10。</td>\n</tr>\n</tbody></table></div>\n<p>智慧工作站的擁有者與其綁定虛擬機器的擁有者必須是同一個帳號。核對綁定關係時，應另行確認虛擬機器的擁有者；僅憑虛擬機器名稱無法判定帳號是否相符。</p>\n<p>工作站顯示離線時，先確認目前是否預期應連線，再檢查電源、網路及該工作站管理頁面的狀態。主機狀態顯示「正常」不代表工作站目前可連線或可交付桌面。</p>\n<h2>統計與狀態卡片</h2>\n<h3>智慧工作站快取</h3>\n<p>卡片按工作站類型，列出「已授權」「未授權」「合計」：</p>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">類型</th>\n<th scope=\"col\">已授權</th>\n<th scope=\"col\">未授權</th>\n<th scope=\"col\">合計</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>智慧文書工作站</td>\n<td>1</td>\n<td>0</td>\n<td>1</td>\n</tr>\n<tr>\n<td>智慧繪圖工作站</td>\n<td>1</td>\n<td>0</td>\n<td>1</td>\n</tr>\n<tr>\n<td>合計</td>\n<td>2</td>\n<td>0</td>\n<td>2</td>\n</tr>\n</tbody></table></div>\n<p>此卡片呈現智慧工作站快取的授權統計，應與工作站列表及連線狀態分開判讀。圖中雖有授權數值，兩台工作站仍顯示離線；授權狀態不代表工作站目前已連線。</p>\n<h3>雲桌面授權資訊</h3>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">截圖示例</th>\n<th scope=\"col\">說明</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>授權數量</td>\n<td>60</td>\n<td>目前環境顯示的雲桌面授權數量。</td>\n</tr>\n<tr>\n<td>已開機數量</td>\n<td>0</td>\n<td>雲桌面的已開機數量，不是所有雲主機的開機數量。</td>\n</tr>\n<tr>\n<td>剩餘數量</td>\n<td>60</td>\n<td>當下顯示的剩餘雲桌面授權數量。</td>\n</tr>\n</tbody></table></div>\n<p>授權數量不等同可用的 CPU、記憶體或儲存容量。建立或啟動工作負載前，仍須確認資源條件及適用授權。</p>\n<h3>雲主機／雲桌面狀態資訊</h3>\n<p>此卡片依資源類型彙整「開機中」「關機」「暫停」及合計數量。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">類型</th>\n<th scope=\"col\">開機中</th>\n<th scope=\"col\">關機</th>\n<th scope=\"col\">暫停</th>\n<th scope=\"col\">合計</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>雲主機</td>\n<td>2</td>\n<td>11</td>\n<td>0</td>\n<td>13</td>\n</tr>\n<tr>\n<td>種子桌面</td>\n<td>0</td>\n<td>0</td>\n<td>0</td>\n<td>0</td>\n</tr>\n<tr>\n<td>雲桌面</td>\n<td>0</td>\n<td>0</td>\n<td>0</td>\n<td>0</td>\n</tr>\n<tr>\n<td>合計</td>\n<td>2</td>\n<td>11</td>\n<td>0</td>\n<td>13</td>\n</tr>\n</tbody></table></div>\n<p>圖中雲主機為 2 台開機、總共 13 台，其餘 11 台關機；種子桌面與雲桌面數量均為 0。這與雲桌面授權卡片的「已開機數量 0」並不矛盾，因為兩者統計的資源類型不同。</p>\n<p>主機列表的「執行中的虛擬機器」是單台主機的數量；本卡片則依虛擬資源類型彙整。多主機環境應核對各主機上的執行位置，不要將單一主機列的數值當成整個主機雲的總數。</p>\n<h3>不斷電系統資訊</h3>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">說明與判讀方式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>不斷電系統 IP</td>\n<td>UPS 的連線位址；核對是否對應目前系統使用的 UPS。</td>\n</tr>\n<tr>\n<td>觸發斷電通知前的延遲時間 (秒)</td>\n<td>圖中為 600 秒，即 10 分鐘；這是通知延遲，不是 UPS 可供電 10 分鐘的保證。</td>\n</tr>\n<tr>\n<td>電池狀態</td>\n<td>圖中為「電池正常」，仍須配合電量與實際 UPS 狀態檢查。</td>\n</tr>\n<tr>\n<td>剩餘電量</td>\n<td>圖中為 100%；用於掌握電池電量，不直接換算成可維持服務的分鐘數。</td>\n</tr>\n<tr>\n<td>已供電時間 (秒)</td>\n<td>圖中為 0 秒；這是畫面回報值，不作為電池健康或續航能力的單一判斷依據。</td>\n</tr>\n</tbody></table></div>\n<p>巡檢時應特別檢查電池狀態與剩餘電量。若顯示低電量、異常或無法取得資料，應核對 UPS 實際狀態及第 7 章停電防護設定，確認供電條件後再安排主機變更。</p>\n<h2>開啟個別節點並確認異常</h2>\n<ol>\n<li>在主機或智慧工作站列表點選目標的主機名稱。</li>\n<li>確認進入正確節點的管理頁面，核對名稱、類型及所屬配對。</li>\n<li>依問題查看連線、資源、儲存、綁定或其他相關資訊。</li>\n<li>同時查看任務與事件記錄，保留對象名稱、發生時間及完整訊息。</li>\n<li>返回主機雲總覽，核對該節點的狀態與統計；需要變更時再依對應操作章節執行。</li>\n</ol>\n<p>狀態判讀應搭配監控、事件及維護紀錄；不要只依單一燈號、顏色或狀態文字決定維護作業。</p>\n<h2>主機雲動作選單</h2>\n<p>在右側「超融合主機雲」標題旁點選「動作」，可展開主機雲層級的下拉選單。</p>\n<figure class=\"figure-card cloud-status-menu-screen\"><img src=\"manual/03-acroflex-management/05-cloud-status/assets/screenshots/infra_cloud_status_act_chinese.png\" alt=\"主機雲動作選單中的重新啟動、關閉、移除及兩種韌體上傳入口\"><figcaption>圖 3.5-2　主機雲的「動作」下拉選單。重新啟動、關閉與移除的操作範圍是主機雲，不是列表中單一主機。</figcaption></figure>\n<h3>重新啟動主機雲</h3>\n<p>「重新啟動主機雲」會重新啟動主機雲中的所有主機，可能中斷管理連線及工作負載服務。</p>\n<p>執行前，先檢查是否有虛擬機器正在運行，以及是否有備份、還原、資料同步、韌體更新或其他重要任務正在執行。依既定維護程序安排工作負載及服務中斷，完成前置檢查後再進行操作。</p>\n<p>重新啟動後，待管理服務與相關主機恢復，再確認 VMS、主機連線、RAID、同步狀態及預期恢復的工作負載。詳細操作請參閱第 3.23 節。</p>\n<h3>關閉主機雲</h3>\n<p>「關閉主機雲」會關閉主機雲中的所有主機。執行前同樣須檢查運行中的虛擬機器與重要任務，確認相關服務已依維護安排處理，並評估管理連線中斷的影響。</p>\n<p>關閉後應使用可用的管理資訊及實體設備狀態核對結果。瀏覽器連線中斷不能單獨證明所有主機均已關閉；後續開機方式與順序應依已確認的維護程序執行。詳細操作請參閱第 3.24 節。</p>\n<h3>移除主機雲</h3>\n<div class=\"callout\"><p><strong>警告：</strong>「移除主機雲」會移除主機雲及其叢集設定，不能當成一般關機操作，也不能當成具有直接復原功能的操作。執行前必須確認資料保護、服務影響及經確認的復原方案。</p></div>\n<p>移除主機雲可能影響叢集設定及服務。即使儲存資料仍保留，也不代表原叢集、管理設定及服務可立即恢復。執行前須確認資料保護與復原安排；詳細操作與限制請參閱第 3.25 節。</p>\n<p>移除主機雲與移除磁碟陣列是不同層級的操作。不得將刪除磁碟陣列自行併入移除主機雲的流程；也不得在缺少產品依據時，將磁碟陣列刪除描述為安全抹除資料的保證。</p>\n<h3>上傳韌體</h3>\n<p>「上傳韌體」用於將超融合主機的韌體檔案上傳至主機雲。上傳不等於已完成更新。</p>\n<p>更新前須先將目標主機切換為維護模式，再逐台更新超融合主機韌體。更新前應確認檔案適用性、主機角色、工作負載與任務狀態；每台完成後驗證版本及服務狀態，再處理下一台。</p>\n<p>相關操作請參閱第 3.16 節維護模式、第 3.18 節上傳韌體及第 3.19 節更新超融合主機韌體。具體切換與更新程序依各節確認內容執行。</p>\n<h3>上傳 AcroDesk 韌體</h3>\n<p>「上傳 AcroDesk 韌體」用於 AcroDesk 的韌體作業，與超融合主機韌體不同，不會因此更新超融合主機韌體。</p>\n<p>操作前確認所選檔案及目標是 AcroDesk。這個入口的名稱是「上傳」，不能把檔案上傳完成當成裝置更新完成。目前第三章尚未收錄 AcroDesk 韌體更新的操作章節；請依該裝置適用的正式維護程序確認更新流程及結果，待該章節納入本章目錄後再補上交叉引用。</p>\n<h2>巡檢與結果驗證</h2>\n<ol>\n<li>核對各類主機與工作站是否符合預期清單。</li>\n<li>檢查 VMS 服務所在主機、節點狀態及連線，針對離線節點開啟詳細頁面。</li>\n<li>有 HA 容錯主機時，檢查未同步物件與配對相關狀態。</li>\n<li>查看 RAID 狀態、容量及 CPU／記憶體使用情況。</li>\n<li>核對虛擬機器開機數量、雲桌面授權與工作站綁定帳號關係。</li>\n<li>檢查 UPS 電池狀態與剩餘電量，確認供電資訊可供判讀。</li>\n<li>對異常項目保留記錄並確認原因；完成維護後回到本頁，核對裝置、服務及相關任務結果。</li>\n</ol>\n<h2>注意事項</h2>\n<ul>\n<li>主機雲的重新啟動、關閉及移除作用於整體主機雲，操作前務必確認範圍。</li>\n<li>執行中的虛擬機器數、工作站授權、連線與主機狀態是不同指標，應交叉核對。</li>\n<li>有未完成任務、資料同步異常或供電問題時，先釐清原因，不反覆提交相同操作。</li>\n<li>主機名稱、帳號、數量、百分比及 UPS 設定均為截圖示例，不是部署預設值。</li>\n</ul>\n"
+    body: "<p>「超融合主機雲」的「主機雲資訊」頁籤集中呈現 AcroFlex 主機雲內的主機、智慧工作站、虛擬機器、雲桌面授權及不斷電系統（UPS）資訊。管理人員可先檢視整體狀態，再由列表開啟個別節點的管理頁面。</p>\n<p>本節說明狀態總覽及主機雲層級的「動作」選單。<a href=\"#3.3\">第 3.3 節「整體營運總覽」</a>以營運卡片與趨勢為主；本節則以主機雲內的裝置及其狀態為主。</p>\n<h2>前置條件</h2>\n<ul>\n<li>已建立 AcroFlex 主機雲，並登入 AcroFlex Client。</li>\n<li>帳號具備主機雲資訊的檢視權限；執行變更時另須具有相應操作權限。</li>\n<li>已確認目前連線的系統及欲查看的主機雲。</li>\n<li>執行重新啟動、關閉、移除或韌體作業前，先確認操作範圍，並檢查執行中的虛擬機器、重要任務、資料同步及維護安排。</li>\n</ul>\n<h2>開啟狀態總覽</h2>\n<ol>\n<li>在 AcroFlex Client 主功能列開啟「主機雲基礎架構管理」。</li>\n<li>在左側裝置目錄選取「超融合主機雲」。</li>\n<li>確認右側標題為「超融合主機雲」，再選取「主機雲資訊」。</li>\n<li>檢查主機列表與智慧工作站列表，核對裝置名稱、角色、連線及狀態。</li>\n<li>查看下方的快取、授權、虛擬資源及 UPS 資訊卡片。</li>\n</ol>\n<figure class=\"figure-card cloud-status-overview-screen\"><img src=\"manual/03-acroflex-management/05-cloud-status/assets/screenshots/infra_cloud_status_chinese.png\" alt=\"主機雲資訊總覽的主機、工作站與統計卡片\"><figcaption>圖 3.5-1　超融合主機雲狀態總覽。主機名稱、帳號名稱、資源數值與狀態均為示例，應以實際環境為準。</figcaption></figure>\n<p>頁面上方提供「主機雲資訊」「主機雲設定」「主機雲容量」及「資源群組」頁籤。圖中目前選取「主機雲資訊」；左側目錄依混合主機、儲存主機、運算主機及智慧工作站分類列出裝置。</p>\n<h2>主機列表</h2>\n<p>總覽畫面的「混合主機」列表顯示一台名為 AcroFlex-65 的主機。統計主機數量時，應一併檢視各主機類別及配對關係，不要只計算目前顯示的混合主機。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">截圖示例</th>\n<th scope=\"col\">說明</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>核取方塊</td>\n<td>未勾選</td>\n<td>用於選取主機項目，操作前須核對選取對象。</td>\n</tr>\n<tr>\n<td>主機名稱</td>\n<td>AcroFlex-65</td>\n<td>主機的識別名稱；點選名稱可快速進入該主機的管理頁面。</td>\n</tr>\n<tr>\n<td>VMS</td>\n<td>Master</td>\n<td>標示 VMS 服務執行於這台主機。圖中主機亦在左側標示「(VMS)」。</td>\n</tr>\n<tr>\n<td>主機狀態</td>\n<td>正常</td>\n<td>顯示主機狀態摘要，應配合連線、RAID、同步與事件記錄判讀。</td>\n</tr>\n<tr>\n<td>連線</td>\n<td>就緒</td>\n<td>顯示主機連線狀態。</td>\n</tr>\n<tr>\n<td>執行中的虛…</td>\n<td>2</td>\n<td>「執行中的虛擬機器」數量，表示目前在此主機上運行的虛擬機器有 2 台。</td>\n</tr>\n<tr>\n<td>智慧工作站…</td>\n<td>0</td>\n<td>表示目前連接到此主機上運行的智慧工作站數量為 0。</td>\n</tr>\n<tr>\n<td>CPU 使…</td>\n<td>6.49%</td>\n<td>顯示主機的 CPU 使用情況。</td>\n</tr>\n<tr>\n<td>記憶體使用率</td>\n<td>13.4%</td>\n<td>顯示主機的記憶體使用比例。</td>\n</tr>\n<tr>\n<td>未同步物件</td>\n<td>0</td>\n<td>尚未同步至另一台主機的資料物件數量。具備 HA 容錯主機時，這是資料同步的重要檢查指標。</td>\n</tr>\n<tr>\n<td>RAID 狀態</td>\n<td>RAID #1 – 就緒</td>\n<td>顯示磁碟陣列及其狀態。</td>\n</tr>\n<tr>\n<td>RAID 空間使…</td>\n<td>40.60%</td>\n<td>顯示 RAID 空間使用相關百分比，應配合主機雲容量資訊評估剩餘空間。</td>\n</tr>\n</tbody></table></div>\n<p>表頭包含「…」的字樣是欄寬造成的文字省略，與表頭旁用來開啟下拉選單的「…」按鈕不同。</p>\n<h3>未同步物件的判讀</h3>\n<p>有 HA 容錯主機時，應優先核對配對兩端的連線與未同步物件數量：</p>\n<ol>\n<li>確認正在檢查正確的主機及所屬配對。</li>\n<li>查看「未同步物件」是否有尚未同步的資料。</li>\n<li>若數量不為 0，進入相關主機頁面，檢查連線、同步、儲存及事件資訊，追蹤數量與狀態變化。</li>\n<li>在資料同步狀態尚未釐清前，不應僅依主機顯示「正常」就進行角色轉換、關閉或重新啟動等變更。</li>\n</ol>\n<p>「未同步物件」為 0，僅表示此欄位目前沒有列出待同步物件；不代表已完成備份，也不代表所有容錯條件均已驗證。</p>\n<h2>智慧工作站列表</h2>\n<p>「智慧工作站」列表列出智慧文書工作站及智慧繪圖工作站。圖中兩台工作站的主機狀態皆為「正常」，但連線狀態為「離線」；判讀時應將主機狀態與連線狀態分開檢查。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">說明與截圖示例</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>核取方塊</td>\n<td>用於選取工作站項目。</td>\n</tr>\n<tr>\n<td>主機名稱</td>\n<td>工作站名稱，圖中為 IDV-E12 與 IDV-E21；點選名稱可進入該節點管理頁面。</td>\n</tr>\n<tr>\n<td>類型</td>\n<td>顯示智慧文書工作站或智慧繪圖工作站。</td>\n</tr>\n<tr>\n<td>主機狀態</td>\n<td>工作站狀態摘要，圖中為「正常」。</td>\n</tr>\n<tr>\n<td>連線</td>\n<td>工作站連線狀態，圖中為「離線」。</td>\n</tr>\n<tr>\n<td>CPU 使…</td>\n<td>工作站的 CPU 使用相關欄位，圖中顯示「–」，沒有可判讀的使用率。</td>\n</tr>\n<tr>\n<td>記憶體使用率</td>\n<td>工作站記憶體使用比例；圖中沒有顯示數值，不視為 0%。</td>\n</tr>\n<tr>\n<td>擁有者</td>\n<td>工作站所屬帳號，圖中分別為 IDV-E12 與 IDV-E21。</td>\n</tr>\n<tr>\n<td>綁定</td>\n<td>工作站綁定執行的虛擬機器，圖中分別為 IDV-E12-win10 與 IDV-E21-win10。</td>\n</tr>\n</tbody></table></div>\n<p>智慧工作站的擁有者與其綁定虛擬機器的擁有者必須是同一個帳號。核對綁定關係時，應另行確認虛擬機器的擁有者；僅憑虛擬機器名稱無法判定帳號是否相符。</p>\n<p>工作站顯示離線時，先確認目前是否預期應連線，再檢查電源、網路及該工作站管理頁面的狀態。主機狀態顯示「正常」不代表工作站目前可連線或可交付桌面。</p>\n<h2>統計與狀態卡片</h2>\n<h3>智慧工作站快取</h3>\n<p>卡片按工作站類型，列出「已授權」「未授權」「合計」：</p>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">類型</th>\n<th scope=\"col\">已授權</th>\n<th scope=\"col\">未授權</th>\n<th scope=\"col\">合計</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>智慧文書工作站</td>\n<td>1</td>\n<td>0</td>\n<td>1</td>\n</tr>\n<tr>\n<td>智慧繪圖工作站</td>\n<td>1</td>\n<td>0</td>\n<td>1</td>\n</tr>\n<tr>\n<td>合計</td>\n<td>2</td>\n<td>0</td>\n<td>2</td>\n</tr>\n</tbody></table></div>\n<p>此卡片呈現智慧工作站快取的授權統計，應與工作站列表及連線狀態分開判讀。圖中雖有授權數值，兩台工作站仍顯示離線；授權狀態不代表工作站目前已連線。</p>\n<h3>雲桌面授權資訊</h3>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">截圖示例</th>\n<th scope=\"col\">說明</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>授權數量</td>\n<td>60</td>\n<td>目前環境顯示的雲桌面授權數量。</td>\n</tr>\n<tr>\n<td>已開機數量</td>\n<td>0</td>\n<td>雲桌面的已開機數量，不是所有雲主機的開機數量。</td>\n</tr>\n<tr>\n<td>剩餘數量</td>\n<td>60</td>\n<td>當下顯示的剩餘雲桌面授權數量。</td>\n</tr>\n</tbody></table></div>\n<p>授權數量不等同可用的 CPU、記憶體或儲存容量。建立或啟動工作負載前，仍須確認資源條件及適用授權。</p>\n<h3>雲主機／雲桌面狀態資訊</h3>\n<p>此卡片依資源類型彙整「開機中」「關機」「暫停」及合計數量。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">類型</th>\n<th scope=\"col\">開機中</th>\n<th scope=\"col\">關機</th>\n<th scope=\"col\">暫停</th>\n<th scope=\"col\">合計</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>雲主機</td>\n<td>2</td>\n<td>11</td>\n<td>0</td>\n<td>13</td>\n</tr>\n<tr>\n<td>種子桌面</td>\n<td>0</td>\n<td>0</td>\n<td>0</td>\n<td>0</td>\n</tr>\n<tr>\n<td>雲桌面</td>\n<td>0</td>\n<td>0</td>\n<td>0</td>\n<td>0</td>\n</tr>\n<tr>\n<td>合計</td>\n<td>2</td>\n<td>11</td>\n<td>0</td>\n<td>13</td>\n</tr>\n</tbody></table></div>\n<p>圖中雲主機為 2 台開機、總共 13 台，其餘 11 台關機；種子桌面與雲桌面數量均為 0。這與雲桌面授權卡片的「已開機數量 0」並不矛盾，因為兩者統計的資源類型不同。</p>\n<p>主機列表的「執行中的虛擬機器」是單台主機的數量；本卡片則依虛擬資源類型彙整。多主機環境應核對各主機上的執行位置，不要將單一主機列的數值當成整個主機雲的總數。</p>\n<h3>不斷電系統資訊</h3>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n<thead>\n<tr>\n<th scope=\"col\">欄位</th>\n<th scope=\"col\">說明與判讀方式</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>不斷電系統 IP</td>\n<td>UPS 的連線位址；核對是否對應目前系統使用的 UPS。</td>\n</tr>\n<tr>\n<td>觸發斷電通知前的延遲時間 (秒)</td>\n<td>圖中為 600 秒，即 10 分鐘；這是通知延遲，不是 UPS 可供電 10 分鐘的保證。</td>\n</tr>\n<tr>\n<td>電池狀態</td>\n<td>圖中為「電池正常」，仍須配合電量與實際 UPS 狀態檢查。</td>\n</tr>\n<tr>\n<td>剩餘電量</td>\n<td>圖中為 100%；用於掌握電池電量，不直接換算成可維持服務的分鐘數。</td>\n</tr>\n<tr>\n<td>已供電時間 (秒)</td>\n<td>圖中為 0 秒；這是畫面回報值，不作為電池健康或續航能力的單一判斷依據。</td>\n</tr>\n</tbody></table></div>\n<p>巡檢時應特別檢查電池狀態與剩餘電量。若顯示低電量、異常或無法取得資料，應核對 UPS 實際狀態及第 7 章停電防護設定，確認供電條件後再安排主機變更。</p>\n<h2>開啟個別節點並確認異常</h2>\n<ol>\n<li>在主機或智慧工作站列表點選目標的主機名稱。</li>\n<li>確認進入正確節點的管理頁面，核對名稱、類型及所屬配對。</li>\n<li>依問題查看連線、資源、儲存、綁定或其他相關資訊。</li>\n<li>同時查看任務與事件記錄，保留對象名稱、發生時間及完整訊息。</li>\n<li>返回主機雲總覽，核對該節點的狀態與統計；需要變更時再依對應操作章節執行。</li>\n</ol>\n<p>狀態判讀應搭配監控、事件及維護紀錄；不要只依單一燈號、顏色或狀態文字決定維護作業。</p>\n<h2>主機雲動作選單</h2>\n<p>在右側「超融合主機雲」標題旁點選「動作」，可展開主機雲層級的下拉選單。</p>\n<figure class=\"figure-card cloud-status-menu-screen\"><img src=\"manual/03-acroflex-management/05-cloud-status/assets/screenshots/infra_cloud_status_act_chinese.png\" alt=\"主機雲動作選單中的重新啟動、關閉、移除及兩種韌體上傳入口\"><figcaption>圖 3.5-2　主機雲的「動作」下拉選單。重新啟動、關閉與移除的操作範圍是主機雲，不是列表中單一主機。</figcaption></figure>\n<h3>重新啟動主機雲</h3>\n<p>「重新啟動主機雲」會重新啟動主機雲中的所有主機，可能中斷管理連線及工作負載服務。</p>\n<p>執行前，先檢查是否有虛擬機器正在運行，以及是否有備份、還原、資料同步、韌體更新或其他重要任務正在執行。依既定維護程序安排工作負載及服務中斷，完成前置檢查後再進行操作。</p>\n<p>重新啟動後，待管理服務與相關主機恢復，再確認 VMS、主機連線、RAID、同步狀態及預期恢復的工作負載。詳細操作請參閱<a href=\"#3.25\">第 3.25 節</a>。</p>\n<h3>關閉主機雲</h3>\n<p>「關閉主機雲」會關閉主機雲中的所有主機。執行前同樣須檢查運行中的虛擬機器與重要任務，確認相關服務已依維護安排處理，並評估管理連線中斷的影響。</p>\n<p>關閉後應使用可用的管理資訊及實體設備狀態核對結果。瀏覽器連線中斷不能單獨證明所有主機均已關閉；後續開機方式與順序應依已確認的維護程序執行。詳細操作請參閱<a href=\"#3.26\">第 3.26 節</a>。</p>\n<h3>移除主機雲</h3>\n<div class=\"callout\"><p><strong>警告：</strong>「移除主機雲」會移除主機雲及其叢集設定，不能當成一般關機操作，也不能當成具有直接復原功能的操作。執行前必須確認資料保護、服務影響及經確認的復原方案。</p></div>\n<p>移除主機雲可能影響叢集設定及服務。即使儲存資料仍保留，也不代表原叢集、管理設定及服務可立即恢復。執行前須確認資料保護與復原安排；詳細操作與限制請參閱<a href=\"#3.27\">第 3.27 節</a>。</p>\n<p>移除主機雲與移除磁碟陣列是不同層級的操作。不得將刪除磁碟陣列自行併入移除主機雲的流程；也不得在缺少產品依據時，將磁碟陣列刪除描述為安全抹除資料的保證。</p>\n<h3>上傳韌體</h3>\n<p>「上傳韌體」用於將超融合主機的韌體檔案上傳至主機雲。上傳不等於已完成更新。</p>\n<p>更新前須先將目標主機切換為維護模式，再逐台更新超融合主機韌體。更新前應確認檔案適用性、主機角色、工作負載與任務狀態；每台完成後驗證版本及服務狀態，再處理下一台。</p>\n<p>相關操作請參閱第 3.16 節維護模式、<a href=\"#3.20\">第 3.20 節上傳韌體</a>及<a href=\"#3.21\">第 3.21 節更新超融合主機韌體</a>。具體切換與更新程序依各節確認內容執行。</p>\n<h3>上傳 AcroDesk 韌體</h3>\n<p>「上傳 AcroDesk 韌體」用於 AcroDesk 的韌體作業，與超融合主機韌體不同，不會因此更新超融合主機韌體。</p>\n<p>操作前確認所選檔案及目標是 AcroDesk。這個入口的名稱是「上傳」，不能把檔案上傳完成當成裝置更新完成。目前第三章尚未收錄 AcroDesk 韌體更新的操作章節；請依該裝置適用的正式維護程序確認更新流程及結果，待該章節納入本章目錄後再補上交叉引用。</p>\n<h2>巡檢與結果驗證</h2>\n<ol>\n<li>核對各類主機與工作站是否符合預期清單。</li>\n<li>檢查 VMS 服務所在主機、節點狀態及連線，針對離線節點開啟詳細頁面。</li>\n<li>有 HA 容錯主機時，檢查未同步物件與配對相關狀態。</li>\n<li>查看 RAID 狀態、容量及 CPU／記憶體使用情況。</li>\n<li>核對虛擬機器開機數量、雲桌面授權與工作站綁定帳號關係。</li>\n<li>檢查 UPS 電池狀態與剩餘電量，確認供電資訊可供判讀。</li>\n<li>對異常項目保留記錄並確認原因；完成維護後回到本頁，核對裝置、服務及相關任務結果。</li>\n</ol>\n<h2>注意事項</h2>\n<ul>\n<li>主機雲的重新啟動、關閉及移除作用於整體主機雲，操作前務必確認範圍。</li>\n<li>執行中的虛擬機器數、工作站授權、連線與主機狀態是不同指標，應交叉核對。</li>\n<li>有未完成任務、資料同步異常或供電問題時，先釐清原因，不反覆提交相同操作。</li>\n<li>主機名稱、帳號、數量、百分比及 UPS 設定均為截圖示例，不是部署預設值。</li>\n</ul>\n"
   },
   { id: "3.6", number: "3.6.", title: "混合主機狀態總覽", level: 2,
     keywords: "混合主機 超融合主機 主機資訊 主機資源 CPU 記憶體 網路卡 虛擬交換器 VLAN Active-Active Active-Standby Volume RAID HDD NVMe 快取 雲主機 虛擬機 智慧工作站 Spice RDP 外部 IP 埠號 維護模式 VMS 容錯 配對 同步 監控", lead: "本節說明如何在 AcroFlex Client 檢視超融合混合主機的基本資訊、資源、虛擬交換器、儲存、雲主機與智慧工作站連線狀態。內容以狀態檢視與欄位判讀為主，不在本節執行主機設定或狀態變更。", body: "<p>混合主機同時提供運算與儲存功能。若主機與另一台混合主機配對，應一併檢視配對兩端的連線、儲存及同步狀況；單一主機畫面不能單獨證明配對、鏡像或高可用性正常。</p>\n<h2>前置條件</h2>\n<ul><li>AcroFlex Client 已連線至預期管理的 AcroFlex 系統。</li><li>使用者具有檢視基礎架構及主機資訊的權限。</li><li>已確認要查看的混合主機名稱及其配對關係，避免將主機雲或其他類型主機的狀態誤認為目標主機狀態。</li><li>本節畫面所顯示的 IP、主機名稱、資源數值、韌體版本與工作負載均屬範例，不應直接套用至其他環境。</li></ul>\n<h2>開啟混合主機狀態頁面</h2>\n<ol><li>在 AcroFlex Client 的主機雲基礎架構管理區，展開「混合主機」分類。</li><li>若畫面依配對分組，先展開目標配對，再選取要檢視的混合主機。</li><li>確認工作區標題及主機基本資訊所指向的裝置，與預定檢視的主機相同。</li><li>依序查看「主機資訊」、「主機資源」、「主機虛擬交換器資訊」、「Volume 資源」、「監控」、「雲主機資訊」、「智慧工作站連線」及「外部 IP 設定」等頁籤。</li></ol>\n<p>檢視時應先確認主機身分，再判讀頁籤資訊。頁籤可供查看不代表其中所有指標均正常，也不代表使用者具有變更設定的權限。</p>\n<h2>主機基本資訊</h2>\n<p>主機資訊頁面將警示、主機基本資料、CPU、記憶體及網路卡資訊分區顯示。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_info_chinese.png\" alt=\"混合主機資訊頁面，包含警示、主機基本資料、CPU、記憶體與網路卡資訊\"></figure>\n<p>圖 3.6-1　混合主機資訊頁面範例。主機名稱、IP 位址、硬體規格及網路卡資料為截圖中的公開範例，實際值依部署環境而異。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">區域／欄位</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">警示－訊號</th><td>顯示警示所屬項目，例如網路或電源。應搭配等級及原因閱讀，不單憑訊號名稱判定故障原因。</td></tr><tr><th scope=\"row\">警示－等級</th><td>顯示該訊號的狀態，例如「警告」或「正常」。狀態是畫面目前回報，不取代實體設備或其他狀態頁的確認。</td></tr><tr><th scope=\"row\">警示－原因</th><td>說明畫面所列狀態的原因。截圖中的網路警告指出至少一張網卡狀態降級；發生時應進一步查看網路卡資訊與實際佈線。</td></tr><tr><th scope=\"row\">主機名稱</th><td>識別目前檢視的超融合主機。確認名稱與左側裝置樹選取項目一致。</td></tr><tr><th scope=\"row\">Portal IP 位址</th><td>顯示主機的 Portal IP 位址。其用途與路由方式依產品說明及實際部署確認；截圖中的 IP 僅為範例。</td></tr><tr><th scope=\"row\">叢集通訊 IP</th><td>顯示主機的叢集通訊位址。其網路用途與路由方式應依實際部署及網路規劃確認。</td></tr><tr><th scope=\"row\">狀態</th><td>顯示主機目前的系統狀態。應與連線、警示、配對及相關任務狀態交叉判讀。</td></tr><tr><th scope=\"row\">連線狀態</th><td>顯示管理介面所回報的主機連線狀況；「就緒」等狀態不能單獨證明所有服務或工作負載正常。</td></tr><tr><th scope=\"row\">未同步物件</th><td>顯示尚未完成同步的物件數量。若混合主機有容錯配對，應同時檢查配對另一端及相關任務；若沒有容錯主機，此欄可能不顯示或為 0，不能據此判定資料已同步至另一台主機。數值為 0 也不等同已完成備份或已驗證所有資料保護條件。</td></tr><tr><th scope=\"row\">韌體版本</th><td>顯示目前主機回報的韌體版本。若要進行更新或相容性判斷，應比對適用型號、版本與正式更新程序。</td></tr><tr><th scope=\"row\">CPU 資訊</th><td>顯示處理器型號、時脈及核心／執行緒數量等硬體資訊。截圖中的 <code>16C / 32T</code> 分別代表畫面標示的核心數及執行緒數，不等同實體 CPU 顆數；實際規格依主機型號而異。</td></tr><tr><th scope=\"row\">記憶體資訊</th><td>顯示記憶體總量，以及各插槽的時脈等資訊。畫面資料不代表可配置給工作負載的實際可用容量。</td></tr><tr><th scope=\"row\">網路卡資訊</th><td>依網路介面列出名稱、上線狀態、速度、最大速度、限制與 MAC 位址。MAC 位址可用於對照實體介面；截圖值為範例，實際值以所檢視主機為準。</td></tr></tbody></table></div>\n<p>網路卡的「上線」與「速度」應一併查看。若預期使用的介面顯示離線或速度為 <code>Unknown!</code>，先核對纜線、交換器埠、VLAN、介面指派及網路規劃；不要只憑此欄位便判定實體網卡故障。截圖中的「限制」選單可見自動及多種速度選項，但本節不變更該設定；限制選項的適用條件應依核准的網路設定程序確認。</p>\n<h2>主機資源</h2>\n<p>「主機資源」頁面將 CPU 使用率、網路流量、記憶體使用率及 GPU 資源分區呈現。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_resource_chinese.png\" alt=\"超融合混合主機資源頁面，顯示 CPU 使用率、網路流量、記憶體與 GPU 資源摘要\"></figure>\n<p>圖 3.6-2　主機資源頁面範例。CPU、流量與記憶體數值會隨系統負載變化，不是固定規格或效能保證。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">區域／欄位</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">CPU 使用率－平均使用率</th><td>顯示截圖取樣時的平均 CPU 使用率。應搭配各邏輯 CPU 的使用率及取樣時間判讀；短暫高值不一定表示持續性資源不足。</td></tr><tr><th scope=\"row\">CPU 使用率－CPU 01…</th><td>逐一顯示邏輯 CPU 的使用率。此處列出的邏輯 CPU 數量及百分比是畫面當下的讀值，不應直接當成實體處理器顆數。</td></tr><tr><th scope=\"row\">網路流量－名稱</th><td>顯示統計流量所屬的網路介面或虛擬交換器。應確認觀察對象與待診斷的網路相符。</td></tr><tr><th scope=\"row\">網路流量－接收／傳送</th><td>顯示接收與傳送方向的流量速率。截圖以 <code>Kb/s</code> 顯示，應依畫面單位閱讀，不與 <code>KB/s</code> 混用。</td></tr><tr><th scope=\"row\">網路流量－接收＋傳送</th><td>顯示收、送流量的合計摘要。此摘要不表示單一方向的流量，也不代表實體網路埠的額定頻寬。</td></tr><tr><th scope=\"row\">記憶體使用率－已使用／全部</th><td>顯示使用中的記憶體量與總量及其百分比。數值是畫面取樣時的用量，不等於可供新工作負載使用的完整餘裕。</td></tr><tr><th scope=\"row\">記憶體使用率－已配置／全部</th><td>顯示已配置的記憶體量與總量及其百分比。應與「已使用」分開閱讀；兩欄的計算口徑若需用於容量規劃，仍須依產品定義確認。</td></tr><tr><th scope=\"row\">GPU 資源分配量－已使用／全部</th><td>顯示 GPU 資源已使用數量與總數。GPU 資源指安裝於超融合主機、可分配給虛擬機器使用的 GPU；畫面顯示 <code>0 / 0</code> 時，不應僅據此推定主機未安裝 GPU，需再核對硬體及系統辨識狀態。</td></tr><tr><th scope=\"row\">重新整理</th><td>GPU 資源區提供「重新整理」按鈕。使用後應核對畫面是否更新，不將按鈕本身視為更新完成的證明。</td></tr></tbody></table></div>\n<p>進行資源檢視時，請記錄觀察時間、目標主機與相關工作負載。若要判斷趨勢，應在相同條件下觀察一段時間，並配合<a href=\"#3.7\">第 3.7 節「超融合主機監控功能」</a>及任務／事件資訊交叉確認；單張即時畫面不足以判斷持續性瓶頸。</p>\n<h2>主機虛擬交換器資訊</h2>\n<p>此頁面依網路群組顯示實體網路卡指派、聚合模式及虛擬交換器資料。截圖中的 IP、閘道及 DNS 為可公開的設定範例，不應直接套用至其他環境。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_vswitch_chinese.png\" alt=\"混合主機虛擬交換器資訊，顯示網路群組、已指派與可指派網卡、聚合模式及虛擬交換器欄位\"></figure>\n<p>圖 3.6-3　主機虛擬交換器資訊範例。IP 位址、閘道、DNS、VLAN ID 與網卡指派均應依實際網路規劃設定。</p>\n<h3>網路群組與實體網路卡</h3>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">說明</th></tr></thead><tbody><tr><th scope=\"row\">網路群組</th><td>一組網路卡及相關虛擬交換器設定的顯示區塊。截圖列出網路群組 1 與網路群組 2。</td></tr><tr><th scope=\"row\">已指派</th><td>已分配給該網路群組／虛擬交換器的實體網路卡。應確認指派介面與實際佈線及網路用途相符。</td></tr><tr><th scope=\"row\">可指派</th><td>尚未指派至該網路群組的網路卡清單。畫面列在「可指派」不代表該介面已連線或可立即投入使用。</td></tr><tr><th scope=\"row\">聚合模式</th><td>顯示該群組的網路卡綁定方式，例如 <code>Active-Standby</code> 或 <code>Active-Active</code>。</td></tr></tbody></table></div>\n<p><code>Active-Standby</code> 以一個連線埠承載主要流量，另一個埠待命；主要埠失效時可由待命埠接手。正常狀態下通常不會同時使用所有埠的頻寬。<code>Active-Active</code> 則讓多個已指派埠同時承擔流量，有機會提高整體可用頻寬；單一連線不一定能取得多個埠頻寬總和。依<a href=\"#2.3\">第 2.3 節</a>的網路設定說明，Active-Active 不採用 LACP，因此不應僅因使用此模式便在交換器端新增 LACP 群組；實際交換器埠、VLAN 與冗餘設計仍須配合部署架構確認。</p>\n<h3>虛擬交換器欄位</h3>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">虛擬交換器</th><td>顯示虛擬交換器名稱。名稱常包含 VLAN 等識別字樣，但名稱本身不是 VLAN 設定的完整依據。</td></tr><tr><th scope=\"row\">IP 位址</th><td>顯示此虛擬交換器使用的 IP 位址。請勿直接套用截圖值；依主機與網路規劃核對網段。</td></tr><tr><th scope=\"row\">子網路遮罩</th><td>顯示 IP 網段範圍所使用的遮罩。須與 IP 位址及相連網路規劃一致。</td></tr><tr><th scope=\"row\">閘道器</th><td>顯示此網路的閘道設定。是否需要閘道及預設路由優先順序，應依該網路用途判定。</td></tr><tr><th scope=\"row\">VLAN 識別碼</th><td>顯示此虛擬交換器使用的 VLAN 識別碼。截圖中的數值為該環境設定範例，不應直接套用；VLAN ID 也不等同於 IP 網段。</td></tr><tr><th scope=\"row\">度量指標</th><td>顯示路由 Metric。依本專案<a href=\"#2.3\">第 2.3 節</a>設定說明，Metric 影響預設閘道的路由優先順序；數值應依網路設計核定。</td></tr><tr><th scope=\"row\">主要 DNS／次要 DNS</th><td>顯示名稱解析伺服器設定。截圖欄位留白或顯示符號時，不應推定其他 DNS 已自動生效。</td></tr></tbody></table></div>\n<p>若需設定多個虛擬交換器，需搭配 VLAN。網路端須使用具 VLAN 管理功能的 L2 或以上交換器，並由網路管理者確認連接埠模式、允許通過的 VLAN ID、上游連線與路由設計；主機端與交換器端的 VLAN 設定必須一致。不同網路的 IP 網段不得重複。網路設定步驟及設定後的連線影響，請依<a href=\"#2.3\">第 2.3 節「設定網路」</a>及核准的網路變更程序處理。</p>\n<p>若畫面顯示某網路群組沒有虛擬交換器，這只表示截圖當下該區塊未列出虛擬交換器；不能據此推定其網路卡故障、未使用或可安全指派。</p>\n<h2>Volume 資源</h2>\n<p>「Volume 資源」頁面可檢視 RAID、磁碟及 NVMe 裝置資訊。NVMe 裝置作為磁碟陣列快取使用，因此此區也用於查看相關快取裝置狀態。請以畫面所選主機為對象閱讀；本節只判讀狀態，不執行定位、重建、移除或其他儲存操作。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_volume_chinese.png\" alt=\"Volume 資源頁面，顯示 RAID 狀態、HDD 清單與 NVMe 裝置資訊\"></figure>\n<p>圖 3.6-4　Volume 資源頁面範例。磁碟型號、序號、容量與狀態均依實際設備而異，不應單憑截圖作為採購或維修規格依據。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">區域／欄位</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">RAID 識別碼</th><td>識別 RAID 陣列。應與後續磁碟清單及主機相符。</td></tr><tr><th scope=\"row\">容錯層級</th><td>顯示陣列的 RAID 層級，例如截圖中的 RAID 5。此欄描述目前畫面呈現的組態，不代表陣列已具備完整保護或沒有降級。</td></tr><tr><th scope=\"row\">狀態</th><td>顯示陣列目前回報狀態。截圖中的「就緒」是範例狀態；發生降級、重建或錯誤時，應依正式儲存維護程序處理。</td></tr><tr><th scope=\"row\">操作</th><td>截圖提供磁碟或 RAID 的「定位」入口。定位用來協助辨認實體裝置；不應將定位按鈕誤認為修復、重建或資料保護操作。</td></tr><tr><th scope=\"row\">硬碟（HDD）－插槽</th><td>顯示磁碟所在的插槽編號，用於對照機箱位置。</td></tr><tr><th scope=\"row\">硬碟－容量</th><td>顯示裝置容量。畫面值可能是裝置標示容量或系統呈現值，不宜直接等同 RAID 可用容量。</td></tr><tr><th scope=\"row\">硬碟－廠商／型號</th><td>顯示裝置廠商及型號，用於辨識裝置規格；實際相容性仍須依設備型號及產品支援資訊確認。</td></tr><tr><th scope=\"row\">硬碟－狀態／操作</th><td>顯示磁碟狀態及可用的定位入口。狀態應與 RAID 整體狀態一併判讀。</td></tr><tr><th scope=\"row\">NVMe－SN.</th><td>顯示 NVMe 裝置序號，用於識別實體裝置。</td></tr><tr><th scope=\"row\">NVMe－型號</th><td>顯示 NVMe 裝置型號。</td></tr><tr><th scope=\"row\">NVMe－類型（使用方式）</th><td>顯示 NVMe 裝置目前設定的用途，可為「未使用」、「讀取快取」或「寫入快取」。截圖中的 <code>none</code> 表示該裝置目前為未使用；此欄描述設定用途，不是裝置健康狀態。</td></tr><tr><th scope=\"row\">NVMe 狀態</th><td>顯示 NVMe 裝置目前回報的狀態，可為「不適用」、「離線」或「上線」。截圖顯示「不適用」；此標示不應單獨作為故障或正常的判定依據。</td></tr></tbody></table></div>\n<p>「類型」與「NVMe 狀態」代表不同資訊：前者是裝置設定用途，後者是目前狀態。若要判斷快取狀況，應一併核對 NVMe 狀態、RAID／Volume 狀態及相關事件。</p>\n<h2>監控</h2>\n<p>混合主機的監控介面及其指標說明另列於<a href=\"#3.7\">第 3.7 節「超融合主機監控功能」</a>。本節不重複說明監控指標，也不以資源摘要取代監控趨勢。若從本節發現異常，可先記錄主機名稱、觀察時間與頁面狀態，再依<a href=\"#3.7\">第 3.7 節</a>檢視監控資訊。</p>\n<h2>雲主機資訊</h2>\n<p>「雲主機資訊」頁面列出執行於該主機的雲主機／虛擬機器。截圖中的帳號及雲主機名稱是公開範例；實際環境應以管理介面所顯示的資料為準。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_vminfo_chinese.png\" alt=\"雲主機資訊清單，顯示擁有者、雲主機名稱、狀態、連線狀態及其他欄位\"></figure>\n<p>圖 3.6-5　雲主機資訊清單範例。連線狀態與電源狀態是不同欄位，應分別判讀。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">擁有者</th><td>顯示該雲主機的擁有者或管理帳號。截圖中的帳號為公開範例，實際擁有者依部署環境而異。</td></tr><tr><th scope=\"row\">雲主機名稱</th><td>識別雲主機或虛擬機器。應確認名稱與要檢查的工作負載相符。</td></tr><tr><th scope=\"row\">狀態</th><td>顯示雲主機的電源或執行狀態，例如畫面中的「開機」。這不等同於使用者已連線。</td></tr><tr><th scope=\"row\">連線狀態</th><td>表示該虛擬機器是否有使用者透過 Spice 或 RDP 連線。未連線不表示虛擬機器已關機。</td></tr><tr><th scope=\"row\">背景工作</th><td>顯示雲主機相關的背景工作狀態。截圖欄位未呈現具體工作內容時，不推測任務類型或結果。</td></tr><tr><th scope=\"row\">GPU 使用量</th><td>顯示 GPU 使用摘要；若表頭因欄寬而省略，應在介面中確認完整欄名。不要將 GPU 使用量與主機 GPU 總資源混為一談。</td></tr><tr><th scope=\"row\">預設執行主機</th><td>顯示雲主機預設的執行主機資訊。其欄位意義與目前實際執行位置是否相同，需依產品定義判讀。</td></tr><tr><th scope=\"row\">描述</th><td>顯示該雲主機的補充說明。截圖中的短橫線表示此列未呈現描述文字，不代表有錯誤。</td></tr></tbody></table></div>\n<p>檢視雲主機狀態時，應分別確認執行狀態、使用者連線狀態及背景工作，不以其中任一欄位代替其餘狀態。</p>\n<h2>智慧工作站連線</h2>\n<p>「智慧工作站連線」頁面包含已連線智慧工作站清單，以及同步數量上限、外部通訊頻道與外部快取頻道等資訊。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_idvinfo_chinese.png\" alt=\"智慧工作站連線頁面，顯示工作站清單、同步設定與外部通訊及快取頻道\"></figure>\n<p>圖 3.6-6　智慧工作站連線頁面範例。工作站名稱、擁有者及頻道設定為截圖中的公開範例。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">主機名稱</th><td>顯示智慧工作站或連線端的名稱。</td></tr><tr><th scope=\"row\">擁有者</th><td>顯示工作站擁有者或管理帳號。應避免在公開文件中保留可識別個人的帳號。</td></tr><tr><th scope=\"row\">綁定的桌面</th><td>顯示工作站所綁定的雲桌面。確認此欄與預期使用者及桌面相符。</td></tr><tr><th scope=\"row\">快取狀態</th><td>顯示本地快取相關狀態。若畫面顯示「作用中」，只代表該欄目前呈現此狀態；快取資料完整性及使用者端服務仍須依產品定義另行確認。</td></tr><tr><th scope=\"row\">同步狀態</th><td>顯示智慧工作站與伺服器端的同步狀況。截圖中的「等待同步回伺服器」是當下狀態示例，不等同同步已完成。</td></tr><tr><th scope=\"row\">操作</th><td>截圖提供「自動移轉」及「移轉」入口。這些按鈕的執行條件、資料影響及完成判定未由截圖證實；本節不提供操作步驟。</td></tr><tr><th scope=\"row\">描述</th><td>顯示工作站的補充說明。</td></tr></tbody></table></div>\n<p>「智慧工作站同步數量上限」表示可同時同步的智慧工作站數量。畫面預設值為 <code>100</code>，最小值為 <code>1</code>；建議上限需按系統規模估算，每台混合主機或儲存主機約以支援 100 台同步工作站作為規劃參考，再依這類主機的數量調整。這是容量規劃參考，不代表所有版本的欄位都接受相同最大值；可輸入範圍以目前管理介面的欄位限制為準。同步數量增加會提高 CPU 與網路頻寬需求。本節的頻寬估算以每台同時同步的智慧工作站預留 <code>100 Mbps</code> 為基準：</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">同時同步的工作站數</th><th scope=\"col\">預估總頻寬</th><th scope=\"col\">計算方式</th></tr></thead><tbody><tr><th scope=\"row\">100 台</th><td>10,000 Mbps（10 Gbps）</td><td>100 台 × 100 Mbps／台</td></tr><tr><th scope=\"row\">100 台、由 2 台混合主機或儲存主機分擔</th><td>每台主機約 5,000 Mbps（5 Gbps）</td><td>10,000 Mbps ÷ 2 台，假設流量平均分配</td></tr></tbody></table></div>\n<p>智慧工作站會自動分配至兩台混合主機或儲存主機，因此規劃兩台主機共同承擔 100 台同步工作站時，可先按每台約 5 Gbps 估算。此為頻寬規劃估算，不是產品保證值；實際流量、分配比例、其他工作負載與網路額外負荷仍須納入驗證。每台約 100 台是容量規劃參考值，不應直接視為系統硬性限制或服務容量保證。</p>\n<h3>外部通訊頻道與外部快取頻道</h3>\n<p>當 AcroFlex 位於防火牆或 IP 分享器後方，若要讓外部網路的智慧工作站連線，需設定外部通訊頻道；若要讓外部工作站進行快取同步，則需設定外部快取頻道。畫面中的輸入區可填入外部 IP 位址或網域名稱與埠號，並可新增多筆對外設定。這些欄位是告知 AcroFlex 系統外部防火牆／網路所使用的位址與埠號，AcroFlex 會將設定資訊提供給外部智慧工作站，讓用戶端依據資訊連線；這項設定不會代替管理者在防火牆建立允許規則。</p>\n<p>若智慧工作站位於內網，AcroFlex 會依設定直接提供連線資訊，不需另設外部通訊頻道或外部快取頻道。內外網的判定及實際網路路徑仍應依部署拓撲確認。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">區域／欄位</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">外部通訊頻道－IP／網域名稱</th><td>輸入外部可到達的 IP 位址或網域名稱。依實際外部網路規劃填寫。</td></tr><tr><th scope=\"row\">外部通訊頻道－埠號</th><td>本節索引列出的預設埠號為 <code>445</code>；部署時仍須確認產品版本、外部防火牆及網路政策。</td></tr><tr><th scope=\"row\">外部快取頻道－IP／網域名稱</th><td>輸入供外部快取同步連線使用的 IP 位址或網域名稱。</td></tr><tr><th scope=\"row\">外部快取頻道－埠號</th><td>本節索引列出的預設埠號為 <code>1654</code>；部署時仍須確認產品版本、外部防火牆及網路政策。</td></tr><tr><th scope=\"row\">主機 IP</th><td>清單中顯示要對應的主機位址。應核對位址與外部入口所指向的主機相符；截圖中的值為環境範例。</td></tr><tr><th scope=\"row\">狀態</th><td>顯示該頻道設定或連線的狀態。截圖未提供足以定義各狀態值的說明，依實際介面及產品文件判讀。</td></tr><tr><th scope=\"row\">操作</th><td>顯示該筆設定可用的操作入口。截圖未顯示操作結果，本節不推測新增或修改後的行為。</td></tr></tbody></table></div>\n<p>外部通訊頻道與外部快取頻道用途不同，不應互換埠號或網路規則。截圖顯示尚未設定外部頻道位址時，對應清單會提示「沒有外部通訊頻道位址」或「沒有外部快取頻道位址」；這表示目前沒有該類外部位址設定，不應單憑提示判定服務故障。建立外部設定後，仍須由網路管理者在防火牆開放相應埠號，並確認對外名稱／位址、外部埠號、轉送目標與主機端設定一致。</p>\n<h2>外部 IP 設定與 Spice 連線埠</h2>\n<p>「外部 IP 設定」頁面用於設定外部 AcroViewer 透過 Spice Protocol 連線至此主機上虛擬機器時使用的對外位址及埠號範圍。以下截圖中的外部 IP 為公開範例，實際設定應依部署的防火牆及網路規劃核對。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_external_ip_chinese.png\" alt=\"外部 IP 設定頁面，顯示外部位址、起始埠號、埠號個數及既有設定清單\"></figure>\n<p>圖 3.6-7　外部 IP 與埠號範圍設定範例。請勿將截圖中的位址與埠號直接套用到其他環境。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">說明</th></tr></thead><tbody><tr><th scope=\"row\">外部 IP</th><td>輸入或顯示外部用戶端可連線的 IP 位址。此位址須依防火牆、NAT 與 DNS 規劃確認，不可照抄範例。</td></tr><tr><th scope=\"row\">起始埠號</th><td>指定連線埠範圍的起始值。埠號配置需能容納每台虛擬機器使用的 Spice 連線埠。</td></tr><tr><th scope=\"row\">個數</th><td>指定要建立或配置的連線埠數量。截圖中的數字只是該環境範例，不代表每個部署所需數量。</td></tr><tr><th scope=\"row\">結束埠號</th><td>清單中顯示該筆埠號範圍的結束值。應與起始值及個數相符，並確認未與其他服務或轉送規則衝突。</td></tr><tr><th scope=\"row\">操作</th><td>清單提供該筆設定的操作入口。變更前應確認影響的虛擬機器與現有連線。</td></tr></tbody></table></div>\n<p>提供的產品規則，每一台虛擬機器對應三個使用 TCP 的 Spice 連線埠：</p>\n<ol><li>基準 Spice 埠：未加密的 Spice 連線埠。</li><li>基準埠加 <code>1</code>：加密的 Spice 連線埠。</li><li>基準埠加 <code>1000</code>：Web Spice 連線埠；Web Spice 透過 HTTPS 傳輸。</li></ol>\n<p>例如，基準埠若為 <code>5900</code>，對應埠依序為 <code>5900</code>、<code>5901</code> 與 <code>6900</code>，三者均使用 TCP。防火牆須依上述規則開放對應 TCP 埠。第一個 Spice 埠本身未加密，第二個是加密的 Spice 埠，第三個 Web Spice 埠透過 HTTPS 傳輸；不可將 TCP 傳輸與應用層加密混為一談。具體外部 NAT 轉送關係仍須依實際網路拓撲及產品要求核對。</p>\n<h2>一般模式與維護模式下的動作</h2>\n<p>主機名稱旁的「動作」下拉選單會依主機狀態顯示可用或不可用項目。以下只說明截圖可見的選單文字與狀態差異，不在本節執行選單操作。灰色項目表示目前不可操作；實際可用性仍以目前主機狀態、權限及介面回應為準。</p>\n<h3>一般模式</h3>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_normal_chinese.png\" alt=\"一般模式下混合主機的動作選單\"></figure>\n<p>圖 3.6-8　一般模式下的「動作」選單範例；灰色項目代表此畫面中不可操作。</p>\n<p>截圖可見的選單項目包括：</p>\n<ul><li>設成維護模式、設成一般模式。</li><li>重新啟動主機、將主機關機。</li><li>區網喚醒。</li><li>虛擬交換器、更新韌體、定位。</li><li>取代主機、強制成為主要。</li></ul>\n<p>下表整理截圖中一般模式與維護模式的可操作狀態。灰色項目表示該模式畫面中不可操作；這是截圖顯示的狀態，不代表所有版本、角色或部署均有相同規則。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">動作</th><th scope=\"col\">一般模式截圖</th><th scope=\"col\">維護模式截圖</th></tr></thead><tbody><tr><th scope=\"row\">設成維護模式</th><td>可操作</td><td>不可操作</td></tr><tr><th scope=\"row\">設成一般模式</th><td>不可操作</td><td>可操作</td></tr><tr><th scope=\"row\">重新啟動主機</th><td>不可操作</td><td>可操作</td></tr><tr><th scope=\"row\">將主機關機</th><td>不可操作</td><td>可操作</td></tr><tr><th scope=\"row\">區網喚醒</th><td>可操作</td><td>可操作</td></tr><tr><th scope=\"row\">虛擬交換器</th><td>不可操作</td><td>可操作</td></tr><tr><th scope=\"row\">更新韌體</th><td>不可操作</td><td>可操作</td></tr><tr><th scope=\"row\">定位</th><td>可操作</td><td>可操作</td></tr><tr><th scope=\"row\">取代主機</th><td>不可操作</td><td>不可操作</td></tr><tr><th scope=\"row\">強制成為主要</th><td>不可操作</td><td>不可操作</td></tr></tbody></table></div>\n<h3>特殊動作的用途</h3>\n<p>「取代主機」與「強制成為主要」屬於影響主機角色或配對關係的特殊動作。以下說明整理用途，不是執行程序；兩張截圖中這兩個項目均呈灰色，實際可用條件與操作流程應以適用版本的正式程序為準。</p>\n<ul><li><strong>取代主機</strong>：當混合主機或儲存主機的磁碟陣列損壞，或需以替代主機取代原主機，且磁碟陣列已完成重建後，使用此功能將新主機或新陣列帶回原主機在系統中的位置。此處不涵蓋重建方式、配對檢查或資料驗證步驟；執行前須依專用維護程序確認適用條件與資料保護狀態。</li><li><strong>強制成為主要</strong>：若第一對混合主機或儲存主機中沒有任何一台正在執行 VMS 服務，管理者可選擇其中一台，強制其執行 VMS 服務並成為主要主機。此操作可能改變服務角色；本節不推定其對資料同步、服務可用性或復原的影響，也不提供執行步驟。應先確認專用程序、影響範圍及必要的復原安排。</li></ul>\n<p>需要進行模式切換、重新啟動、關機、韌體更新或主機角色變更時，請參閱各自的專章；本節僅呈現選單項目與畫面可用狀態，不提供執行程序。</p>\n<h3>維護模式</h3>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_maintance_chinese.png\" alt=\"維護模式下混合主機的動作選單\"></figure>\n<p>圖 3.6-9　維護模式下的「動作」選單範例；灰色項目代表此畫面中不可操作。</p>\n<p>截圖同樣列出維護模式、一般模式、重新啟動主機、將主機關機、區網喚醒、虛擬交換器、更新韌體、定位、取代主機及強制成為主要等項目。與一般模式畫面相比，可用性呈現不同；應以目前主機的實際狀態與介面回應確認，不可只依截圖推定所有系統版本的操作規則。</p>\n<h2>狀態檢查與異常記錄</h2>\n<p>檢視主機狀態時，可依下列順序整理資訊：</p>\n<ol><li>記錄主機名稱、配對關係及檢視時間。</li><li>查看警示、主機狀態、連線狀態及未同步物件。</li><li>查看 CPU、記憶體、網路及 GPU 資源摘要；如需趨勢判讀，轉至監控頁面及<a href=\"#3.7\">第 3.7 節</a>。</li><li>查看虛擬交換器與實體網卡的上線、指派及速率狀態。</li><li>查看 RAID、磁碟及 NVMe 狀態；對異常項目記錄畫面訊息與裝置位置，不執行未核准的磁碟操作。</li><li>查看雲主機與智慧工作站的執行、連線及同步狀態。</li><li>如需追查事件，記錄發生時間、主機名稱及事件原文，再至系統提供的事件或任務記錄核對。</li></ol>\n<p>若配對中的任一主機異常，應同時檢查另一端狀態與同步資訊。未同步物件為 0、網路狀態為正常或單一主機顯示就緒，都不能單獨證明鏡像、高可用或服務完整性已驗證。</p>\n<h2>注意事項與限制</h2>\n<ul><li>本節是狀態檢視說明，不是設定變更或故障修復程序。請勿由狀態頁直接推導重啟、關機、重新指派網卡、重建 RAID 或變更外部埠號的操作步驟。</li><li>混合主機是否有配對、鏡像及高可用能力，須依實際組態與兩端狀態確認；不可把單一主機截圖視為服務不中斷保證。</li><li>若混合主機沒有容錯主機，未同步物件可能不顯示或顯示為 0，因為沒有另一台配對主機需要同步；此值不能解讀為資料已同步至另一台主機。若混合主機具鏡像配對，維護前須確認配對另一台主機可提供服務並檢查同步狀態。</li><li>提供的組態說明，儲存主機以兩台同時存在；檢視儲存主機時應核對兩台主機及配對狀態。運算主機可加入或移除且不影響資料，但這不代表移除時不會影響工作負載或服務；實際變更應遵循對應操作章節及前置檢查。</li><li>未同步物件、連線狀態、資源使用率與網卡警示是不同資訊，應分別解讀並交叉確認。</li><li>主機資源與裝置狀態會隨工作負載及時間改變。截圖不能替代即時檢查、歷史趨勢或實體設備檢查。</li></ul>\n<p>-</p>" },
   { id: "3.7", number: "3.7.", title: "超融合主機監控功能", level: 2,
-    keywords: "超融合主機 監控 CPU 處理器 核心平均時脈 記憶體 RAM 快取 網路 虛擬交換器 RAID Volume IOPS 延遲 傳送 接收 封包 取樣頻率 時間範圍 自訂區間 統計 趨勢", lead: "本節說明如何透過 AcroFlex Client 的「監控」頁面檢視單一超融合主機的 CPU、記憶體、網路與 RAID 資源資訊。畫面以統計表格和時間序列圖呈現所選期間的最新值、最小值、平均值及最大值，可用於觀察資源變化；監控數值本身不等同於故障診斷或告警判定。", body: "<p>本節聚焦個別主機的資源監控。整體營運資訊請參閱<a href=\"#3.3\">第 3.3 節</a>；主機雲狀態請參閱<a href=\"#3.5\">第 3.5 節</a>；混合主機資訊及資源詳細欄位請參閱<a href=\"#3.6\">第 3.6 節</a>及第 3.20–3.22 節。</p>\n<h2>前置條件與適用範圍</h2>\n<ul><li>AcroFlex Client 已連線至要檢視的 AcroFlex 系統，且使用者具備查看主機及監控資訊的權限。</li><li>已確認主機名稱及主機類型。監控頁面的各項資料是依所選主機顯示，切換主機後應重新確認畫面標題。</li><li>本節截圖顯示的名稱、數值與時間為操作畫面範例，會隨主機、負載及觀察時間改變，不應視為固定規格或效能承諾。</li></ul>\n<h2>開啟監控頁面</h2>\n<ol><li>在 AcroFlex Client 中選取要檢視的超融合主機。</li><li>確認頁面上方顯示的主機名稱與目標一致。</li><li>在主機資訊頁籤列選取「監控」。</li><li>在監控頁面選擇「概觀」、「CPU」、「記憶體」、「網路」或「RAID」項目，再依需要設定資料範圍。</li></ol>\n<p>截圖顯示「監控」是所選主機頁籤列中的一個頁籤。若頁面沒有顯示監控資訊，先確認所選主機、連線狀態及帳號權限。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_overview_chinese.png\" alt=\"超融合主機監控概觀，顯示 CPU、記憶體、網路與 RAID 統計表\"></figure>\n<p>圖 3.7-1　監控概觀範例。資料依所選主機及目前期間統計；畫面數值不是固定容量或告警門檻。</p>\n<h2>監控頁面共用控制項</h2>\n<p>概觀與各資源詳細頁面均提供項目、範圍、重新整理及時間區間控制。應先確認主機、監控項目和時間範圍，再比較圖表或統計表中的數值。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">控制項</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">項目</th><td>選擇監控內容。截圖可見「概觀」、「CPU」、「記憶體」、「網路」及「RAID」等項目；各項目顯示的資料不同。</td></tr><tr><th scope=\"row\">範圍</th><td>選擇圖表的時間範圍。選項包含「目前」、「日」、「週」、「月」及「年」；「目前」表示從現在往前一小時。日、週、月、年的實際資料彙整粒度應以圖表時間軸為準。</td></tr><tr><th scope=\"row\">重新整理</th><td>手動要求更新目前頁面的監控資料。按鈕操作後應查看資料產生時間及表格／圖表是否更新；單次點選不代表資料來源或監控服務已完成健康檢查。</td></tr><tr><th scope=\"row\">資料產生時間</th><td>顯示本頁監控資料的產生時間及時區。截圖顯示叢集時區為 <code>Asia/Taipei</code>，並標示每 60 秒自動更新。監控資料每 20 秒取樣一次；資料取樣頻率與頁面自動更新頻率不同。時間戳記用於判斷資料新舊；其他叢集的時區設定可能不同。</td></tr><tr><th scope=\"row\">自訂起始／自訂結束</th><td>輸入欲查詢的起訖時間。起訖值應構成有效時間區間，且不得晚於目前時間。畫面提示使用叢集時區，查詢期間最多 366 天。</td></tr><tr><th scope=\"row\">套用自訂區間</th><td>套用自訂起訖時間後，依指定區間查看監控資料。套用後應檢查圖表橫軸及資料產生時間，確認查詢期間符合預期。</td></tr><tr><th scope=\"row\">圖表下方範圍滑桿</th><td>調整圖表中可見的時間範圍。縮放或拖曳後，應同時查看橫軸時間及統計表，避免將縮放後的片段誤認為完整查詢期間。</td></tr><tr><th scope=\"row\">上一層／重設為原預設範圍</th><td>圖表的導覽控制，可返回上一個顯示範圍或回到預設範圍。其作用是調整圖表檢視，不會改變主機資源設定。</td></tr></tbody></table></div>\n<p>監控資料每 20 秒取樣一次，頁面則每 60 秒自動更新一次；兩者是不同的頻率。若資料中斷，中斷期間的資料會以空白呈現，不應將空白解讀為數值 0 或正常狀態。</p>\n<h2>監控概觀</h2>\n<p>「概觀」以四個統計區塊摘要 CPU、記憶體、網路及 RAID 資料。每一區塊上方顯示區塊名稱及目前狀態；表格以「項目、最新、最小、平均、最大、單位」列出統計值。比較不同期間時，應確認範圍相同，並以各列單位解讀數值。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n  <thead>\n    <tr>\n      <th scope=\"col\">區塊</th>\n      <th scope=\"col\">欄位／指標</th>\n      <th scope=\"col\">說明</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th scope=\"row\" rowspan=\"2\">CPU</th>\n      <td>整體使用率</td>\n      <td>顯示所選期間的 CPU 整體使用率統計，單位為百分比（<code>%</code>）。應與核心平均時脈及詳細 CPU 圖表一併觀察。</td>\n    </tr>\n    <tr>\n      <td>核心平均時脈</td>\n      <td>顯示 CPU 核心平均時脈的統計值，單位為 MHz。時脈與使用率代表不同資訊，不應以時脈高低單獨推斷負載或故障。</td>\n    </tr>\n    <tr>\n      <th scope=\"row\" rowspan=\"5\">記憶體</th>\n      <td>整體系統已佔用記憶體</td>\n      <td>顯示系統已佔用記憶體量。</td>\n    </tr>\n    <tr>\n      <td>整體快取記憶體</td>\n      <td>顯示快取記憶體量。</td>\n    </tr>\n    <tr>\n      <td>整體已使用容量</td>\n      <td>顯示已使用記憶體容量；該容量包含已使用記憶體與快取記憶體。</td>\n    </tr>\n    <tr>\n      <td>整體使用率</td>\n      <td>顯示已使用記憶體與快取記憶體占總記憶體容量的比例，單位為百分比（<code>%</code>）。</td>\n    </tr>\n    <tr>\n      <td>整體總容量</td>\n      <td>顯示主機記憶體總容量。此值為畫面監控資料，不等於可供新工作負載使用的容量。</td>\n    </tr>\n    <tr>\n      <th scope=\"row\" rowspan=\"4\">網路</th>\n      <td>整體傳送速率</td>\n      <td>顯示所涵蓋虛擬交換器網路的送出資料速率，單位依畫面顯示為 Bps。</td>\n    </tr>\n    <tr>\n      <td>整體傳送封包速率</td>\n      <td>顯示所涵蓋虛擬交換器網路的送出封包速率，單位為 <code>pps</code>（每秒封包數）。</td>\n    </tr>\n    <tr>\n      <td>整體接收速率</td>\n      <td>顯示所涵蓋虛擬交換器網路的接收資料速率，單位依畫面顯示為 Bps。</td>\n    </tr>\n    <tr>\n      <td>整體接收封包速率</td>\n      <td>顯示所涵蓋虛擬交換器網路的接收封包速率，單位為 <code>pps</code>。</td>\n    </tr>\n    <tr>\n      <th scope=\"row\" rowspan=\"6\">RAID</th>\n      <td>整體讀取 IOPS</td>\n      <td>顯示磁碟陣列讀取操作的每秒輸入／輸出次數統計。</td>\n    </tr>\n    <tr>\n      <td>整體讀取速率</td>\n      <td>顯示磁碟陣列讀取資料速率，單位依畫面顯示為 Bps。</td>\n    </tr>\n    <tr>\n      <td>整體寫入延遲</td>\n      <td>顯示磁碟陣列寫入延遲統計，單位為毫秒（<code>ms</code>）。</td>\n    </tr>\n    <tr>\n      <td>整體寫入 IOPS</td>\n      <td>顯示磁碟陣列寫入操作的每秒輸入／輸出次數統計。</td>\n    </tr>\n    <tr>\n      <td>整體寫入速率</td>\n      <td>顯示磁碟陣列寫入資料速率，單位依畫面顯示為 Bps。</td>\n    </tr>\n    <tr>\n      <td>整體讀取延遲</td>\n      <td>顯示磁碟陣列讀取延遲統計，單位為 <code>ms</code>。</td>\n    </tr>\n  </tbody>\n</table></div>\n<p>各區塊的狀態標示（例如「正常」）是該畫面當下提供的狀態資訊。截圖沒有提供狀態計算方式或告警門檻；若數值變化或狀態異常，應另查主機狀態及事件資訊，不以此狀態單獨判定故障原因。</p>\n<h2>CPU 資源監控</h2>\n<p>選取「CPU」後，頁面以時間序列圖呈現所選 CPU 資料，圖下方另有可見資料序列統計表。左側資料序列區可搜尋、全選、清除及勾選要呈現的項目；截圖中可見「整體使用率」、「核心平均時脈」及 CPU 核心相關序列。勾選的項目會呈現在圖表中，左側清單可向下捲動查看更多核心序列。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_cpu_chinese.png\" alt=\"CPU 監控頁面，顯示可選資料序列、時間序列圖與統計表\"></figure>\n<p>圖 3.7-2　CPU 資源詳細監控範例。圖例、縱軸單位與統計表應配合所選資料序列閱讀。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">指標／區域</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">整體使用率</th><td>顯示 CPU 整體使用率，單位為百分比（<code>%</code>）。依時間序列觀察變化；單一瞬間的尖峰不能單獨證明持續性 CPU 資源不足。</td></tr><tr><th scope=\"row\">核心平均時脈</th><td>顯示 CPU 核心平均時脈，單位為 MHz。與整體使用率分別代表時脈及使用比例，兩者應分開判讀。</td></tr><tr><th scope=\"row\">CPU 核心－使用率</th><td>可依核心查看使用率資料。勾選特定核心後，圖表呈現對應序列；不同核心的數值不代表整體使用率。</td></tr><tr><th scope=\"row\">圖表縱軸</th><td>截圖中左側刻度以 MHz 表示，右側刻度以百分比表示。解讀折線時，先依圖例辨認資料序列，再對照相應單位軸。</td></tr><tr><th scope=\"row\">可見資料序列統計</th><td>依序列列出項目、對應狀態、最新、最小、平均、最大及單位。截圖中的「已對應」是序列對應狀態，不是 CPU 健康或告警結論。</td></tr><tr><th scope=\"row\">圖表時間滑桿</th><td>可縮放或移動目前圖表可見範圍。此操作只改變圖表檢視區間，不改變監控資料或主機設定。</td></tr></tbody></table></div>\n<p>若要比較 CPU 使用率與時脈，應先確認兩條序列在相同時間範圍內，並檢查圖例、雙縱軸單位及統計表中的單位。不要把 MHz 數值當成百分比，也不要把一個核心的使用率當成整台主機的使用率。</p>\n<h2>記憶體資源監控</h2>\n<p>選取「記憶體」後，頁面以時間序列圖呈現記憶體相關資料。左側清單可選取要顯示的序列，圖表下方的統計表列出所選資料的最新、最小、平均、最大及單位。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_ram_chinese.png\" alt=\"記憶體監控頁面，顯示記憶體資源序列、趨勢圖及統計值\"></figure>\n<p>圖 3.7-3　記憶體資源詳細監控範例。容量序列與百分比序列使用不同單位，請依圖例及縱軸判讀。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">指標</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">整體總容量</th><td>主機記憶體總容量，畫面以容量單位呈現。</td></tr><tr><th scope=\"row\">整體使用率</th><td>已使用記憶體與快取記憶體占總記憶體容量的比例，單位為百分比（<code>%</code>）。</td></tr><tr><th scope=\"row\">整體已使用容量</th><td>已使用記憶體與快取記憶體的合計容量。此欄與單獨的系統已佔用記憶體或快取記憶體序列不同。</td></tr><tr><th scope=\"row\">整體快取記憶體</th><td>快取記憶體使用量。此值包含在「整體已使用容量」的計算中。</td></tr><tr><th scope=\"row\">整體系統已佔用記憶體</th><td>系統已佔用記憶體量。應與快取記憶體及整體已使用容量分開閱讀。</td></tr></tbody></table></div>\n<p>圖表可同時呈現容量和使用率等不同量綱。若同時選取多種資料序列，依圖表標示的縱軸單位及圖例判讀，不直接比較 GB 與百分比的線條高度。可用記憶體量與告警門檻應依系統核定的監控定義判讀。</p>\n<h2>網路資源監控</h2>\n<p>選取「網路」後，可檢視整體網路統計，也可在左側依虛擬交換器選取該網路的指標。截圖顯示 <code>vSwitch1_VLAN0</code>、<code>vSwitch2_VLAN0</code> 等網路序列；實際名稱及數量依主機組態而異。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_network_chinese.png\" alt=\"網路監控頁面，顯示整體與各虛擬交換器的傳送、接收速率及封包速率\"></figure>\n<p>圖 3.7-4　網路資源詳細監控範例。整體序列與個別虛擬交換器序列的統計範圍不同，應先確認所選序列。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">指標</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">整體傳送速率／傳送速率</th><td>顯示所涵蓋網路向外送出的資料速率；整體指標涵蓋畫面定義的虛擬交換器網路，個別指標則對應所選虛擬交換器。</td></tr><tr><th scope=\"row\">整體傳送封包速率／傳送封包速率</th><td>顯示送出封包的速率，單位為 <code>pps</code>。</td></tr><tr><th scope=\"row\">整體接收速率／接收速率</th><td>顯示網路接收資料的速率。</td></tr><tr><th scope=\"row\">整體接收封包速率／接收封包速率</th><td>顯示接收封包的速率，單位為 <code>pps</code>。</td></tr><tr><th scope=\"row\">資料速率單位</th><td>截圖以 Bps 及其縮寫倍數顯示資料速率。這是資料量速率，不是封包數；不得與 <code>pps</code> 混用。</td></tr></tbody></table></div>\n<p>觀察網路趨勢時，應區分傳送與接收方向，以及整體與單一虛擬交換器範圍。單一虛擬交換器的變化不一定代表所有主機網路都發生相同變化；若要查明連線或實體埠狀況，應搭配<a href=\"#3.6\">第 3.6 節</a>的網路卡與虛擬交換器資訊檢查。</p>\n<h2>RAID 儲存資源監控</h2>\n<p>選取「RAID」後，可檢視磁碟陣列的整體統計，並依左側清單選擇特定 RAID 陣列及其讀寫指標。左側序列清單可能超出目前視窗，需在該區域捲動查看完整內容。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_raid_chimese.png\" alt=\"RAID 監控頁面，顯示磁碟陣列的讀寫速率、IOPS 與延遲圖表\"></figure>\n<p>圖 3.7-5　RAID 儲存資源詳細監控範例。磁碟陣列名稱及圖中數值為該主機的監控範例。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">指標</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">整體讀取速率／讀取速率</th><td>顯示磁碟陣列讀取資料的速率，單位依畫面顯示為 Bps。</td></tr><tr><th scope=\"row\">整體寫入速率／寫入速率</th><td>顯示磁碟陣列寫入資料的速率，單位依畫面顯示為 Bps。</td></tr><tr><th scope=\"row\">整體讀取 IOPS／讀取 IOPS</th><td>顯示讀取作業每秒輸入／輸出次數。IOPS 是作業次數，不是資料傳輸量。</td></tr><tr><th scope=\"row\">整體寫入 IOPS／寫入 IOPS</th><td>顯示寫入作業每秒輸入／輸出次數。</td></tr><tr><th scope=\"row\">整體讀取延遲／讀取延遲</th><td>顯示讀取作業延遲，單位為毫秒（<code>ms</code>）。</td></tr><tr><th scope=\"row\">整體寫入延遲／寫入延遲</th><td>顯示寫入作業延遲，單位為 <code>ms</code>。</td></tr><tr><th scope=\"row\">可見資料序列統計</th><td>顯示所選資料序列的對應狀態、最新、最小、平均、最大及單位。比較統計值時，應確認序列和查詢期間一致。</td></tr></tbody></table></div>\n<p>RAID 讀寫速率、IOPS 與延遲是不同維度：速率描述資料量，IOPS 描述作業次數，延遲描述作業耗時。應配合工作負載、主機狀態及觀察期間判讀，不能只以單一指標或截圖中的最大值判定磁碟陣列異常。</p>\n<h2>時間範圍與自訂區間</h2>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_time_range_chinese.png\" alt=\"監控範圍選單，顯示目前、日、週、月及年等時間範圍\"></figure>\n<p>圖 3.7-6　監控範圍選單範例。可選範圍及自訂區間限制以畫面顯示為準。</p>\n<ol><li>在「範圍」下拉選單選擇「目前」、「日」、「週」、「月」或「年」。</li><li>若需查看特定期間，填入「自訂起始」及「自訂結束」。</li><li>確認時間使用叢集時區；畫面提示自訂範圍最多 366 天，且結束時間不得超過現在。</li><li>選取「套用自訂區間」，等待監控資料載入，再核對圖表橫軸及資料產生時間。</li><li>如只需調整圖表的可見區段，使用圖表下方的範圍滑桿；需要回到原檢視時，使用圖表提供的重設控制。</li></ol>\n<p>自訂時間區間與圖表範圍滑桿用途不同：自訂區間決定要查詢的時間段，滑桿調整目前圖表中呈現的範圍。進行前後比較時，應記錄主機名稱、監控項目、起訖時間與時區，避免比較不同區間或不同主機的數值。</p>\n<h2>監控結果判讀與異常確認</h2>\n<p>監控圖表用於查看所選主機、指標及時間範圍內的資料趨勢。發現尖峰、下降或統計值變化時，可依下列順序確認：</p>\n<ol><li>確認頁面標題中的主機名稱及監控項目正確。</li><li>確認資料產生時間、時區、範圍及圖表橫軸涵蓋的期間。</li><li>在左側序列清單確認目前勾選的指標，並對照圖例、縱軸單位及統計表。</li><li>以相同主機、指標與時間範圍重新檢視資料；必要時記錄最新、最小、平均、最大值及觀察時間。</li><li>若仍有異常跡象，交叉檢查主機狀態、同步狀態、Volume／RAID 狀態及系統事件。主機狀態與 Volume 欄位可參閱<a href=\"#3.6\">第 3.6 節</a>；事件入口及告警門檻須依產品提供的頁面或正式資料確認。</li></ol>\n<p>單一峰值、平均值或「正常」標籤都不足以單獨判定故障原因或服務是否受影響。請勿僅依圖表數值自行判定告警或故障原因，也不要直接據此重啟、關機、變更網路或維修磁碟；應依核定的監控門檻、系統事件及維護程序確認。</p>\n<h2>操作後確認與記錄</h2>\n<p>若使用監控資料確認維護或設定變更後的狀態，應記錄變更對象、完成時間、監控項目及觀察區間，並在資料時間戳記涵蓋變更後期間時再進行比較。確認前後使用相同主機、指標與單位；若畫面仍呈現變更前資料，先依畫面資料產生時間確認資料是否更新，不將按下「重新整理」本身視為作業成功證明。</p>\n<p>監控頁面不取代變更流程中的驗證步驟。高風險維護或設定作業的成功條件與回復方式，應遵循該作業的專章及正式程序。</p>\n<h2>注意事項與限制</h2>\n<ul><li>本節截圖顯示的主機名稱、資料值、狀態及時間均為畫面範例，實際值依主機組態、工作負載及所選期間改變。</li><li>監控資料每 20 秒取樣，頁面每 60 秒自動更新；兩者頻率不同。資料中斷時以空白呈現，不代表數值為 0 或狀態正常。</li><li>概觀中的「最新、最小、平均、最大」均受所選時間範圍影響；比較不同資料時，須確認統計期間一致。</li><li>CPU 圖表可能同時使用 MHz 與百分比刻度；記憶體圖表可能同時呈現容量與百分比。務必先辨識圖例及縱軸單位。</li><li>網路速率、封包速率、RAID IOPS 及延遲分別表示不同指標，不可混用單位或只依折線高度比較。</li><li>畫面狀態及監控數值不能單獨證明硬體故障、服務中斷、資料完整性或高可用性狀態。</li><li>請勿僅依監控數值自行設定告警門檻或執行主機維修；異常處理應遵循核定的監控門檻及維護程序。</li></ul>" },
+    keywords: "超融合主機 監控 CPU 處理器 核心平均時脈 記憶體 RAM 快取 網路 虛擬交換器 RAID Volume IOPS 延遲 傳送 接收 封包 取樣頻率 時間範圍 自訂區間 統計 趨勢", lead: "本節說明如何透過 AcroFlex Client 的「監控」頁面檢視單一超融合主機的 CPU、記憶體、網路與 RAID 資源資訊。畫面以統計表格和時間序列圖呈現所選期間的最新值、最小值、平均值及最大值，可用於觀察資源變化；監控數值本身不等同於故障診斷或告警判定。", body: "<p>本節聚焦個別主機的資源監控。整體營運資訊請參閱<a href=\"#3.3\">第 3.3 節</a>；主機雲狀態請參閱<a href=\"#3.5\">第 3.5 節</a>；混合主機資訊及資源詳細欄位請參閱<a href=\"#3.6\">第 3.6 節</a>、<a href=\"#3.22\">第 3.22 節主機資訊</a>、<a href=\"#3.23\">第 3.23 節主機資源</a>與<a href=\"#3.24\">第 3.24 節主機虛擬交換器</a>。</p>\n<h2>前置條件與適用範圍</h2>\n<ul><li>AcroFlex Client 已連線至要檢視的 AcroFlex 系統，且使用者具備查看主機及監控資訊的權限。</li><li>已確認主機名稱及主機類型。監控頁面的各項資料是依所選主機顯示，切換主機後應重新確認畫面標題。</li><li>本節截圖顯示的名稱、數值與時間為操作畫面範例，會隨主機、負載及觀察時間改變，不應視為固定規格或效能承諾。</li></ul>\n<h2>開啟監控頁面</h2>\n<ol><li>在 AcroFlex Client 中選取要檢視的超融合主機。</li><li>確認頁面上方顯示的主機名稱與目標一致。</li><li>在主機資訊頁籤列選取「監控」。</li><li>在監控頁面選擇「概觀」、「CPU」、「記憶體」、「網路」或「RAID」項目，再依需要設定資料範圍。</li></ol>\n<p>截圖顯示「監控」是所選主機頁籤列中的一個頁籤。若頁面沒有顯示監控資訊，先確認所選主機、連線狀態及帳號權限。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_overview_chinese.png\" alt=\"超融合主機監控概觀，顯示 CPU、記憶體、網路與 RAID 統計表\"></figure>\n<p>圖 3.7-1　監控概觀範例。資料依所選主機及目前期間統計；畫面數值不是固定容量或告警門檻。</p>\n<h2>監控頁面共用控制項</h2>\n<p>概觀與各資源詳細頁面均提供項目、範圍、重新整理及時間區間控制。應先確認主機、監控項目和時間範圍，再比較圖表或統計表中的數值。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">控制項</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">項目</th><td>選擇監控內容。截圖可見「概觀」、「CPU」、「記憶體」、「網路」及「RAID」等項目；各項目顯示的資料不同。</td></tr><tr><th scope=\"row\">範圍</th><td>選擇圖表的時間範圍。選項包含「目前」、「日」、「週」、「月」及「年」；「目前」表示從現在往前一小時。日、週、月、年的實際資料彙整粒度應以圖表時間軸為準。</td></tr><tr><th scope=\"row\">重新整理</th><td>手動要求更新目前頁面的監控資料。按鈕操作後應查看資料產生時間及表格／圖表是否更新；單次點選不代表資料來源或監控服務已完成健康檢查。</td></tr><tr><th scope=\"row\">資料產生時間</th><td>顯示本頁監控資料的產生時間及時區。截圖顯示叢集時區為 <code>Asia/Taipei</code>，並標示每 60 秒自動更新。監控資料每 20 秒取樣一次；資料取樣頻率與頁面自動更新頻率不同。時間戳記用於判斷資料新舊；其他叢集的時區設定可能不同。</td></tr><tr><th scope=\"row\">自訂起始／自訂結束</th><td>輸入欲查詢的起訖時間。起訖值應構成有效時間區間，且不得晚於目前時間。畫面提示使用叢集時區，查詢期間最多 366 天。</td></tr><tr><th scope=\"row\">套用自訂區間</th><td>套用自訂起訖時間後，依指定區間查看監控資料。套用後應檢查圖表橫軸及資料產生時間，確認查詢期間符合預期。</td></tr><tr><th scope=\"row\">圖表下方範圍滑桿</th><td>調整圖表中可見的時間範圍。縮放或拖曳後，應同時查看橫軸時間及統計表，避免將縮放後的片段誤認為完整查詢期間。</td></tr><tr><th scope=\"row\">上一層／重設為原預設範圍</th><td>圖表的導覽控制，可返回上一個顯示範圍或回到預設範圍。其作用是調整圖表檢視，不會改變主機資源設定。</td></tr></tbody></table></div>\n<p>監控資料每 20 秒取樣一次，頁面則每 60 秒自動更新一次；兩者是不同的頻率。若資料中斷，中斷期間的資料會以空白呈現，不應將空白解讀為數值 0 或正常狀態。</p>\n<h2>監控概觀</h2>\n<p>「概觀」以四個統計區塊摘要 CPU、記憶體、網路及 RAID 資料。每一區塊上方顯示區塊名稱及目前狀態；表格以「項目、最新、最小、平均、最大、單位」列出統計值。比較不同期間時，應確認範圍相同，並以各列單位解讀數值。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\">\n  <thead>\n    <tr>\n      <th scope=\"col\">區塊</th>\n      <th scope=\"col\">欄位／指標</th>\n      <th scope=\"col\">說明</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th scope=\"row\" rowspan=\"2\">CPU</th>\n      <td>整體使用率</td>\n      <td>顯示所選期間的 CPU 整體使用率統計，單位為百分比（<code>%</code>）。應與核心平均時脈及詳細 CPU 圖表一併觀察。</td>\n    </tr>\n    <tr>\n      <td>核心平均時脈</td>\n      <td>顯示 CPU 核心平均時脈的統計值，單位為 MHz。時脈與使用率代表不同資訊，不應以時脈高低單獨推斷負載或故障。</td>\n    </tr>\n    <tr>\n      <th scope=\"row\" rowspan=\"5\">記憶體</th>\n      <td>整體系統已佔用記憶體</td>\n      <td>顯示系統已佔用記憶體量。</td>\n    </tr>\n    <tr>\n      <td>整體快取記憶體</td>\n      <td>顯示快取記憶體量。</td>\n    </tr>\n    <tr>\n      <td>整體已使用容量</td>\n      <td>顯示已使用記憶體容量；該容量包含已使用記憶體與快取記憶體。</td>\n    </tr>\n    <tr>\n      <td>整體使用率</td>\n      <td>顯示已使用記憶體與快取記憶體占總記憶體容量的比例，單位為百分比（<code>%</code>）。</td>\n    </tr>\n    <tr>\n      <td>整體總容量</td>\n      <td>顯示主機記憶體總容量。此值為畫面監控資料，不等於可供新工作負載使用的容量。</td>\n    </tr>\n    <tr>\n      <th scope=\"row\" rowspan=\"4\">網路</th>\n      <td>整體傳送速率</td>\n      <td>顯示所涵蓋虛擬交換器網路的送出資料速率，單位依畫面顯示為 Bps。</td>\n    </tr>\n    <tr>\n      <td>整體傳送封包速率</td>\n      <td>顯示所涵蓋虛擬交換器網路的送出封包速率，單位為 <code>pps</code>（每秒封包數）。</td>\n    </tr>\n    <tr>\n      <td>整體接收速率</td>\n      <td>顯示所涵蓋虛擬交換器網路的接收資料速率，單位依畫面顯示為 Bps。</td>\n    </tr>\n    <tr>\n      <td>整體接收封包速率</td>\n      <td>顯示所涵蓋虛擬交換器網路的接收封包速率，單位為 <code>pps</code>。</td>\n    </tr>\n    <tr>\n      <th scope=\"row\" rowspan=\"6\">RAID</th>\n      <td>整體讀取 IOPS</td>\n      <td>顯示磁碟陣列讀取操作的每秒輸入／輸出次數統計。</td>\n    </tr>\n    <tr>\n      <td>整體讀取速率</td>\n      <td>顯示磁碟陣列讀取資料速率，單位依畫面顯示為 Bps。</td>\n    </tr>\n    <tr>\n      <td>整體寫入延遲</td>\n      <td>顯示磁碟陣列寫入延遲統計，單位為毫秒（<code>ms</code>）。</td>\n    </tr>\n    <tr>\n      <td>整體寫入 IOPS</td>\n      <td>顯示磁碟陣列寫入操作的每秒輸入／輸出次數統計。</td>\n    </tr>\n    <tr>\n      <td>整體寫入速率</td>\n      <td>顯示磁碟陣列寫入資料速率，單位依畫面顯示為 Bps。</td>\n    </tr>\n    <tr>\n      <td>整體讀取延遲</td>\n      <td>顯示磁碟陣列讀取延遲統計，單位為 <code>ms</code>。</td>\n    </tr>\n  </tbody>\n</table></div>\n<p>各區塊的狀態標示（例如「正常」）是該畫面當下提供的狀態資訊。截圖沒有提供狀態計算方式或告警門檻；若數值變化或狀態異常，應另查主機狀態及事件資訊，不以此狀態單獨判定故障原因。</p>\n<h2>CPU 資源監控</h2>\n<p>選取「CPU」後，頁面以時間序列圖呈現所選 CPU 資料，圖下方另有可見資料序列統計表。左側資料序列區可搜尋、全選、清除及勾選要呈現的項目；截圖中可見「整體使用率」、「核心平均時脈」及 CPU 核心相關序列。勾選的項目會呈現在圖表中，左側清單可向下捲動查看更多核心序列。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_cpu_chinese.png\" alt=\"CPU 監控頁面，顯示可選資料序列、時間序列圖與統計表\"></figure>\n<p>圖 3.7-2　CPU 資源詳細監控範例。圖例、縱軸單位與統計表應配合所選資料序列閱讀。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">指標／區域</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">整體使用率</th><td>顯示 CPU 整體使用率，單位為百分比（<code>%</code>）。依時間序列觀察變化；單一瞬間的尖峰不能單獨證明持續性 CPU 資源不足。</td></tr><tr><th scope=\"row\">核心平均時脈</th><td>顯示 CPU 核心平均時脈，單位為 MHz。與整體使用率分別代表時脈及使用比例，兩者應分開判讀。</td></tr><tr><th scope=\"row\">CPU 核心－使用率</th><td>可依核心查看使用率資料。勾選特定核心後，圖表呈現對應序列；不同核心的數值不代表整體使用率。</td></tr><tr><th scope=\"row\">圖表縱軸</th><td>截圖中左側刻度以 MHz 表示，右側刻度以百分比表示。解讀折線時，先依圖例辨認資料序列，再對照相應單位軸。</td></tr><tr><th scope=\"row\">可見資料序列統計</th><td>依序列列出項目、對應狀態、最新、最小、平均、最大及單位。截圖中的「已對應」是序列對應狀態，不是 CPU 健康或告警結論。</td></tr><tr><th scope=\"row\">圖表時間滑桿</th><td>可縮放或移動目前圖表可見範圍。此操作只改變圖表檢視區間，不改變監控資料或主機設定。</td></tr></tbody></table></div>\n<p>若要比較 CPU 使用率與時脈，應先確認兩條序列在相同時間範圍內，並檢查圖例、雙縱軸單位及統計表中的單位。不要把 MHz 數值當成百分比，也不要把一個核心的使用率當成整台主機的使用率。</p>\n<h2>記憶體資源監控</h2>\n<p>選取「記憶體」後，頁面以時間序列圖呈現記憶體相關資料。左側清單可選取要顯示的序列，圖表下方的統計表列出所選資料的最新、最小、平均、最大及單位。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_ram_chinese.png\" alt=\"記憶體監控頁面，顯示記憶體資源序列、趨勢圖及統計值\"></figure>\n<p>圖 3.7-3　記憶體資源詳細監控範例。容量序列與百分比序列使用不同單位，請依圖例及縱軸判讀。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">指標</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">整體總容量</th><td>主機記憶體總容量，畫面以容量單位呈現。</td></tr><tr><th scope=\"row\">整體使用率</th><td>已使用記憶體與快取記憶體占總記憶體容量的比例，單位為百分比（<code>%</code>）。</td></tr><tr><th scope=\"row\">整體已使用容量</th><td>已使用記憶體與快取記憶體的合計容量。此欄與單獨的系統已佔用記憶體或快取記憶體序列不同。</td></tr><tr><th scope=\"row\">整體快取記憶體</th><td>快取記憶體使用量。此值包含在「整體已使用容量」的計算中。</td></tr><tr><th scope=\"row\">整體系統已佔用記憶體</th><td>系統已佔用記憶體量。應與快取記憶體及整體已使用容量分開閱讀。</td></tr></tbody></table></div>\n<p>圖表可同時呈現容量和使用率等不同量綱。若同時選取多種資料序列，依圖表標示的縱軸單位及圖例判讀，不直接比較 GB 與百分比的線條高度。可用記憶體量與告警門檻應依系統核定的監控定義判讀。</p>\n<h2>網路資源監控</h2>\n<p>選取「網路」後，可檢視整體網路統計，也可在左側依虛擬交換器選取該網路的指標。截圖顯示 <code>vSwitch1_VLAN0</code>、<code>vSwitch2_VLAN0</code> 等網路序列；實際名稱及數量依主機組態而異。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_network_chinese.png\" alt=\"網路監控頁面，顯示整體與各虛擬交換器的傳送、接收速率及封包速率\"></figure>\n<p>圖 3.7-4　網路資源詳細監控範例。整體序列與個別虛擬交換器序列的統計範圍不同，應先確認所選序列。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">指標</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">整體傳送速率／傳送速率</th><td>顯示所涵蓋網路向外送出的資料速率；整體指標涵蓋畫面定義的虛擬交換器網路，個別指標則對應所選虛擬交換器。</td></tr><tr><th scope=\"row\">整體傳送封包速率／傳送封包速率</th><td>顯示送出封包的速率，單位為 <code>pps</code>。</td></tr><tr><th scope=\"row\">整體接收速率／接收速率</th><td>顯示網路接收資料的速率。</td></tr><tr><th scope=\"row\">整體接收封包速率／接收封包速率</th><td>顯示接收封包的速率，單位為 <code>pps</code>。</td></tr><tr><th scope=\"row\">資料速率單位</th><td>截圖以 Bps 及其縮寫倍數顯示資料速率。這是資料量速率，不是封包數；不得與 <code>pps</code> 混用。</td></tr></tbody></table></div>\n<p>觀察網路趨勢時，應區分傳送與接收方向，以及整體與單一虛擬交換器範圍。單一虛擬交換器的變化不一定代表所有主機網路都發生相同變化；若要查明連線或實體埠狀況，應搭配<a href=\"#3.6\">第 3.6 節</a>的網路卡與虛擬交換器資訊檢查。</p>\n<h2>RAID 儲存資源監控</h2>\n<p>選取「RAID」後，可檢視磁碟陣列的整體統計，並依左側清單選擇特定 RAID 陣列及其讀寫指標。左側序列清單可能超出目前視窗，需在該區域捲動查看完整內容。</p>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_raid_chimese.png\" alt=\"RAID 監控頁面，顯示磁碟陣列的讀寫速率、IOPS 與延遲圖表\"></figure>\n<p>圖 3.7-5　RAID 儲存資源詳細監控範例。磁碟陣列名稱及圖中數值為該主機的監控範例。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">指標</th><th scope=\"col\">說明與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">整體讀取速率／讀取速率</th><td>顯示磁碟陣列讀取資料的速率，單位依畫面顯示為 Bps。</td></tr><tr><th scope=\"row\">整體寫入速率／寫入速率</th><td>顯示磁碟陣列寫入資料的速率，單位依畫面顯示為 Bps。</td></tr><tr><th scope=\"row\">整體讀取 IOPS／讀取 IOPS</th><td>顯示讀取作業每秒輸入／輸出次數。IOPS 是作業次數，不是資料傳輸量。</td></tr><tr><th scope=\"row\">整體寫入 IOPS／寫入 IOPS</th><td>顯示寫入作業每秒輸入／輸出次數。</td></tr><tr><th scope=\"row\">整體讀取延遲／讀取延遲</th><td>顯示讀取作業延遲，單位為毫秒（<code>ms</code>）。</td></tr><tr><th scope=\"row\">整體寫入延遲／寫入延遲</th><td>顯示寫入作業延遲，單位為 <code>ms</code>。</td></tr><tr><th scope=\"row\">可見資料序列統計</th><td>顯示所選資料序列的對應狀態、最新、最小、平均、最大及單位。比較統計值時，應確認序列和查詢期間一致。</td></tr></tbody></table></div>\n<p>RAID 讀寫速率、IOPS 與延遲是不同維度：速率描述資料量，IOPS 描述作業次數，延遲描述作業耗時。應配合工作負載、主機狀態及觀察期間判讀，不能只以單一指標或截圖中的最大值判定磁碟陣列異常。</p>\n<h2>時間範圍與自訂區間</h2>\n<figure class=\"figure-card manual-screenshot\"><img src=\"manual/03-acroflex-management/07-hyperconverged-host-monitoring/assets/screenshots/mon_time_range_chinese.png\" alt=\"監控範圍選單，顯示目前、日、週、月及年等時間範圍\"></figure>\n<p>圖 3.7-6　監控範圍選單範例。可選範圍及自訂區間限制以畫面顯示為準。</p>\n<ol><li>在「範圍」下拉選單選擇「目前」、「日」、「週」、「月」或「年」。</li><li>若需查看特定期間，填入「自訂起始」及「自訂結束」。</li><li>確認時間使用叢集時區；畫面提示自訂範圍最多 366 天，且結束時間不得超過現在。</li><li>選取「套用自訂區間」，等待監控資料載入，再核對圖表橫軸及資料產生時間。</li><li>如只需調整圖表的可見區段，使用圖表下方的範圍滑桿；需要回到原檢視時，使用圖表提供的重設控制。</li></ol>\n<p>自訂時間區間與圖表範圍滑桿用途不同：自訂區間決定要查詢的時間段，滑桿調整目前圖表中呈現的範圍。進行前後比較時，應記錄主機名稱、監控項目、起訖時間與時區，避免比較不同區間或不同主機的數值。</p>\n<h2>監控結果判讀與異常確認</h2>\n<p>監控圖表用於查看所選主機、指標及時間範圍內的資料趨勢。發現尖峰、下降或統計值變化時，可依下列順序確認：</p>\n<ol><li>確認頁面標題中的主機名稱及監控項目正確。</li><li>確認資料產生時間、時區、範圍及圖表橫軸涵蓋的期間。</li><li>在左側序列清單確認目前勾選的指標，並對照圖例、縱軸單位及統計表。</li><li>以相同主機、指標與時間範圍重新檢視資料；必要時記錄最新、最小、平均、最大值及觀察時間。</li><li>若仍有異常跡象，交叉檢查主機狀態、同步狀態、Volume／RAID 狀態及系統事件。主機狀態與 Volume 欄位可參閱<a href=\"#3.6\">第 3.6 節</a>；事件入口及告警門檻須依產品提供的頁面或正式資料確認。</li></ol>\n<p>單一峰值、平均值或「正常」標籤都不足以單獨判定故障原因或服務是否受影響。請勿僅依圖表數值自行判定告警或故障原因，也不要直接據此重啟、關機、變更網路或維修磁碟；應依核定的監控門檻、系統事件及維護程序確認。</p>\n<h2>操作後確認與記錄</h2>\n<p>若使用監控資料確認維護或設定變更後的狀態，應記錄變更對象、完成時間、監控項目及觀察區間，並在資料時間戳記涵蓋變更後期間時再進行比較。確認前後使用相同主機、指標與單位；若畫面仍呈現變更前資料，先依畫面資料產生時間確認資料是否更新，不將按下「重新整理」本身視為作業成功證明。</p>\n<p>監控頁面不取代變更流程中的驗證步驟。高風險維護或設定作業的成功條件與回復方式，應遵循該作業的專章及正式程序。</p>\n<h2>注意事項與限制</h2>\n<ul><li>本節截圖顯示的主機名稱、資料值、狀態及時間均為畫面範例，實際值依主機組態、工作負載及所選期間改變。</li><li>監控資料每 20 秒取樣，頁面每 60 秒自動更新；兩者頻率不同。資料中斷時以空白呈現，不代表數值為 0 或狀態正常。</li><li>概觀中的「最新、最小、平均、最大」均受所選時間範圍影響；比較不同資料時，須確認統計期間一致。</li><li>CPU 圖表可能同時使用 MHz 與百分比刻度；記憶體圖表可能同時呈現容量與百分比。務必先辨識圖例及縱軸單位。</li><li>網路速率、封包速率、RAID IOPS 及延遲分別表示不同指標，不可混用單位或只依折線高度比較。</li><li>畫面狀態及監控數值不能單獨證明硬體故障、服務中斷、資料完整性或高可用性狀態。</li><li>請勿僅依監控數值自行設定告警門檻或執行主機維修；異常處理應遵循核定的監控門檻及維護程序。</li></ul>" },
   {
     id: "3.8", number: "3.8.", title: "增加容錯主機", level: 2,
     keywords: "AcroFlex 增加容錯主機 超融合混合主機 第一對 配對 RAID 就緒 已加入叢集 SAN 叢集通訊 IP 資料同步 維護時段 關閉虛擬機器 動態移轉 容錯移轉",
@@ -710,11 +741,23 @@ const chapters = [
 `
   },
   {
-    id: "3.18", number: "3.18.", title: "上傳超融合主機韌體", level: 2,
+    id: "3.18", number: "3.18.", title: "超融合主機進入深度維護模式", level: 2,
+    keywords: "AcroFlex-132 深度維護模式 設成維護模式 AcroSAN Gluster RAID 磁碟陣列復原 VMS 準備中",
+    lead: "以 AcroFlex-132 示範維護前檢查、啟用深度維護，以及重開機後如何辨識「準備中」。",
+    body: "<p>需要復原磁碟陣列時，可將目標超融合主機切換至深度維護模式。目標主機會重新開機，暫停該主機的 AcroFlex 功能，包括 AcroSAN，並暫停加入 Gluster。其餘主機須能持續提供 VMS、運算及儲存服務，既有的 AcroFlex 服務才能在維護期間繼續運作。本節以 <strong>AcroFlex-132</strong> 為例。</p>\n<h2>1. 確認 VMS、工作負載與儲存狀態</h2>\n<p>在 AcroFlex Client 開啟「基礎架構」→「超融合主機雲」，核對目標主機、VMS 角色、執行中虛擬機、未同步物件及 RAID 狀態。若 VMS 正在目標主機上執行，先依 <a href=\"#3.15\">3.15 切換 VMS 執行主機</a> 切換到其他主機。依維護計畫移轉或停止目標主機上的雲主機和雲桌面，確認其餘主機有足夠資源承接服務。</p>\n<figure class=\"figure-card manual-screenshot deep-maintenance-screen\"><a href=\"manual/03-acroflex-management/18-deep-maintenance-mode/assets/screenshots/3.18-01-cluster-precheck.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：超融合主機雲列出 AcroFlex-131 與 AcroFlex-132 的角色、執行中虛擬機和 RAID 狀態。\"><img src=\"manual/03-acroflex-management/18-deep-maintenance-mode/assets/screenshots/3.18-01-cluster-precheck.jpg\" alt=\"超融合主機雲列出 AcroFlex-131 與 AcroFlex-132 的角色、執行中虛擬機和 RAID 狀態。\" loading=\"lazy\"></a><figcaption>圖 3.18-1　AcroFlex-131 為 Master，AcroFlex-132 為 Slave。本例目標主機的執行中虛擬機與未同步物件均為 0，兩台配對主機的 RAID #1 均顯示「就緒」。</figcaption></figure>\n<h2>2. 先設成維護模式</h2>\n<p>點選「AcroFlex-132」開啟主機資訊。展開「動作」，選「設成維護模式」，核對目標名稱後送出。等待「基本資訊」的「狀態」變為「可維護」，且「連線狀態」為「就緒」。一般維護模式的完整流程請見 <a href=\"#3.16\">3.16 將超融合主機切換為維護模式</a>。</p>\n<figure class=\"figure-card manual-screenshot deep-maintenance-screen\"><a href=\"manual/03-acroflex-management/18-deep-maintenance-mode/assets/screenshots/3.18-02-maintenance-action.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：正常模式下可選「設成維護模式」，「深度維護模式」尚未啟用。\"><img src=\"manual/03-acroflex-management/18-deep-maintenance-mode/assets/screenshots/3.18-02-maintenance-action.jpg\" alt=\"正常模式下可選「設成維護模式」，「深度維護模式」尚未啟用。\" loading=\"lazy\"></a><figcaption>圖 3.18-2　AcroFlex-132 尚處於正常模式時，先選「設成維護模式」。</figcaption></figure>\n<h2>3. 啟用深度維護模式</h2>\n<p>主機進入「可維護」後，再次展開「動作」，選「深度維護模式」。</p>\n<figure class=\"figure-card manual-screenshot deep-maintenance-screen\"><a href=\"manual/03-acroflex-management/18-deep-maintenance-mode/assets/screenshots/3.18-03-deep-action.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：AcroFlex-132 處於可維護時，「深度維護模式」可以選取。\"><img src=\"manual/03-acroflex-management/18-deep-maintenance-mode/assets/screenshots/3.18-03-deep-action.jpg\" alt=\"AcroFlex-132 處於可維護時，「深度維護模式」可以選取。\" loading=\"lazy\"></a><figcaption>圖 3.18-3　AcroFlex-132 的「深度維護模式」選項已可使用。</figcaption></figure>\n<p>在對話框核對主機名稱與重新開機提示，在「帳號」與「密碼」輸入管理者憑證，按「深度維護模式」送出。目標主機隨後重新開機。</p>\n<figure class=\"figure-card manual-screenshot deep-maintenance-screen\"><a href=\"manual/03-acroflex-management/18-deep-maintenance-mode/assets/screenshots/3.18-04-deep-dialog.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：深度維護模式對話框顯示 AcroFlex-132、重新開機提示及必填的帳號和密碼。\"><img src=\"manual/03-acroflex-management/18-deep-maintenance-mode/assets/screenshots/3.18-04-deep-dialog.jpg\" alt=\"深度維護模式對話框顯示 AcroFlex-132、重新開機提示及必填的帳號和密碼。\" loading=\"lazy\"></a><figcaption>圖 3.18-4　對話框提示目標主機將重新開機並暫停加入 Gluster。畫面中的管理者欄位為空白。</figcaption></figure>\n<h2>4. 確認重開機後的狀態</h2>\n<p>等待目標主機重新開機，再確認「狀態」顯示「深度維護模式」，「連線狀態」維持「準備中」。回到「超融合主機雲」確認其餘主機與既有服務的狀態後，再依維護計畫進行磁碟陣列復原。若狀態不符，先查閱操作記錄與主機狀態，再判斷是否重送命令。</p>\n<figure class=\"figure-card manual-screenshot deep-maintenance-screen\"><a href=\"manual/03-acroflex-management/18-deep-maintenance-mode/assets/screenshots/3.18-05-deep-result.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：AcroFlex-132 的主機狀態為深度維護模式，連線狀態為準備中。\"><img src=\"manual/03-acroflex-management/18-deep-maintenance-mode/assets/screenshots/3.18-05-deep-result.jpg\" alt=\"AcroFlex-132 的主機狀態為深度維護模式，連線狀態為準備中。\" loading=\"lazy\"></a><figcaption>圖 3.18-5　AcroFlex-132 重新開機後，「狀態」為「深度維護模式」，「連線狀態」為「準備中」。</figcaption></figure>\n<p>磁碟陣列復原完成後，依 <a href=\"#3.19\">3.19 超融合主機離開深度維護模式</a> 解除深度維護。</p>",
+  },
+  {
+    id: "3.19", number: "3.19.", title: "超融合主機離開深度維護模式", level: 2,
+    keywords: "AcroFlex-132 解除深度維護 設成一般模式 可維護 就緒 正常模式 AcroSAN RAID",
+    lead: "以 AcroFlex-132 示範解除深度維護，確認主機連線就緒後，再恢復正常模式。",
+    body: "<p>磁碟陣列復原完成後，先解除深度維護，等主機重新開機並回到一般維護模式，再恢復正常模式。本節以 <strong>AcroFlex-132</strong> 為例。</p>\n<h2>1. 確認主機處於深度維護模式</h2>\n<p>在 AcroFlex Client 開啟「基礎架構」→「超融合主機雲」，點選「AcroFlex-132」。確認「主機資訊」的「狀態」顯示「深度維護模式」，「連線狀態」顯示「準備中」。若為磁碟陣列復原而進入深度維護，先確認復原工作已完成，再備妥管理者帳號和密碼。進入方式請見 <a href=\"#3.18\">3.18 超融合主機進入深度維護模式</a>。</p>\n<h2>2. 解除深度維護</h2>\n<p>展開主機頁首的「動作」，選「解除深度維護」。</p>\n<figure class=\"figure-card manual-screenshot deep-maintenance-screen\"><a href=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-01-release-action.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：AcroFlex-132 的「動作」選單顯示「解除深度維護」。\"><img src=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-01-release-action.jpg\" alt=\"AcroFlex-132 的「動作」選單顯示「解除深度維護」。\" loading=\"lazy\"></a><figcaption>圖 3.19-1　從 AcroFlex-132 的「動作」選單選取「解除深度維護」。</figcaption></figure>\n<p>在對話框核對 AcroFlex-132，輸入管理者帳號和密碼，再按「解除深度維護」送出。目標主機會重新開機，回到一般維護模式。</p>\n<figure class=\"figure-card manual-screenshot deep-maintenance-screen\"><a href=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-02-release-dialog.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：解除深度維護對話框顯示 AcroFlex-132，以及必填的帳號和密碼。\"><img src=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-02-release-dialog.jpg\" alt=\"解除深度維護對話框顯示 AcroFlex-132，以及必填的帳號和密碼。\" loading=\"lazy\"></a><figcaption>圖 3.19-2　對話框提示主機會保留一般維護狀態。畫面中的管理者欄位為空白。</figcaption></figure>\n<h2>3. 等待主機回到維護模式</h2>\n<p>重新開機後，在「主機資訊」的「基本資訊」確認「狀態」為「可維護」，「連線狀態」為「就緒」。等兩個欄位都符合，再切換到正常模式。</p>\n<figure class=\"figure-card manual-screenshot deep-maintenance-screen\"><a href=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-03-maintenance-ready.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：AcroFlex-132 解除深度維護後，主機狀態為可維護，連線狀態為就緒。\"><img src=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-03-maintenance-ready.jpg\" alt=\"AcroFlex-132 解除深度維護後，主機狀態為可維護，連線狀態為就緒。\" loading=\"lazy\"></a><figcaption>圖 3.19-3　AcroFlex-132 已回到一般維護模式，連線顯示「就緒」。</figcaption></figure>\n<h2>4. 恢復正常模式</h2>\n<p>展開「動作」，選「設成一般模式」。</p>\n<figure class=\"figure-card manual-screenshot deep-maintenance-screen\"><a href=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-04-normal-action.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：AcroFlex-132 的「動作」選單可選「設成一般模式」。\"><img src=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-04-normal-action.jpg\" alt=\"AcroFlex-132 的「動作」選單可選「設成一般模式」。\" loading=\"lazy\"></a><figcaption>圖 3.19-4　從 AcroFlex-132 的「動作」選單選取「設成一般模式」。</figcaption></figure>\n<p>在對話框確認主機名稱為 AcroFlex-132，再按「設成一般模式」送出。操作細節請見 <a href=\"#3.17\">3.17 將超融合主機切換為正常模式</a>。</p>\n<figure class=\"figure-card manual-screenshot deep-maintenance-screen\"><a href=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-05-normal-dialog.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：設成一般模式對話框要求確認 AcroFlex-132。\"><img src=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-05-normal-dialog.jpg\" alt=\"設成一般模式對話框要求確認 AcroFlex-132。\" loading=\"lazy\"></a><figcaption>圖 3.19-5　核對主機名稱後，按「設成一般模式」送出。</figcaption></figure>\n<p>回到「超融合主機雲」，確認 AcroFlex-132 的「主機狀態」為「正常」，「連線」為「就緒」。依維護計畫檢查 AcroSAN、RAID、未同步物件與相關服務，再恢復目標主機的工作負載。若狀態未如期更新，先查閱主機及叢集記錄，確認重新開機及服務恢復的進度。</p>\n<figure class=\"figure-card manual-screenshot deep-maintenance-screen\"><a href=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-06-normal-result.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：超融合主機雲顯示 AcroFlex-132 為正常、就緒，RAID #1 就緒。\"><img src=\"manual/03-acroflex-management/19-leave-deep-maintenance-mode/assets/screenshots/3.19-06-normal-result.jpg\" alt=\"超融合主機雲顯示 AcroFlex-132 為正常、就緒，RAID #1 就緒。\" loading=\"lazy\"></a><figcaption>圖 3.19-6　AcroFlex-132 已恢復正常模式，連線和 RAID #1 均顯示「就緒」，未同步物件為 0。AcroFlex-131 仍為 Master。</figcaption></figure>",
+  },
+  {
+    id: "3.20", number: "3.20.", title: "上傳超融合主機韌體", level: 2,
     keywords: "韌體 firmware 上傳 bin 主機 超融合主機雲 動作 上傳韌體 AcroFlex-v5.1.111.0 舊版本 新版本",
     lead: "從超融合主機雲上傳主機韌體檔，核對版本並確認上傳結果。",
     body: `
-<p>本節說明在 AcroFlex Client 的「超融合主機雲」上傳主機韌體。韌體上傳完成後，若要套用至主機，請依第 3.19 節執行更新流程。</p>
+<p>本節說明在 AcroFlex Client 的「超融合主機雲」上傳主機韌體。韌體上傳完成後，若要套用至主機，請依<a href="#3.21">第 3.21 節</a>執行更新流程。</p>
 <h2>操作前確認</h2>
 <ol>
 <li>登入 AcroFlex Client，確認目前連線至預定的超融合主機雲。</li>
@@ -723,18 +766,18 @@ const chapters = [
 </ol>
 <h2>1. 開啟韌體上傳功能</h2>
 <p>在左側基礎架構樹選取「超融合主機雲」，於頁面上方開啟「動作」，再選取「上傳韌體」。確認選取的是主機韌體上傳項目。</p>
-<figure class="figure-card manual-screenshot"><img src="manual/03-acroflex-management/18-upload-firmware/assets/screenshots/3.18-01-open-upload-menu.jpg" alt="超融合主機雲的動作選單展開，顯示「上傳韌體」項目。"><figcaption>圖 3.18-1　從超融合主機雲的「動作」選單開啟「上傳韌體」。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><img src="manual/03-acroflex-management/20-upload-firmware/assets/screenshots/3.20-01-open-upload-menu.jpg" alt="超融合主機雲的動作選單展開，顯示「上傳韌體」項目。"><figcaption>圖 3.20-1　從超融合主機雲的「動作」選單開啟「上傳韌體」。</figcaption></figure>
 <h2>2. 選取韌體檔案</h2>
 <p>在檔案選擇視窗瀏覽至韌體檔案所在位置，選取 <code>AcroFlex-v5.1.111.0.bin</code>，確認檔名後按「開啟」。本次示範檔案放在本章 <code>assets</code> 資料夾。</p>
-<figure class="figure-card manual-screenshot"><img src="manual/03-acroflex-management/18-upload-firmware/assets/screenshots/3.18-02-select-firmware.jpg" alt="檔案選擇視窗顯示已選取 AcroFlex-v5.1.111.0.bin，類型為 BIN 檔案。"><figcaption>圖 3.18-2　選取本次測試用主機韌體檔案。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><img src="manual/03-acroflex-management/20-upload-firmware/assets/screenshots/3.20-02-select-firmware.jpg" alt="檔案選擇視窗顯示已選取 AcroFlex-v5.1.111.0.bin，類型為 BIN 檔案。"><figcaption>圖 3.20-2　選取本次測試用主機韌體檔案。</figcaption></figure>
 <h2>3. 核對韌體版本並確認</h2>
 <p>系統讀取檔案中的版本資訊後會顯示「上傳韌體」確認視窗。核對「舊版本」為 <code>AcroFlex-v5.1.109.0</code>、「新版本」為 <code>AcroFlex-v5.1.111.0</code> 後，再按「確認」開始上傳。</p>
-<figure class="figure-card manual-screenshot"><img src="manual/03-acroflex-management/18-upload-firmware/assets/screenshots/3.18-03-confirm-upload.jpg" alt="上傳韌體確認視窗顯示舊版本 AcroFlex-v5.1.109.0 與新版本 AcroFlex-v5.1.111.0。"><figcaption>圖 3.18-3　送出前核對韌體的新版本資訊。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><img src="manual/03-acroflex-management/20-upload-firmware/assets/screenshots/3.20-03-confirm-upload.jpg" alt="上傳韌體確認視窗顯示舊版本 AcroFlex-v5.1.109.0 與新版本 AcroFlex-v5.1.111.0。"><figcaption>圖 3.20-3　送出前核對韌體的新版本資訊。</figcaption></figure>
 <h2>4. 等待上傳作業</h2>
 <p>上傳期間介面可能顯示「忙碌中，請稍候…」並模糊背景。等待處理狀態結束；完成訊息出現前，不要重複送出上傳。此模糊的處理中畫面不作為手冊截圖。</p>
 <h2>5. 驗證上傳完成</h2>
 <p>在 AcroFlex Client 訊息面板確認顯示「韌體上傳完成：AcroFlex-v5.1.111.0。」此訊息代表本次檔案上傳完成。</p>
-<figure class="figure-card manual-screenshot"><img src="manual/03-acroflex-management/18-upload-firmware/assets/screenshots/3.18-05-upload-complete.jpg" alt="超融合主機雲訊息面板顯示韌體上傳完成及版本 AcroFlex-v5.1.111.0。"><figcaption>圖 3.18-4　訊息面板確認韌體版本已上傳完成。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><img src="manual/03-acroflex-management/20-upload-firmware/assets/screenshots/3.20-05-upload-complete.jpg" alt="超融合主機雲訊息面板顯示韌體上傳完成及版本 AcroFlex-v5.1.111.0。"><figcaption>圖 3.20-4　訊息面板確認韌體版本已上傳完成。</figcaption></figure>
 <h2>結果不符時</h2>
 <ul>
 <li>若確認視窗顯示的新版本與預期不符，按「取消」，重新確認檔案後再操作。</li>
@@ -744,33 +787,33 @@ const chapters = [
 `
   },
   {
-    id: "3.19", number: "3.19.", title: "更新超融合主機韌體", level: 2,
+    id: "3.21", number: "3.21.", title: "更新超融合主機韌體", level: 2,
     keywords: "韌體 firmware 更新 主機 動作 維護模式 重新開機 重開機 AcroFlex-131 AcroFlex-v5.1.109.0 AcroFlex-v5.1.111.0 Poweron Ready Update Firmware Success",
     lead: "在超融合主機進入維護模式後更新韌體，等待伺服器重新開機及重新連線，並核對系統記錄與新版本。",
     body: `
 <p>韌體更新會重新開機目標伺服器；「更新已排入佇列」只代表已送出工作，必須等主機重新連線並確認版本及系統記錄後，才算完成。</p>
 <h2>測試環境與前置條件</h2>
-<p>本次於 2026 年 11 月 26 日使用 AcroFlex 管理介面 <code>https://192.168.95.130</code>，更新叢集中的混合主機 AcroFlex-131（<code>192.168.95.131</code>）。AcroFlex-132 保持在線。操作前，AcroFlex-131 已依<a href="#3.16">第 3.16 節</a>切換為維護模式，頁面顯示狀態「可維護」、連線「就緒」，原韌體版本為 <code>AcroFlex-v5.1.109.0</code>。新韌體套件 <code>AcroFlex-v5.1.111.0</code> 已依<a href="#3.18">第 3.18 節</a>上傳。</p>
+<p>本次於 2026 年 11 月 26 日使用 AcroFlex 管理介面 <code>https://192.168.95.130</code>，更新叢集中的混合主機 AcroFlex-131（<code>192.168.95.131</code>）。AcroFlex-132 保持在線。操作前，AcroFlex-131 已依<a href="#3.16">第 3.16 節</a>切換為維護模式，頁面顯示狀態「可維護」、連線「就緒」，原韌體版本為 <code>AcroFlex-v5.1.109.0</code>。新韌體套件 <code>AcroFlex-v5.1.111.0</code> 已依<a href="#3.20">第 3.20 節</a>上傳。</p>
 <p>更新前先確認工作負載已依維護安排處理，並確認已上傳的韌體適用於目標主機。韌體套件版本須以實際維護計畫為準，本次測試版本不代表其他環境應安裝相同版本。</p>
-<p>點選操作截圖，可在新分頁以原始尺寸檢視。</p><figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-01-maintenance-ready.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-01-maintenance-ready.jpg" alt="AcroFlex-131 更新前顯示可維護、連線就緒及韌體版本 5.1.109.0。"></a><figcaption>圖 3.19-1　開始更新前，核對目標主機、維護狀態、連線狀態與現行韌體版本。</figcaption></figure>
+<p>點選操作截圖，可在新分頁以原始尺寸檢視。</p><figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-01-maintenance-ready.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-01-maintenance-ready.jpg" alt="AcroFlex-131 更新前顯示可維護、連線就緒及韌體版本 5.1.109.0。"></a><figcaption>圖 3.21-1　開始更新前，核對目標主機、維護狀態、連線狀態與現行韌體版本。</figcaption></figure>
 <h2>1. 從主機動作選單開啟更新</h2>
 <ol><li>在 AcroFlex Client 開啟「基礎架構」，選取目標主機 AcroFlex-131。</li><li>確認頁面上的主機名稱與 IP 位址為 AcroFlex-131、<code>192.168.95.131</code>，且狀態為「可維護」、連線狀態為「就緒」。</li><li>點選主機名稱旁的「動作」下拉選單，再選取「更新韌體」。</li></ol>
-<figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-02-open-firmware-update.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-02-open-firmware-update.jpg" alt="AcroFlex-131 動作選單中的更新韌體項目。"></a><figcaption>圖 3.19-2　從目標主機的「動作」選單選取「更新韌體」。</figcaption></figure>
+<figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-02-open-firmware-update.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-02-open-firmware-update.jpg" alt="AcroFlex-131 動作選單中的更新韌體項目。"></a><figcaption>圖 3.21-2　從目標主機的「動作」選單選取「更新韌體」。</figcaption></figure>
 <h2>2. 核對版本並確認更新</h2>
 <p>系統顯示韌體更新確認視窗後，先核對目標主機與版本，再按「確認」。本次畫面顯示如下：</p>
 <table class="feature-table"><thead><tr><th scope="col">項目</th><th scope="col">畫面內容</th></tr></thead><tbody><tr><th scope="row">目標主機</th><td>AcroFlex-131</td></tr><tr><th scope="row">舊版本</th><td><code>AcroFlex-v5.1.109.0</code></td></tr><tr><th scope="row">新版本</th><td><code>AcroFlex-v5.1.111.0</code></td></tr></tbody></table>
 <p>若主機名稱或新版本與維護計畫不一致，請按「取消」，確認套件與目標主機後再操作。</p>
-<figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-03-confirm-firmware-version.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-03-confirm-firmware-version.jpg" alt="韌體更新確認視窗顯示 AcroFlex-131 舊版 5.1.109.0 與新版 5.1.111.0。"></a><figcaption>圖 3.19-3　確認更新對象及新舊韌體版本正確後，送出更新。</figcaption></figure>
+<figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-03-confirm-firmware-version.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-03-confirm-firmware-version.jpg" alt="韌體更新確認視窗顯示 AcroFlex-131 舊版 5.1.109.0 與新版 5.1.111.0。"></a><figcaption>圖 3.21-3　確認更新對象及新舊韌體版本正確後，送出更新。</figcaption></figure>
 <h2>3. 確認伺服器重新開機</h2>
 <p>確認版本後，系統會再顯示重新開機提示：「此次韌體更新需要重開伺服器。是否繼續？」韌體套用需要重新開機；再次確認維護安排後，按「確認」繼續。若此時不適合重新開機，按「取消」，另行安排維護時段。</p>
-<figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-04-confirm-reboot.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-04-confirm-reboot.jpg" alt="韌體更新提示此次作業需要重新開機伺服器。"></a><figcaption>圖 3.19-4　更新前再次確認重新開機需求。</figcaption></figure>
+<figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-04-confirm-reboot.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-04-confirm-reboot.jpg" alt="韌體更新提示此次作業需要重新開機伺服器。"></a><figcaption>圖 3.21-4　更新前再次確認重新開機需求。</figcaption></figure>
 <p>確認後，訊息面板會顯示韌體更新已排入佇列。這不是更新完成通知，請勿在這個階段重複送出更新。等待目標主機重新啟動及連線恢復。</p>
-<figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-05-update-queued.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-05-update-queued.jpg" alt="訊息面板顯示 AcroFlex-131 的韌體更新已排入佇列。"></a><figcaption>圖 3.19-5　已送出韌體更新工作；此時仍須等待更新、重新開機及重新連線完成。</figcaption></figure>
+<figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-05-update-queued.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-05-update-queued.jpg" alt="訊息面板顯示 AcroFlex-131 的韌體更新已排入佇列。"></a><figcaption>圖 3.21-5　已送出韌體更新工作；此時仍須等待更新、重新開機及重新連線完成。</figcaption></figure>
 <h2>4. 等待主機重新連線並驗證</h2>
 <p>更新期間目標主機會重新開機，叢集管理介面可能短暫顯示連線中或準備中。等待狀態恢復後，在主機資訊頁核對：</p>
 <ul><li>主機狀態仍為「可維護」。</li><li>連線狀態為「就緒」。</li><li>韌體版本為 <code>AcroFlex-v5.1.111.0</code>。</li><li>未同步物件為 0。</li></ul>
 <p>再到背景工作區的「記錄」查看韌體更新結果。本次系統記錄顯示 <code>AcroFlex-131:Update Firmware Success. (original:AcroFlex-v5.1.109.0 current:AcroFlex-v5.1.111.0)</code>，記錄時間為 2026/11/26 09:38:10。更新後的主機頁面與成功記錄如下：</p>
-<figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-06-firmware-verified.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/19-update-firmware/assets/screenshots/3.19-06-firmware-verified.jpg" alt="AcroFlex-131 已重新連線就緒，韌體版本為 5.1.111.0，系統記錄顯示 Update Firmware Success。"></a><figcaption>圖 3.19-6　確認主機已重新連線就緒，並以新版韌體及系統成功記錄完成驗證。</figcaption></figure>
+<figure class="figure-card manual-screenshot firmware-update-screen"><a href="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-06-firmware-verified.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟操作截圖"><img src="manual/03-acroflex-management/21-update-firmware/assets/screenshots/3.21-06-firmware-verified.jpg" alt="AcroFlex-131 已重新連線就緒，韌體版本為 5.1.111.0，系統記錄顯示 Update Firmware Success。"></a><figcaption>圖 3.21-6　確認主機已重新連線就緒，並以新版韌體及系統成功記錄完成驗證。</figcaption></figure>
 <p>本次記錄另顯示 <code>System Reboot (Update Firmware, reboot(u))</code>（09:38:25）、<code>Poweron</code>（09:39:06）及 <code>Poweron Ready</code>（09:40:55）；叢集記錄顯示 AcroFlex-131 重新連線，RAID 等待同步檔案數最後回到 0。應以「Poweron Ready」、主機連線「就緒」及韌體更新成功記錄共同判定操作完成。</p>
 <h2>操作完成後</h2>
 <p>本次更新完成後，AcroFlex-131 維持在「可維護」狀態，AcroFlex-132 保持在線。確認主機服務與維護安排後，如需讓主機恢復正常服務，依<a href="#3.17">第 3.17 節</a>將其切回正常模式；不要把韌體更新完成與解除維護模式視為同一個動作。</p>
@@ -779,14 +822,14 @@ const chapters = [
 `
   },
   {
-    id: "3.20", number: "3.20.", title: "超融合混合主機之主機資訊說明", level: 2,
+    id: "3.22", number: "3.22.", title: "超融合混合主機之主機資訊說明", level: 2,
     keywords: "混合主機 主機資訊 警示 Portal IP 叢集通訊 CPU 記憶體 網路卡 韌體版本 可維護 AcroFlex-131",
     lead: "查看混合主機警示、基本資料、CPU、記憶體與網路卡資訊。",
     body: `
 <p>本節說明如何開啟混合主機的「主機資訊」頁籤，以及如何判讀警示、主機基本資料、CPU、記憶體與網路卡欄位。本頁用於檢視資訊，不在此修改網路或硬體設定。</p>
 <h2>開啟主機資訊</h2>
 <ol><li>在 AcroFlex Client 的基礎架構管理頁面展開「混合主機」。</li><li>展開目標配對並選取混合主機。</li><li>核對頁面標題及主機名稱，確認檢視對象正確。</li><li>選取「主機資訊」頁籤。</li></ol>
-<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/20-hybrid-host-info/assets/screenshots/3.20-01-host-info.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟主機資訊截圖"><img src="manual/03-acroflex-management/20-hybrid-host-info/assets/screenshots/3.20-01-host-info.png" alt="AcroFlex-131 的主機資訊頁面，顯示警示、基本資訊、CPU、記憶體與網路卡資訊"></a><figcaption>圖 3.20-1　AcroFlex-131 的主機資訊範例。截圖擷取於 2026 年 11 月 26 日；主機當時處於「可維護」狀態，韌體版本為 AcroFlex-v5.1.111.0。畫面數值僅代表截圖當下狀態。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/22-hybrid-host-info/assets/screenshots/3.22-01-host-info.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟主機資訊截圖"><img src="manual/03-acroflex-management/22-hybrid-host-info/assets/screenshots/3.22-01-host-info.png" alt="AcroFlex-131 的主機資訊頁面，顯示警示、基本資訊、CPU、記憶體與網路卡資訊"></a><figcaption>圖 3.22-1　AcroFlex-131 的主機資訊範例。截圖擷取於 2026 年 11 月 26 日；主機當時處於「可維護」狀態，韌體版本為 AcroFlex-v5.1.111.0。畫面數值僅代表截圖當下狀態。</figcaption></figure>
 <h2>欄位判讀</h2>
 <div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">區域／欄位</th><th scope="col">說明與判讀方式</th></tr></thead><tbody>
 <tr><th scope="row">警示－訊號</th><td>顯示警示所屬項目，例如網路、同步或電源。應搭配等級及描述閱讀。</td></tr>
@@ -806,18 +849,18 @@ const chapters = [
 <h2>檢視結果</h2>
 <ul><li>確認主機名稱及 IP 位址與目標主機相符。</li><li>查看警示等級與描述，並與連線狀態及配對狀態交叉核對。</li><li>若狀態為「未知」、欄位缺值或警示與預期不符，記錄主機名稱、檢視時間及畫面訊息，再查閱事件與任務記錄。</li><li>檢視韌體、CPU、記憶體或網卡資訊不會自動驗證服務健康，也不會變更主機設定。</li></ul>
 <h2>注意事項</h2>
-<ul><li>截圖中的主機名稱、IP、韌體版本、硬體資訊與狀態都是當次環境資料，不是預設值。</li><li>「正常」「就緒」及未同步物件為 0 都是單一畫面狀態，需配合工作負載、儲存、網路與事件記錄判讀。</li><li>如需查看 CPU、記憶體、流量及 GPU 用量，請參閱<a href="#3.21">第 3.21 節</a>；如需查看網路群組與虛擬交換器欄位，請參閱<a href="#3.22">第 3.22 節</a>。</li></ul>
+<ul><li>截圖中的主機名稱、IP、韌體版本、硬體資訊與狀態都是當次環境資料，不是預設值。</li><li>「正常」「就緒」及未同步物件為 0 都是單一畫面狀態，需配合工作負載、儲存、網路與事件記錄判讀。</li><li>如需查看 CPU、記憶體、流量及 GPU 用量，請參閱<a href="#3.23">第 3.23 節</a>；如需查看網路群組與虛擬交換器欄位，請參閱<a href="#3.24">第 3.24 節</a>。</li></ul>
 `
   },
   {
-    id: "3.21", number: "3.21.", title: "超融合混合主機之主機資源說明", level: 2,
+    id: "3.23", number: "3.23.", title: "超融合混合主機之主機資源說明", level: 2,
     keywords: "混合主機 主機資源 CPU 使用率 網路流量 記憶體 GPU Kb/s",
     lead: "判讀混合主機 CPU、網路流量、記憶體及 GPU 資源摘要。",
     body: `
 <p>本節說明如何檢視混合主機的 CPU、網路流量、記憶體與 GPU 資源摘要。這些數值是介面當下的讀值，不是容量保證或效能承諾。</p>
 <h2>開啟主機資源</h2>
 <ol><li>在 AcroFlex Client 的基礎架構管理頁面展開「混合主機」。</li><li>展開目標配對並選取混合主機，核對頁面標題與主機名稱。</li><li>選取「主機資源」頁籤。</li><li>記錄主機名稱與檢視時間，再判讀各資源區塊。</li></ol>
-<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_resource_chinese.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟主機資源截圖"><img src="manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_resource_chinese.png" alt="混合主機資源頁面，顯示 CPU 使用率、網路流量、記憶體使用率及 GPU 資源分配量"></a><figcaption>圖 3.21-1　混合主機資源頁面範例。CPU、流量、記憶體及 GPU 數值會隨系統負載改變；圖中數值不是固定規格。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_resource_chinese.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟主機資源截圖"><img src="manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_resource_chinese.png" alt="混合主機資源頁面，顯示 CPU 使用率、網路流量、記憶體使用率及 GPU 資源分配量"></a><figcaption>圖 3.23-1　混合主機資源頁面範例。CPU、流量、記憶體及 GPU 數值會隨系統負載改變；圖中數值不是固定規格。</figcaption></figure>
 <h2>欄位判讀</h2>
 <div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">區域／欄位</th><th scope="col">說明與判讀方式</th></tr></thead><tbody>
 <tr><th scope="row">CPU 使用率－平均使用率</th><td>顯示取樣時的平均 CPU 使用率。搭配各邏輯 CPU 使用率與觀察時間判讀；單次短暫高值不一定代表持續性資源不足。</td></tr>
@@ -837,14 +880,14 @@ const chapters = [
 `
   },
   {
-    id: "3.22", number: "3.22.", title: "超融合混合主機之主機虛擬交換器說明", level: 2,
+    id: "3.24", number: "3.24.", title: "超融合混合主機之主機虛擬交換器說明", level: 2,
     keywords: "混合主機 虛擬交換器 網路群組 網卡 Active-Standby Active-Active VLAN Metric DNS LACP",
     lead: "查看主機網路群組、網卡指派、聚合模式與虛擬交換器欄位。",
     body: `
 <p>本節說明如何檢視主機的網路群組、實體網路卡指派、聚合模式及虛擬交換器欄位。此頁用於核對目前網路組態；變更設定應依核准的網路變更程序執行。</p>
 <h2>開啟虛擬交換器資訊</h2>
 <ol><li>在 AcroFlex Client 的基礎架構管理頁面展開「混合主機」。</li><li>展開目標配對並選取混合主機，確認頁面標題及主機名稱正確。</li><li>選取「主機虛擬交換器資訊」頁籤。</li><li>依序檢視各網路群組、已指派與可指派網卡、聚合模式及虛擬交換器欄位。</li></ol>
-<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_vswitch_chinese.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟主機虛擬交換器截圖"><img src="manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_vswitch_chinese.png" alt="混合主機虛擬交換器資訊，顯示網路群組、網卡指派、聚合模式及虛擬交換器欄位"></a><figcaption>圖 3.22-1　主機虛擬交換器資訊範例。圖中的 IP、閘道、DNS、VLAN ID 及網卡指派為該截圖的設定值，不應直接套用至其他主機。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_vswitch_chinese.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟主機虛擬交換器截圖"><img src="manual/03-acroflex-management/06-hybrid-host-status/assets/screenshots/cube_vswitch_chinese.png" alt="混合主機虛擬交換器資訊，顯示網路群組、網卡指派、聚合模式及虛擬交換器欄位"></a><figcaption>圖 3.24-1　主機虛擬交換器資訊範例。圖中的 IP、閘道、DNS、VLAN ID 及網卡指派為該截圖的設定值，不應直接套用至其他主機。</figcaption></figure>
 <h2>網路群組與實體網路卡</h2>
 <div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">欄位</th><th scope="col">說明</th></tr></thead><tbody>
 <tr><th scope="row">網路群組</th><td>一組網路卡及相關虛擬交換器設定的資訊區塊。</td></tr>
@@ -871,7 +914,7 @@ const chapters = [
 `
   },
   {
-    id: "3.23", number: "3.23.", title: "重新啟動主機雲", level: 2,
+    id: "3.25", number: "3.25.", title: "重新啟動主機雲", level: 2,
     keywords: "重新啟動 主機雲 重開機 叢集 restart",
     lead: "從主機雲動作選單送出重新啟動命令，並記錄本次操作結果與恢復驗證狀態。",
     body: `
@@ -880,18 +923,18 @@ const chapters = [
 <p>本次提交前，總覽顯示 AcroFlex-131（Slave）為「可維護」、AcroFlex-132（Master）為「正常」，兩者連線就緒；虛擬機器、未同步物件及背景任務皆為 0，RAID #1 顯示「就緒」。UPS 欄位為 N/A，無法從該頁確認備援供電狀態。此為當次測試環境記錄，不能取代正式操作前的維護窗口、供電、服務及資料保護檢查。</p>
 <h2>操作步驟與實際結果</h2>
 <ol><li>開啟「基礎架構 → 超融合主機雲」，核對主機雲名稱、主機清單、工作負載、RAID、同步及任務狀態。</li><li>點選主機雲標題旁的「動作」，選取「重新啟動主機雲」。此命令作用於整個主機雲。</li><li>確認視窗顯示「現在要重新啟動主機雲嗎？」後，輸入管理帳號及密碼並提交。</li><li>本次系統回報「成功」及「主機雲命令已成功送出，請自行關閉此瀏覽器頁籤。」依提示關閉管理頁籤。</li><li>重新連線時，Chrome 顯示 <code>ERR_CONNECTION_TIMED_OUT</code>。這只能證明管理端暫時無回應，不能證明主機和服務已恢復。</li></ol>
-<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/05-cloud-status/assets/screenshots/cloud-actions-20261126.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟主機雲動作選單"><img src="manual/03-acroflex-management/05-cloud-status/assets/screenshots/cloud-actions-20261126.png" alt="主機雲動作選單，含重新啟動、關閉和移除主機雲選項"></a><figcaption>圖 3.23-1　主機雲「動作」選單；重新啟動項目會作用於整個主機雲。</figcaption></figure>
-<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/23-restart-cloud/assets/screenshots/3.23-02-after-submit-1795660542536.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟重新啟動後連線逾時畫面"><img src="manual/03-acroflex-management/23-restart-cloud/assets/screenshots/3.23-02-after-submit-1795660542536.jpg" alt="Chrome 顯示 192.168.95.130 回應時間過長及 ERR_CONNECTION_TIMED_OUT"></a><figcaption>圖 3.23-2　命令送出後的管理連線逾時畫面，不代表重新啟動完成。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/05-cloud-status/assets/screenshots/cloud-actions-20261126.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟主機雲動作選單"><img src="manual/03-acroflex-management/05-cloud-status/assets/screenshots/cloud-actions-20261126.png" alt="主機雲動作選單，含重新啟動、關閉和移除主機雲選項"></a><figcaption>圖 3.25-1　主機雲「動作」選單；重新啟動項目會作用於整個主機雲。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/25-restart-cloud/assets/screenshots/3.25-02-after-submit-1795660542536.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟重新啟動後連線逾時畫面"><img src="manual/03-acroflex-management/25-restart-cloud/assets/screenshots/3.25-02-after-submit-1795660542536.jpg" alt="Chrome 顯示 192.168.95.130 回應時間過長及 ERR_CONNECTION_TIMED_OUT"></a><figcaption>圖 3.25-2　命令送出後的管理連線逾時畫面，不代表重新啟動完成。</figcaption></figure>
 <h2>恢復驗證</h2>
 <p>重新登入後，主機雲總覽顯示 AcroFlex-131（Slave）仍為「可維護」、AcroFlex-132（Master）為「正常」，兩者連線皆為「就緒」，RAID #1 皆為「就緒」，未同步物件及執行中的虛擬機器皆為 0；任務、快照任務及備份任務皆為 0。雲桌面授權數量從提交前顯示的 3 變為重啟後的 2；畫面沒有說明變化原因，應另行核對，不推定由重新啟動造成。UPS 欄位重啟前後仍為 N/A。</p>
-<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/23-restart-cloud/assets/screenshots/3.23-03-after-reconnect.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟重新連線後主機雲總覽"><img src="manual/03-acroflex-management/23-restart-cloud/assets/screenshots/3.23-03-after-reconnect.jpg" alt="重新連線後主機雲總覽顯示 AcroFlex-131 與 AcroFlex-132 就緒，RAID #1 就緒，工作負載與未同步物件為 0"></a><figcaption>圖 3.23-3　重新連線後的主機雲總覽；狀態及數值僅代表截圖當下。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/25-restart-cloud/assets/screenshots/3.25-03-after-reconnect.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟重新連線後主機雲總覽"><img src="manual/03-acroflex-management/25-restart-cloud/assets/screenshots/3.25-03-after-reconnect.jpg" alt="重新連線後主機雲總覽顯示 AcroFlex-131 與 AcroFlex-132 就緒，RAID #1 就緒，工作負載與未同步物件為 0"></a><figcaption>圖 3.25-3　重新連線後的主機雲總覽；狀態及數值僅代表截圖當下。</figcaption></figure>
 <p>上述結果完成本次管理介面可見的恢復檢查；未從該畫面驗證的服務狀態不作推論。若管理入口仍無法連線或節點未恢復，依正式復原流程處理，勿連續提交重新啟動命令。</p>
 <h2>注意事項</h2>
 <ul><li>本次 UPS 欄位顯示 N/A，正式操作前須另行確認供電狀況。</li><li>主機雲重新啟動影響叢集內多台主機及服務；不要將其與單一主機重新啟動混為一談。</li><li>瀏覽器逾時及命令送出訊息都不足以證明整體服務已恢復。</li></ul>
 `
   },
   {
-    id: "3.24", number: "3.24.", title: "關閉主機雲", level: 2,
+    id: "3.26", number: "3.26.", title: "關閉主機雲", level: 2,
     keywords: "關閉 主機雲 關機 叢集 shutdown 動作 確認 帳號 密碼",
     lead: "從主機雲動作選單送出關機命令；輸入帳密後系統自動關機，管理介面不會顯示後續完成訊息。",
     body: `
@@ -901,14 +944,14 @@ const chapters = [
 <p>正式操作前另須確認工作負載已依核准維護程序處理，重要任務已完成或妥善安排，並確認維護窗口與復原責任人。</p>
 <h2>關閉主機雲</h2>
 <ol><li>在「超融合主機雲」頁面確認主機清單及狀態。</li><li>點選標題旁的「動作」，再選取「關閉主機雲」。</li><li>在確認視窗閱讀「現在要關閉主機雲嗎？」；核對目標及影響範圍後，輸入具管理權限的帳號與密碼並送出關機命令。</li><li>命令送出後，系統會自動關機。管理介面不會再顯示可判斷關機完成狀態的訊息；本節操作流程到此結束。</li></ol>
-<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/24-shutdown-cloud/assets/screenshots/3.24-01-confirm-shutdown-20261126.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟關閉主機雲確認視窗"><img src="manual/03-acroflex-management/24-shutdown-cloud/assets/screenshots/3.24-01-confirm-shutdown-20261126.png" alt="AcroFlex Client 關閉主機雲確認視窗與混合主機狀態"></a><figcaption>圖 3.24-1　AcroFlex Client 的「關閉主機雲」確認視窗。提交前再次核對叢集範圍與提示內容。</figcaption></figure>
-<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/24-shutdown-cloud/assets/screenshots/3.24-02-command-submitted-20261126.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟命令送出後畫面"><img src="manual/03-acroflex-management/24-shutdown-cloud/assets/screenshots/3.24-02-command-submitted-20261126.png" alt="關閉主機雲命令送出後的 AcroFlex Client 畫面"></a><figcaption>圖 3.24-2　關機命令送出後的實際畫面。系統接手後自動關機；管理介面不會再顯示可判斷關機完成狀態的訊息。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/26-shutdown-cloud/assets/screenshots/3.26-01-confirm-shutdown-20261126.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟關閉主機雲確認視窗"><img src="manual/03-acroflex-management/26-shutdown-cloud/assets/screenshots/3.26-01-confirm-shutdown-20261126.png" alt="AcroFlex Client 關閉主機雲確認視窗與混合主機狀態"></a><figcaption>圖 3.26-1　AcroFlex Client 的「關閉主機雲」確認視窗。提交前再次核對叢集範圍與提示內容。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/26-shutdown-cloud/assets/screenshots/3.26-02-command-submitted-20261126.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟命令送出後畫面"><img src="manual/03-acroflex-management/26-shutdown-cloud/assets/screenshots/3.26-02-command-submitted-20261126.png" alt="關閉主機雲命令送出後的 AcroFlex Client 畫面"></a><figcaption>圖 3.26-2　關機命令送出後的實際畫面。系統接手後自動關機；管理介面不會再顯示可判斷關機完成狀態的訊息。</figcaption></figure>
 <h2>操作結束</h2>
 <p>輸入管理帳號與密碼並送出關機命令後，系統即自動關機，本節操作流程到此結束。</p>
 `
   },
   {
-    id: "3.25", number: "3.25.", title: "移除主機雲", level: 2,
+    id: "3.27", number: "3.27.", title: "移除主機雲", level: 2,
     keywords: "移除 主機雲 刪除 叢集 recover remove 沒有Cluster 999 AcroFlex-131",
     lead: "依序確認整個主機雲的移除範圍、提交不可復原的命令，並在主機設定頁核實移除結果。",
     body: `
@@ -918,19 +961,28 @@ const chapters = [
 <div class="callout"><strong>警告：</strong>移除確認視窗顯示「要移除主機雲嗎？此操作無法復原。」送出前請再核對主機雲名稱與範圍。移除主機雲與移除單一主機或移除磁碟陣列是不同操作。</div>
 <h2>移除主機雲</h2>
 <ol><li>在「超融合主機雲」標題旁點選「動作」下拉選單。</li></ol>
-<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/05-cloud-status/assets/screenshots/cloud-actions-20261126.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟主機雲動作選單"><img src="manual/03-acroflex-management/05-cloud-status/assets/screenshots/cloud-actions-20261126.png" alt="主機雲動作下拉選單，包含移除主機雲命令"></a><figcaption>圖 3.25-1　主機雲「動作」下拉選單。選取「移除主機雲」以開啟確認視窗。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/05-cloud-status/assets/screenshots/cloud-actions-20261126.png" target="_blank" rel="noopener" aria-label="以原尺寸開啟主機雲動作選單"><img src="manual/03-acroflex-management/05-cloud-status/assets/screenshots/cloud-actions-20261126.png" alt="主機雲動作下拉選單，包含移除主機雲命令"></a><figcaption>圖 3.27-1　主機雲「動作」下拉選單。選取「移除主機雲」以開啟確認視窗。</figcaption></figure>
 <ol start="2"><li>點選「移除主機雲」。</li><li>在「移除主機雲」對話框閱讀警告「要移除主機雲嗎？此操作無法復原。」並確認目標是整個主機雲。</li><li>輸入管理帳號與密碼，再點選<strong>移除</strong>。</li></ol>
 <p>輸入帳號與密碼並點選<strong>移除</strong>後，操作流程即結束；依本次測試，畫面沒有其他可見通知。不可將沒有通知解讀為操作可復原或資料已安全清除。</p>
 <h2>確認視窗</h2>
 <p>確認視窗標題為「移除主機雲」，包含不可復原警告、必填的帳號與密碼欄位，以及<strong>取消</strong>和<strong>移除</strong>按鈕。密碼不得記錄在截圖或手冊中。</p>
 <h2>確認移除狀態</h2>
 <p>在仍可連線的 AcroCube Client 開啟「系統設定」&gt;「主機雲設定」，查看「主機雲狀態」。本次測試在 AcroFlex-131 的主機雲設定頁看到「沒有Cluster(999)」。此狀態確認該主機已不在 AcroFlex Cluster；配合本次移除的目標主機清單，這張畫面可作為 AcroFlex 系統已移除的結果驗證。</p>
-<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/25-remove-cloud/assets/screenshots/3.25-02-no-cluster-20261126.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟顯示沒有Cluster 999的主機雲設定截圖"><img src="manual/03-acroflex-management/25-remove-cloud/assets/screenshots/3.25-02-no-cluster-20261126.jpg" alt="AcroFlex-131 主機雲設定頁顯示主機雲狀態沒有Cluster 999"></a><figcaption>圖 3.25-2　移除後的 AcroFlex-131「主機雲設定」顯示「沒有Cluster(999)」，可驗證本次 AcroFlex 系統已移除。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/03-acroflex-management/27-remove-cloud/assets/screenshots/3.27-02-no-cluster-20261126.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟顯示沒有Cluster 999的主機雲設定截圖"><img src="manual/03-acroflex-management/27-remove-cloud/assets/screenshots/3.27-02-no-cluster-20261126.jpg" alt="AcroFlex-131 主機雲設定頁顯示主機雲狀態沒有Cluster 999"></a><figcaption>圖 3.27-2　移除後的 AcroFlex-131「主機雲設定」顯示「沒有Cluster(999)」，可驗證本次 AcroFlex 系統已移除。</figcaption></figure>
 <h2>注意事項</h2>
 <ul><li>本操作移除整個主機雲，送出前務必確認對象及維護安排。</li><li>確認視窗指出操作無法復原。執行前完成必要的服務處置、資料保護及核准。</li><li>操作送出後，依測試操作觀察，管理介面不會顯示其他通知；本節流程到此結束。</li></ul>
 `
   },
-  { id: "4", number: "4.", title: "帳號管理", level: 1, keywords: "帳號 使用者 權限 角色 使用者磁碟 OTP AD", lead: "本章說明使用者帳號、磁碟及認證設定的管理方式。", body: "<p>本章介紹 AcroFlex 的使用者帳號、使用者私有磁碟與認證設定管理。</p><h2>章節導覽</h2><p>從左側展開「帳號管理」並選取章節；本章包含下列主題。</p><ul><li><a href=\"#4.1\">4.1 使用者管理功能</a>與頁面入口。</li><li><a href=\"#4.2\">4.2 使用者列表</a>欄位、排程數量與篩選。</li><li><a href=\"#4.3\">4.3 使用者資訊</a>與私有磁碟欄位。</li><li><a href=\"#4.4\">4.4 新增使用者</a>、<a href=\"#4.5\">4.5 刪除使用者</a>。</li><li><a href=\"#4.6\">4.6 增加使用者磁碟</a>、<a href=\"#4.7\">4.7 刪除使用者磁碟</a>。</li><li><a href=\"#4.8\">4.8 解除磁碟綁定</a>、<a href=\"#4.9\">4.9 綁定雲桌面</a>。</li><li><a href=\"#4.10\">4.10 使用者啟用狀態</a>、<a href=\"#4.11\">4.11 OTP</a>與<a href=\"#4.12\">4.12 通訊加密</a>。</li><li><a href=\"#4.13\">4.13 重置密碼</a>、<a href=\"#4.14\">4.14 重置雙因子認證</a>。</li><li><a href=\"#4.15\">4.15 設定 AD 連線</a>。</li><li><a href=\"#4.16\">4.16 列出 AD 組織單元（OU）</a>、<a href=\"#4.17\">4.17 同步 AD 帳號</a>、<a href=\"#4.18\">4.18 自動同步 AD 帳號</a>。</li></ul>" },
+  { id: "4", number: "4.", title: "帳號管理", level: 1, keywords: "帳號 使用者 權限 角色 使用者磁碟 OTP AD", lead: "本章說明使用者帳號、磁碟及認證設定的管理方式。", body: `<p>本章介紹 AcroFlex 的使用者帳號、使用者私有磁碟與認證設定管理。</p>
+<h2>章節導覽</h2>
+<h3>使用者資訊與帳號管理</h3><p>從使用者列表定位帳號，查閱個別資訊，並依需求新增或刪除使用者。</p>
+<ul class="chapter-directory" data-start="1"></ul>
+<h3>使用者磁碟與雲桌面綁定</h3><p>新增或刪除使用者磁碟，並核對磁碟與雲桌面的綁定及解除方式。</p>
+<ul class="chapter-directory" data-start="6"></ul>
+<h3>登入安全與帳號狀態</h3><p>管理使用者啟用狀態、OTP 及通訊加密，並查閱密碼和雙因子認證的重置流程。</p>
+<ul class="chapter-directory" data-start="10"></ul>
+<h3>Active Directory 帳號同步</h3><p>設定 AD 連線、查閱組織單元，並選擇手動同步或自動同步 AD 帳號。</p>
+<ul class="chapter-directory" data-start="15"></ul>` },
   {
     id: "4.1", number: "4.1.", title: "使用者管理功能", level: 2,
     keywords: "帳號管理 使用者列表 使用者私有磁碟 AD Active Directory 功能導覽", lead: "本節介紹 AcroFlex Client 的使用者管理入口，說明本機使用者管理與 Active Directory（AD）相關功能的分工，並導引至本章各項使用者與目錄管理程序。",
@@ -1228,7 +1280,34 @@ const chapters = [
 <ul><li>目前 OU 清單可看到 <code>NEW_OU</code> 是唯一勾選的 OU；重新載入後仍維持勾選。</li><li>此頁未顯示自動同步的頻率、上次執行時間、下次執行時間或結果，不能從 OU 清單判定同步何時執行。</li><li>OU 清單也未顯示 AD 認證來源或本機帳號認證的停用狀態；管理員應在變更範圍前確認 AD 可用性及後續登入方式。</li></ul>`,
   },
   // END generated chapters 4.16-4.18
-  { id: "5", number: "5.", title: "雲主機和雲桌面管理", level: 1, keywords: "雲主機 雲桌面 VM VDI 虛擬機 架構 種子桌面 磁碟 網路", lead: "本章說明雲主機與雲桌面的架構、資訊檢視、設定及維運。", body: `<p>雲主機與雲桌面管理涵蓋虛擬機器架構、狀態檢視、資源設定、種子桌面與維運操作。先在列表及摘要確認目標，再依實際部署與變更程序執行管理作業。</p><h2>本章導覽</h2><ul><li><a href="#5.1">5.1 虛擬機器架構</a>：認識雲主機、種子桌面、雲桌面、共用映像及使用者私有磁碟的關係。</li><li><a href="#5.2">5.2 雲主機列表</a>：核對 VM 擁有者、狀態、排程及備份保護欄位。</li><li><a href="#5.3">5.3 雲主機摘要</a>：查看單一 VM 的硬體設定、磁碟、網卡及執行狀態。</li><li><a href="#5.4">5.4–5.9 建立與基本資料</a>：建立雲主機、選擇 ISO、修改名稱、擁有者、範本與描述。</li><li><a href="#5.10">5.10–5.15 運算資源</a>：設定晶片組、CPU 核心／類型／優先順序／時脈及記憶體。</li><li><a href="#5.16">5.16–5.21 周邊裝置</a>：設定光碟機、USB 重新導向與虛擬音效。</li><li><a href="#5.22">5.22–5.28 執行與顯示</a>：設定快照、BIOS、QXL、自動暫停、GPU 及連線模式。</li></ul>` },
+  { id: "5", number: "5.", title: "雲主機和雲桌面管理", level: 1, keywords: "雲主機 雲桌面 VM VDI 虛擬機 架構 種子桌面 磁碟 網路", lead: "本章說明雲主機與雲桌面的架構、資訊檢視、設定及維運。", body: `<p>雲主機與雲桌面管理涵蓋虛擬機器架構、狀態檢視、資源設定、種子桌面與維運操作。先在列表及摘要確認目標，再依實際部署與變更程序執行管理作業。</p>
+<h2>章節導覽</h2>
+<h3>虛擬機器架構與資訊檢視</h3><p>認識雲主機、種子桌面及雲桌面的關係，再從雲主機列表及摘要確認管理對象。</p>
+<ul class="chapter-directory" data-start="1"></ul>
+<h3>雲主機建立與基本資料</h3><p>建立雲主機、上傳作業系統 ISO，並維護雲主機的名稱、擁有者、作業系統範本與描述。</p>
+<ul class="chapter-directory" data-start="4"></ul>
+<h3>雲主機運算資源</h3><p>依工作負載調整晶片組、CPU 核心數、類型、優先順序、時脈及記憶體。</p>
+<ul class="chapter-directory" data-start="10"></ul>
+<h3>雲主機光碟機、USB 與音效</h3><p>管理光碟機的 ISO 與匯流排，並設定 USB 重新導向和虛擬音效。</p>
+<ul class="chapter-directory" data-start="16"></ul>
+<h3>雲主機執行、顯示與連線</h3><p>查閱快照模式、BIOS 與自動暫停設定，以及 QXL、虛擬顯示卡、GPU 和連線模式。</p>
+<ul class="chapter-directory" data-start="22"></ul>
+<h3>雲主機儲存、網路與執行位置</h3><p>管理虛擬磁碟與網卡，查閱 USB 直通、執行群組及執行主機的設定方式。</p>
+<ul class="chapter-directory" data-start="29"></ul>
+<h3>雲主機維運與種子桌面建立</h3><p>匯出雲主機清單、建立或覆寫種子桌面，並查閱雲主機的複製、匯入匯出、電源操作、動態移轉與監控。</p>
+<ul class="chapter-directory" data-start="44"></ul>
+<h3>種子桌面與雲桌面佈建</h3><p>從種子列表與摘要確認來源，查閱種子設定，以及雲桌面的生成、重置、複寫、刪除和複製流程。</p>
+<ul class="chapter-directory" data-start="57"></ul>
+<h3>雲桌面檢視與電源操作</h3><p>從雲桌面列表、摘要及監控確認目前狀態，再依需求啟動、關閉或強制關閉雲桌面。</p>
+<ul class="chapter-directory" data-start="70"></ul>
+<h3>雲桌面基本資料與運算資源</h3><p>修改雲桌面的名稱、擁有者、作業系統範本與描述，並調整晶片組、CPU 和記憶體。</p>
+<ul class="chapter-directory" data-start="76"></ul>
+<h3>雲桌面周邊裝置、顯示與連線</h3><p>查閱光碟機、USB、音效、快照、BIOS、自動暫停、顯示、GPU 與連線設定。</p>
+<ul class="chapter-directory" data-start="86"></ul>
+<h3>雲桌面執行位置與管理</h3><p>指定雲桌面的執行群組與主機，並查閱複製成雲主機、重置、啟用／停用及匯出清單的流程。</p>
+<ul class="chapter-directory" data-start="100"></ul>
+<h3>匯入虛擬機器與遷移實體伺服器</h3><p>依來源環境選擇 VMware 或 Hyper-V 虛擬機器匯入流程，或查閱實體伺服器遷移方法。</p>
+<ul class="chapter-directory" data-start="106"></ul>` },
   {
     id: "5.1", number: "5.1.", title: "AcroFlex 超融合系統虛擬機器架構", level: 2,
     keywords: "雲主機 雲桌面 種子桌面 共用映像 私有磁碟 Windows User Profile Guest OS 架構",
@@ -1928,7 +2007,21 @@ const chapters = [
 <ul><li>來源清單沒有顯示作業系統版本、逐顆磁碟映射、分割區或韌體資訊；不能僅由目的表單預選的 <code>Microsoft Windows 10</code>、<code>Q35</code> 或 <code>UEFI</code> 判定來源設定相符。</li><li>來源清單顯示 8192 MB 記憶體與 3 顆 SSD，目的摘要顯示 2048 MB 記憶體與一顆 932 GB 的 <code>hda</code> 開機磁碟。畫面未提供形成差異的轉換設定，不能推定來源每顆磁碟與目的磁碟的一對一關係。</li><li>背景工作成功表示 AcroFlex 已完成這次轉移工作；客體作業系統開機、資料一致性與應用服務仍須依現場驗收清單另外確認。</li></ul>`
   },
   // END generated chapter 5.108
-  { id: "6", number: "6.", title: "雲主機和雲桌面備份", level: 1, keywords: "備份 快照 雲主機 使用者磁碟 雲桌面 VM VDI", lead: "說明雲主機與使用者磁碟的快照及復原流程。", body: `<h2>雲主機快照</h2><p>認識雲主機快照模式，學習拍攝、查看、修改、刪除、掛載檢視及復原快照。</p><ul><li><a href="#6.1">6.1 雲主機快照說明</a></li><li><a href="#6.2">6.2 拍攝雲主機快照</a></li><li><a href="#6.3">6.3 雲主機之已經拍攝之快照列表</a></li><li><a href="#6.4">6.4 對已經存在的雲主機快照修改壽命</a></li><li><a href="#6.5">6.5 修改雲主機快照描述</a></li><li><a href="#6.6">6.6 刪除雲主機快照</a></li><li><a href="#6.7">6.7 雲主機快照檢視</a></li><li><a href="#6.8">6.8 設定快照檢視</a></li><li><a href="#6.9">6.9 復原雲主機快照</a></li></ul><h2>使用者磁碟快照</h2><p>辨識使用者私有磁碟與快照範圍，學習拍攝、查閱列表、調整保留期限及修改描述。</p><ul><li><a href="#6.10">6.10 使用者磁碟快照說明</a></li><li><a href="#6.11">6.11 拍攝使用者磁碟快照</a></li><li><a href="#6.12">6.12 使用者磁碟之已經拍攝之快照列表</a></li><li><a href="#6.13">6.13 對已經存在的使用者磁碟快照修改壽命</a></li><li><a href="#6.14">6.14 修改使用者磁碟快照描述</a></li></ul>` },
+  { id: "6", number: "6.", title: "雲主機和雲桌面備份", level: 1, keywords: "備份 快照 雲主機 使用者磁碟 雲桌面 VM VDI", lead: "說明雲主機與使用者磁碟的快照及復原、排程快照管理與備份連線設定。", body: `<h2>章節導覽</h2>
+<h3>雲主機快照</h3><p>認識雲主機快照模式，學習拍攝、查看、修改、刪除、掛載檢視及復原快照。</p>
+<ul class="chapter-directory" data-start="1"></ul>
+<h3>使用者磁碟快照</h3><p>辨識使用者私有磁碟與快照範圍，學習拍攝、查閱列表、調整保留期限、修改描述、刪除及復原快照。</p>
+<ul class="chapter-directory" data-start="10"></ul>
+<h3>排程快照</h3><p>依日期與時段自動拍攝快照，並管理規則與排程項目。</p>
+<ul class="chapter-directory" data-start="17"></ul>
+<h3>雲主機備份</h3><p>確認備份範圍、版本與儲存空間，設定 iSCSI、NAS 或 USB 目的地，並對照來源雲主機與備份紀錄。</p>
+<ul class="chapter-directory" data-start="23"></ul>
+<h3>種子桌面備份</h3><p>對照種子桌面與備份紀錄，備份後核對背景工作及備份空間。</p>
+<ul class="chapter-directory" data-start="30"></ul>
+<h3>使用者磁碟備份</h3><p>核對帳號與私有磁碟的備份紀錄，並在備份或覆寫還原後查驗結果。</p>
+<ul class="chapter-directory" data-start="33"></ul>
+<h3>排程備份</h3><p>設定規則、保留期限及備份項目，並管理規則的啟用狀態。</p>
+<ul class="chapter-directory" data-start="36"></ul>` },
   // BEGIN generated chapter 6.1
   {
     id: "6.1", number: "6.1.", title: "雲主機快照說明", level: 2,
@@ -1998,7 +2091,7 @@ const chapters = [
     id: "6.10", number: "6.10.", title: "使用者磁碟快照說明", level: 2,
     keywords: "user03 user03-profile 使用者私有磁碟 使用者磁碟 快照層 快照範圍 綁定的雲桌面 Volume 名稱",
     lead: "以 user03 辨識使用者私有磁碟、快照範圍及快照層列表。",
-    body: "<p>使用者磁碟快照保留指定使用者私有磁碟的時間點，可作為日後復原該磁碟的依據。本節以測試環境中的帳號 <code>user03</code> 為例，說明如何辨識磁碟、開啟快照視窗和閱讀快照層列表。</p>\n<h2>快照範圍</h2>\n<p>使用者私有磁碟即使綁定到雲桌面，快照的對象仍是這顆私有磁碟。若檔案存放在雲桌面的系統磁碟或其他磁碟上，須另行保護那些磁碟上的資料。雲桌面本身的設定、系統磁碟、記憶體和執行狀態均不在使用者磁碟快照的範圍內。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">類型</th><th scope=\"col\">選擇的對象</th><th scope=\"col\">後續復原的範圍</th></tr></thead><tbody><tr><th scope=\"row\">使用者磁碟快照</th><td>使用者帳號下的指定私有磁碟。</td><td>對指定私有磁碟執行復原。</td></tr><tr><th scope=\"row\">雲主機快照</th><td>一台雲主機。</td><td>對所選雲主機執行復原，範圍取決於拍攝時使用的「僅磁碟」或「完整系統」模式。見 <a href=\"#6.1\">6.1 雲主機快照說明</a>。</td></tr></tbody></table></div>\n<h2>辨識 user03 的私有磁碟</h2>\n<ol><li>在 AcroFlex Client 開啟 <strong>使用者管理 → 使用者列表</strong>，點選使用者名稱 <code>user03</code>。</li><li>在該帳號的工作區選取 <strong>使用者私有磁碟</strong>。核對頁面標題、磁碟大小及「Volume 名稱」，並查看「綁定的雲桌面」欄。範例顯示磁碟大小為 <code>2 GB</code>、匯流排類型為 <code>VIRTIO</code>，且「綁定的雲桌面」顯示 <code>-</code>。如果此欄有顯示名稱，該名稱可協助辨識目前綁定關係。</li><li>按頁面標題旁的相機圖示 <strong>快照</strong>。在「快照層」視窗核對建立區塊顯示「在 user03-profile 上拍攝快照層」，再查看同一視窗下方的快照層列表。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/10-user-disk-snapshot-overview/assets/screenshots/6.10-01-private-disk-entry.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03 的使用者私有磁碟頁顯示快照按鈕、2 GB 容量與雲桌面綁定欄位\"><img src=\"manual/06-vm-vdi-backup/10-user-disk-snapshot-overview/assets/screenshots/6.10-01-private-disk-entry.jpg\" alt=\"user03 的使用者私有磁碟頁顯示快照按鈕、2 GB 容量與雲桌面綁定欄位\" loading=\"lazy\"></a><figcaption>圖 6.10-1　<code>user03</code> 標題旁的相機圖示是快照入口。本例的「綁定的雲桌面」顯示 <code>-</code>，表示畫面未列出綁定對象。</figcaption></figure>\n<h2>閱讀快照層視窗</h2>\n<p>中間的拍攝區塊用來設定新快照的保留方式及描述。下方「快照層列表」則列出這顆私有磁碟已有的快照層。</p>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/10-user-disk-snapshot-overview/assets/screenshots/6.10-02-snapshot-dialog.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03-profile 的快照層視窗顯示拍攝區塊與已有的使用者磁碟快照\"><img src=\"manual/06-vm-vdi-backup/10-user-disk-snapshot-overview/assets/screenshots/6.10-02-snapshot-dialog.jpg\" alt=\"user03-profile 的快照層視窗顯示拍攝區塊與已有的使用者磁碟快照\" loading=\"lazy\"></a><figcaption>圖 6.10-2　拍攝區塊標示目標為 <code>user03-profile</code>。擷取時，列表已有一筆排程備份產生的快照及一筆描述為 <code>Manual : test</code> 的手動快照。上方的「永久保留」是新快照表單的初始選項，各筆既有快照的保留資訊要看同一列的「快照保留」。</figcaption></figure>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">列表欄位</th><th scope=\"col\">辨識方式</th></tr></thead><tbody><tr><th scope=\"row\">建立時間、描述</th><td>一起比對可辨識指定時間點及用途。畫面中的排程備份列以 <code>Auto : Schedule Backup</code> 開頭，手動測試列顯示 <code>Manual : test</code>。</td></tr><tr><th scope=\"row\">快照層大小</th><td>顯示該列快照層的大小。圖中列表顯示 <code>20.5 KB</code>，私有磁碟本身則為 <code>2 GB</code>。</td></tr><tr><th scope=\"row\">快照保留</th><td>查看各層顯示的到期時間或「永久保留」。</td></tr><tr><th scope=\"row\">狀態、操作</th><td>操作前先核對同一列的狀態。視窗較窄時，可向右捲動查看完整操作欄。</td></tr></tbody></table></div>\n<p>列表以一列呈現一筆快照層，可用來選定操作對象。若操作會影響既有復原點，請另外確認各快照層的相依關係，列表次序不足以判定。這些快照列可用於辨識私有磁碟的復原點，獨立備份則應到備份管理查看其目的地及工作結果。</p>\n<ul><li>拍攝與閱讀列表見 <a href=\"#6.11\">6.11 拍攝使用者磁碟快照</a>及 <a href=\"#6.12\">6.12 使用者磁碟之已經拍攝之快照列表</a>。</li><li>修改保留期限與描述見 <a href=\"#6.13\">6.13 修改壽命</a>及 <a href=\"#6.14\">6.14 修改描述</a>。</li><li>刪除與復原見 6.15 刪除使用者磁碟快照及 6.16 復原使用者磁碟快照。</li></ul>\n<p>本例的私有磁碟未綁定雲桌面。已掛載或持續寫入時的拍攝限制，以及需要應用程式一致性時的操作條件，應依實際部署確認。</p>",
+    body: "<p>使用者磁碟快照保留指定使用者私有磁碟的時間點，可作為日後復原該磁碟的依據。本節以測試環境中的帳號 <code>user03</code> 為例，說明如何辨識磁碟、開啟快照視窗和閱讀快照層列表。</p>\n<h2>快照範圍</h2>\n<p>使用者私有磁碟即使綁定到雲桌面，快照的對象仍是這顆私有磁碟。若檔案存放在雲桌面的系統磁碟或其他磁碟上，須另行保護那些磁碟上的資料。雲桌面本身的設定、系統磁碟、記憶體和執行狀態均不在使用者磁碟快照的範圍內。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">類型</th><th scope=\"col\">選擇的對象</th><th scope=\"col\">後續復原的範圍</th></tr></thead><tbody><tr><th scope=\"row\">使用者磁碟快照</th><td>使用者帳號下的指定私有磁碟。</td><td>對指定私有磁碟執行復原。</td></tr><tr><th scope=\"row\">雲主機快照</th><td>一台雲主機。</td><td>對所選雲主機執行復原，範圍取決於拍攝時使用的「僅磁碟」或「完整系統」模式。見 <a href=\"#6.1\">6.1 雲主機快照說明</a>。</td></tr></tbody></table></div>\n<h2>辨識 user03 的私有磁碟</h2>\n<ol><li>在 AcroFlex Client 開啟 <strong>使用者管理 → 使用者列表</strong>，點選使用者名稱 <code>user03</code>。</li><li>在該帳號的工作區選取 <strong>使用者私有磁碟</strong>。核對頁面標題、磁碟大小及「Volume 名稱」，並查看「綁定的雲桌面」欄。範例顯示磁碟大小為 <code>2 GB</code>、匯流排類型為 <code>VIRTIO</code>，且「綁定的雲桌面」顯示 <code>-</code>。如果此欄有顯示名稱，該名稱可協助辨識目前綁定關係。</li><li>按頁面標題旁的相機圖示 <strong>快照</strong>。在「快照層」視窗核對建立區塊顯示「在 user03-profile 上拍攝快照層」，再查看同一視窗下方的快照層列表。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/10-user-disk-snapshot-overview/assets/screenshots/6.10-01-private-disk-entry.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03 的使用者私有磁碟頁顯示快照按鈕、2 GB 容量與雲桌面綁定欄位\"><img src=\"manual/06-vm-vdi-backup/10-user-disk-snapshot-overview/assets/screenshots/6.10-01-private-disk-entry.jpg\" alt=\"user03 的使用者私有磁碟頁顯示快照按鈕、2 GB 容量與雲桌面綁定欄位\" loading=\"lazy\"></a><figcaption>圖 6.10-1　<code>user03</code> 標題旁的相機圖示是快照入口。本例的「綁定的雲桌面」顯示 <code>-</code>，表示畫面未列出綁定對象。</figcaption></figure>\n<h2>閱讀快照層視窗</h2>\n<p>中間的拍攝區塊用來設定新快照的保留方式及描述。下方「快照層列表」則列出這顆私有磁碟已有的快照層。</p>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/10-user-disk-snapshot-overview/assets/screenshots/6.10-02-snapshot-dialog.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03-profile 的快照層視窗顯示拍攝區塊與已有的使用者磁碟快照\"><img src=\"manual/06-vm-vdi-backup/10-user-disk-snapshot-overview/assets/screenshots/6.10-02-snapshot-dialog.jpg\" alt=\"user03-profile 的快照層視窗顯示拍攝區塊與已有的使用者磁碟快照\" loading=\"lazy\"></a><figcaption>圖 6.10-2　拍攝區塊標示目標為 <code>user03-profile</code>。擷取時，列表已有一筆排程備份產生的快照及一筆描述為 <code>Manual : test</code> 的手動快照。上方的「永久保留」是新快照表單的初始選項，各筆既有快照的保留資訊要看同一列的「快照保留」。</figcaption></figure>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">列表欄位</th><th scope=\"col\">辨識方式</th></tr></thead><tbody><tr><th scope=\"row\">建立時間、描述</th><td>一起比對可辨識指定時間點及用途。畫面中的排程備份列以 <code>Auto : Schedule Backup</code> 開頭，手動測試列顯示 <code>Manual : test</code>。</td></tr><tr><th scope=\"row\">快照層大小</th><td>顯示該列快照層的大小。圖中列表顯示 <code>20.5 KB</code>，私有磁碟本身則為 <code>2 GB</code>。</td></tr><tr><th scope=\"row\">快照保留</th><td>查看各層顯示的到期時間或「永久保留」。</td></tr><tr><th scope=\"row\">狀態、操作</th><td>操作前先核對同一列的狀態。視窗較窄時，可向右捲動查看完整操作欄。</td></tr></tbody></table></div>\n<p>列表以一列呈現一筆快照層，可用來選定操作對象。若操作會影響既有復原點，請另外確認各快照層的相依關係，列表次序不足以判定。這些快照列可用於辨識私有磁碟的復原點，獨立備份則應到備份管理查看其目的地及工作結果。</p>\n<ul><li>拍攝與閱讀列表見 <a href=\"#6.11\">6.11 拍攝使用者磁碟快照</a>及 <a href=\"#6.12\">6.12 使用者磁碟之已經拍攝之快照列表</a>。</li><li>修改保留期限與描述見 <a href=\"#6.13\">6.13 修改壽命</a>及 <a href=\"#6.14\">6.14 修改描述</a>。</li><li>刪除與復原見 <a href=\"#6.15\">6.15 刪除使用者磁碟快照</a>及 6.16 復原使用者磁碟快照。</li></ul>\n<p>本例的私有磁碟未綁定雲桌面。已掛載或持續寫入時的拍攝限制，以及需要應用程式一致性時的操作條件，應依實際部署確認。</p>",
   },
   {
     id: "6.11", number: "6.11.", title: "拍攝使用者磁碟快照", level: 2,
@@ -2012,7 +2105,7 @@ const chapters = [
     id: "6.12", number: "6.12.", title: "使用者磁碟之已經拍攝之快照列表", level: 2,
     keywords: "user03 user03-profile 使用者私有磁碟 快照層列表 快照層大小 建立時間 到期時間 Day_Backup",
     lead: "用建立時間、描述與保留資訊辨識 user03 的快照，找到同一列的操作入口。",
-    body: "<p>「快照層列表」顯示目前使用者私有磁碟已有的快照與各列操作。本節使用 <code>user03</code> 的私有磁碟，示範如何從既有的排程備份快照及手動快照中找到指定復原點。</p>\n<h2>開啟正確磁碟的快照列表</h2>\n<ol><li>在 AcroFlex Client 的 <strong>使用者管理 → 使用者列表</strong> 點選 <code>user03</code>，再開啟 <strong>使用者私有磁碟</strong>。先核對頁面標題與磁碟資訊。磁碟辨識方式見 <a href=\"#6.10\">6.10 使用者磁碟快照說明</a>。</li><li>按標題旁的相機圖示 <strong>快照</strong>，確認視窗中顯示「在 user03-profile 上拍攝快照層」。</li><li>查看視窗下方的「快照層列表」。上方「快照保留」是拍攝下一筆快照的表單；既有快照的到期時間應讀取各列的「快照保留」欄。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/12-user-disk-snapshot-list/assets/screenshots/6.12-01-snapshot-list.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03-profile 的快照層列表顯示三筆快照的建立時間、大小、到期時間、狀態與描述\"><img src=\"manual/06-vm-vdi-backup/12-user-disk-snapshot-list/assets/screenshots/6.12-01-snapshot-list.jpg\" alt=\"user03-profile 的快照層列表顯示三筆快照的建立時間、大小、到期時間、狀態與描述\" loading=\"lazy\"></a><figcaption>圖 6.12-1　<code>user03-profile</code> 的列表。末列是依 <a href=\"#6.11\">6.11 拍攝使用者磁碟快照</a>建立的手動快照，建立於 <code>2026/12/04 14:24:10</code>，當時到期時間為 <code>2026/12/11 14:24:08</code>。畫面上方已勾選的「永久保留」屬於拍攝表單。</figcaption></figure>\n<h2>依欄位辨識快照</h2>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">建立時間</th><td>顯示該列快照的建立時間。選取前與「描述」一起比對。</td></tr><tr><th scope=\"row\">快照層大小</th><td>顯示該快照層的大小。圖中三列均為 <code>20.5 KB</code>，私有磁碟的容量則是 <code>2 GB</code>。</td></tr><tr><th scope=\"row\">快照保留</th><td>有期限的快照顯示到期時間。永久保留的快照可用「永久保留」辨識。本例三列都顯示到期時間；已設定的天數或小時數可到該列的修改視窗查看。</td></tr><tr><th scope=\"row\">狀態</th><td>圖中三列均顯示「正常」。作業送出後，相關列也可能暫時顯示「準備中」，應等候背景工作結果。</td></tr><tr><th scope=\"row\">描述</th><td>記錄用途或提供來源線索。第一列的完整系統描述為 <code>Auto : Schedule Backup User Disk(Schedule Name:Day_Backup)</code>，另外兩列為 <code>Manual : test</code> 與 <code>Manual : 6.11 user03 示範</code>。此畫面沒有獨立的來源欄，較長的描述也可能在欄寬不足時截斷。</td></tr><tr><th scope=\"row\">操作</th><td>各列有獨立的操作按鈕，選取前先核對同列的建立時間及描述。</td></tr></tbody></table></div>\n<p>一列代表介面列出的一筆快照層。畫面沒有父子層級欄或相依關係圖，請以時間和描述識別目標，並在刪除或復原前另行確認影響範圍。</p>\n<h2>辨識選取方式與操作入口</h2>\n<p>列表左側的核取方塊可選取資料列。本節後續的單筆修改由目標列右側的圖示進入。操作欄未完整顯示時，沿列表下方的水平捲軸向右捲動。若「建立時間」欄被移出視窗，操作前先核對並記下時間，再向右找到同一列。</p>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/12-user-disk-snapshot-list/assets/screenshots/6.12-02-row-actions.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：快照層列表向右捲動後顯示修改、刪除、還原和掛載檢視圖示\"><img src=\"manual/06-vm-vdi-backup/12-user-disk-snapshot-list/assets/screenshots/6.12-02-row-actions.jpg\" alt=\"快照層列表向右捲動後顯示修改、刪除、還原和掛載檢視圖示\" loading=\"lazy\"></a><figcaption>圖 6.12-2　每列的操作由左至右為 <strong>修改</strong>、<strong>刪除快照層</strong>、<strong>還原快照層</strong>、<strong>掛載並檢視此快照層</strong>。右下角的 <strong>停止檢視</strong> 位於列表之外。</figcaption></figure>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">操作</th><th scope=\"col\">用途</th></tr></thead><tbody><tr><th scope=\"row\">修改</th><td>打開同一個編輯視窗，可分別調整保留期限或描述。見 <a href=\"#6.13\">6.13 修改壽命</a>及 <a href=\"#6.14\">6.14 修改描述</a>。</td></tr><tr><th scope=\"row\">刪除快照層</th><td>移除指定快照層。見 6.15 刪除使用者磁碟快照。</td></tr><tr><th scope=\"row\">還原快照層</th><td>以指定快照層復原使用者私有磁碟。見 6.16 復原使用者磁碟快照。</td></tr><tr><th scope=\"row\">掛載並檢視此快照層</th><td>畫面提供指定快照層的掛載檢視入口，本節僅說明入口。</td></tr></tbody></table></div>",
+    body: "<p>「快照層列表」顯示目前使用者私有磁碟已有的快照與各列操作。本節使用 <code>user03</code> 的私有磁碟，示範如何從既有的排程備份快照及手動快照中找到指定復原點。</p>\n<h2>開啟正確磁碟的快照列表</h2>\n<ol><li>在 AcroFlex Client 的 <strong>使用者管理 → 使用者列表</strong> 點選 <code>user03</code>，再開啟 <strong>使用者私有磁碟</strong>。先核對頁面標題與磁碟資訊。磁碟辨識方式見 <a href=\"#6.10\">6.10 使用者磁碟快照說明</a>。</li><li>按標題旁的相機圖示 <strong>快照</strong>，確認視窗中顯示「在 user03-profile 上拍攝快照層」。</li><li>查看視窗下方的「快照層列表」。上方「快照保留」是拍攝下一筆快照的表單；既有快照的到期時間應讀取各列的「快照保留」欄。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/12-user-disk-snapshot-list/assets/screenshots/6.12-01-snapshot-list.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03-profile 的快照層列表顯示三筆快照的建立時間、大小、到期時間、狀態與描述\"><img src=\"manual/06-vm-vdi-backup/12-user-disk-snapshot-list/assets/screenshots/6.12-01-snapshot-list.jpg\" alt=\"user03-profile 的快照層列表顯示三筆快照的建立時間、大小、到期時間、狀態與描述\" loading=\"lazy\"></a><figcaption>圖 6.12-1　<code>user03-profile</code> 的列表。末列是依 <a href=\"#6.11\">6.11 拍攝使用者磁碟快照</a>建立的手動快照，建立於 <code>2026/12/04 14:24:10</code>，當時到期時間為 <code>2026/12/11 14:24:08</code>。畫面上方已勾選的「永久保留」屬於拍攝表單。</figcaption></figure>\n<h2>依欄位辨識快照</h2>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">建立時間</th><td>顯示該列快照的建立時間。選取前與「描述」一起比對。</td></tr><tr><th scope=\"row\">快照層大小</th><td>顯示該快照層的大小。圖中三列均為 <code>20.5 KB</code>，私有磁碟的容量則是 <code>2 GB</code>。</td></tr><tr><th scope=\"row\">快照保留</th><td>有期限的快照顯示到期時間。永久保留的快照可用「永久保留」辨識。本例三列都顯示到期時間；已設定的天數或小時數可到該列的修改視窗查看。</td></tr><tr><th scope=\"row\">狀態</th><td>圖中三列均顯示「正常」。作業送出後，相關列也可能暫時顯示「準備中」，應等候背景工作結果。</td></tr><tr><th scope=\"row\">描述</th><td>記錄用途或提供來源線索。第一列的完整系統描述為 <code>Auto : Schedule Backup User Disk(Schedule Name:Day_Backup)</code>，另外兩列為 <code>Manual : test</code> 與 <code>Manual : 6.11 user03 示範</code>。此畫面沒有獨立的來源欄，較長的描述也可能在欄寬不足時截斷。</td></tr><tr><th scope=\"row\">操作</th><td>各列有獨立的操作按鈕，選取前先核對同列的建立時間及描述。</td></tr></tbody></table></div>\n<p>一列代表介面列出的一筆快照層。畫面沒有父子層級欄或相依關係圖，請以時間和描述識別目標，並在刪除或復原前另行確認影響範圍。</p>\n<h2>辨識選取方式與操作入口</h2>\n<p>列表左側的核取方塊可選取資料列。本節後續的單筆修改由目標列右側的圖示進入。操作欄未完整顯示時，沿列表下方的水平捲軸向右捲動。若「建立時間」欄被移出視窗，操作前先核對並記下時間，再向右找到同一列。</p>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/12-user-disk-snapshot-list/assets/screenshots/6.12-02-row-actions.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：快照層列表向右捲動後顯示修改、刪除、還原和掛載檢視圖示\"><img src=\"manual/06-vm-vdi-backup/12-user-disk-snapshot-list/assets/screenshots/6.12-02-row-actions.jpg\" alt=\"快照層列表向右捲動後顯示修改、刪除、還原和掛載檢視圖示\" loading=\"lazy\"></a><figcaption>圖 6.12-2　每列的操作由左至右為 <strong>修改</strong>、<strong>刪除快照層</strong>、<strong>還原快照層</strong>、<strong>掛載並檢視此快照層</strong>。右下角的 <strong>停止檢視</strong> 位於列表之外。</figcaption></figure>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">操作</th><th scope=\"col\">用途</th></tr></thead><tbody><tr><th scope=\"row\">修改</th><td>打開同一個編輯視窗，可分別調整保留期限或描述。見 <a href=\"#6.13\">6.13 修改壽命</a>及 <a href=\"#6.14\">6.14 修改描述</a>。</td></tr><tr><th scope=\"row\">刪除快照層</th><td>移除指定快照層。見 <a href=\"#6.15\">6.15 刪除使用者磁碟快照</a>。</td></tr><tr><th scope=\"row\">還原快照層</th><td>以指定快照層復原使用者私有磁碟。見 6.16 復原使用者磁碟快照。</td></tr><tr><th scope=\"row\">掛載並檢視此快照層</th><td>畫面提供指定快照層的掛載檢視入口，本節僅說明入口。</td></tr></tbody></table></div>",
   },
   {
     id: "6.13", number: "6.13.", title: "對已經存在的使用者磁碟快照修改壽命", level: 2,
@@ -2027,7 +2120,357 @@ const chapters = [
     body: "<p>快照描述用來辨識快照的用途或拍攝時機。本節以 <code>user03</code> 的手動快照示範修改描述並核對結果。這項操作編輯辨識文字，既有快照中的磁碟內容仍是原拍攝時間點的內容。</p>\n<h2>選取快照</h2>\n<ol><li>從 <code>user03</code> 的 <strong>使用者私有磁碟 → 快照</strong> 開啟 <code>user03-profile</code> 的快照列表。入口見 <a href=\"#6.12\">6.12 使用者磁碟之已經拍攝之快照列表</a>。</li><li>比對建立時間 <code>2026/12/04 14:24:10</code>、原描述 <code>Manual : 6.11 user03 示範</code> 與到期時間 <code>2026/12/12 14:24:08</code>。示範快照的保留期限已在 <a href=\"#6.13\">6.13 修改壽命</a> 調為 <code>8 天</code>。</li><li>按同一列的扳手圖示 <strong>修改</strong>，確認「修改快照保留時間」視窗列出相同的快照建立時間。這個視窗同時包含保留期限和「描述」欄。</li></ol>\n<h2>編輯描述並送出</h2>\n<ol><li>將「描述」改為 <code>Manual : 6.14 user03 示範</code>。此版介面的文字欄位長度上限為 <code>128</code> 個字元。描述宜簡短可辨識，避免填入密碼或 Token。</li><li>核對新描述、快照建立時間，以及保留設定仍為 <code>8 天</code>、「永久保留」未勾選，再按 <strong>確認</strong>。</li></ol>\n<figure class=\"figure-card manual-screenshot compact-screenshot\"><a href=\"manual/06-vm-vdi-backup/14-change-user-disk-snapshot-description/assets/screenshots/6.14-01-edit-description.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03 快照描述修改視窗顯示新文字與 8 天保留期限\"><img src=\"manual/06-vm-vdi-backup/14-change-user-disk-snapshot-description/assets/screenshots/6.14-01-edit-description.jpg\" alt=\"user03 快照描述修改視窗顯示新文字與 8 天保留期限\" loading=\"lazy\"></a><figcaption>圖 6.14-1　「描述」已填入新文字。此視窗同時處理保留期限，送出前應一併核對。</figcaption></figure>\n<h2>核對修改結果</h2>\n<ol><li>在下方 <strong>任務</strong> 查找來源及目的為 <code>user03_ud</code> 的「修改 Profile 快照」工作。介面訊息名稱可能仍顯示「修改使用者設定檔快照保留期限」。以本次作業時間辨識任務，等待狀態顯示「成功」。本次開始與結束時間均顯示 <code>2026/12/04 14:32:39</code>，進度為 <code>100%</code>。</li><li>重新開啟 <code>user03-profile</code> 的快照列表。建立於 <code>2026/12/04 14:24:10</code> 的列已顯示 <code>Manual : 6.14 user03 示範</code>，到期時間仍為 <code>2026/12/12 14:24:08</code>，快照層大小為 <code>20.5 KB</code>，狀態為「正常」。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/14-change-user-disk-snapshot-description/assets/screenshots/6.14-02-description-task.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：任務頁籤顯示 user03_ud 的描述修改工作成功\"><img src=\"manual/06-vm-vdi-backup/14-change-user-disk-snapshot-description/assets/screenshots/6.14-02-description-task.jpg\" alt=\"任務頁籤顯示 user03_ud 的描述修改工作成功\" loading=\"lazy\"></a><figcaption>圖 6.14-2　兩種修改共用「修改 Profile 快照」工作名稱，本次以起始時間及帳號對應的 <code>user03_ud</code> 辨識。</figcaption></figure>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/14-change-user-disk-snapshot-description/assets/screenshots/6.14-03-updated-description.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03 快照層列表顯示同一筆快照的新描述與原到期時間\"><img src=\"manual/06-vm-vdi-backup/14-change-user-disk-snapshot-description/assets/screenshots/6.14-03-updated-description.jpg\" alt=\"user03 快照層列表顯示同一筆快照的新描述與原到期時間\" loading=\"lazy\"></a><figcaption>圖 6.14-3　依建立時間核對末列。描述已更新，到期時間與 6.13 修改完成時一致。</figcaption></figure>\n<h2>排程快照的描述</h2>\n<p>對既有的排程備份快照，本例只開啟修改視窗，確認「描述」欄顯示系統產生的文字且可輸入，隨後按 <strong>取消</strong>。本例的儲存結果適用於手動快照。若維運流程依賴描述追查排程來源，請先記錄原始描述。</p>",
   },
   // END generated chapters 6.12–6.14
-  { id: "7", number: "7.", title: "停電防護系統", level: 1, keywords: "停電 防護 UPS USHA SNMP 電源", lead: "說明停電防護的處置順序、UPS 設定與狀態核對。", body: `<h2>停電防護</h2><p>了解停電與復電時的處置，設定 UPS 位址，並在管理介面核對已儲存的設定與 UPS 狀態。</p><ul><li><a href="#7.1">7.1 停電防護說明</a></li><li><a href="#7.2">7.2 設定 UPS</a></li><li><a href="#7.3">7.3 檢查停電防護狀態</a></li></ul>` },
+  // BEGIN generated chapter 6.15
+  {
+    id: "6.15", number: "6.15.", title: "刪除使用者磁碟快照", level: 2,
+    keywords: "user03 user03-profile 使用者私有磁碟 快照層 手動刪除 確認刪除 到期清除 復原點 背景工作",
+    lead: "以 user03 的私有磁碟說明如何選對快照、閱讀刪除提示，以及送出後如何核對工作與列表。",
+    body: "<div class=\"callout\">從「快照層列表」可手動刪除指定使用者磁碟的快照。本節以 <code>user03</code> 的私有磁碟為例。刪除會移除一個可用的復原點，請先確認這個時間點已不需要保留，並檢查是否有其他可用的保護副本。</div>\n<h2>核對刪除對象</h2>\n<ol><li>在 AcroFlex Client 開啟 <strong>使用者管理 → 使用者列表</strong>，點選 <code>user03</code>，再進入 <strong>使用者私有磁碟</strong>。按標題旁的相機圖示 <strong>快照</strong>，確認視窗顯示「在 user03-profile 上拍攝快照層」。詳細欄位見 <a href=\"#6.12\">6.12 使用者磁碟之已經拍攝之快照列表</a>。</li><li>用建立時間、描述、到期時間及狀態交叉核對。範例使用 <a href=\"#6.11\">6.11 建立</a>、<a href=\"#6.14\">6.14 修改過描述</a>的手動快照。</li></ol>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">範例讀值</th></tr></thead><tbody><tr><th scope=\"row\">所屬磁碟</th><td><code>user03-profile</code></td></tr><tr><th scope=\"row\">建立時間</th><td><code>2026/12/04 14:24:10</code></td></tr><tr><th scope=\"row\">描述</th><td><code>Manual : 6.14 user03 示範</code></td></tr><tr><th scope=\"row\">快照保留</th><td><code>2026/12/12 14:24:08</code></td></tr><tr><th scope=\"row\">狀態</th><td>正常</td></tr></tbody></table></div>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/14-change-user-disk-snapshot-description/assets/screenshots/6.14-03-updated-description.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03 私有磁碟上的示範快照及其建立時間、到期時間與新描述\"><img src=\"manual/06-vm-vdi-backup/14-change-user-disk-snapshot-description/assets/screenshots/6.14-03-updated-description.jpg\" alt=\"user03 私有磁碟上的示範快照及其建立時間、到期時間與新描述\" loading=\"lazy\"></a><figcaption>圖 6.15-1　6.14 完成描述修改後的列表。以建立時間和描述找到末列的示範快照，另外兩列分別是排程備份產生的快照與 <code>Manual : test</code>。</figcaption></figure>\n<p>「快照層列表」以一列顯示一筆快照層。畫面未列出父子層級或相依關係。若仍需保留其他時間點的復原能力，應先查核相關快照的相依性及副本可用性。</p>\n<h2>開啟刪除確認</h2>\n<ol><li>在已核對的同一列，按「操作」欄的垃圾桶圖示 <strong>刪除快照層</strong>。操作欄未完整顯示時，先記下目標的建立時間和描述，再沿列表底部的水平捲軸向右捲動。</li><li>閱讀「刪除快照層」視窗的提示「執行過程中無法取消，要繼續？」。視窗內未重列快照的建立時間或描述，提交前請比對背景列表的目標列。若無法確認選取對象或影響範圍，按 <strong>取消</strong> 返回列表。</li><li>確定不再需要該復原點時，按 <strong>確認刪除</strong> 送出。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/15-delete-user-disk-snapshot/assets/screenshots/6.15-01-delete-confirmation.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03 示範快照的刪除確認視窗顯示作業執行中無法取消\"><img src=\"manual/06-vm-vdi-backup/15-delete-user-disk-snapshot/assets/screenshots/6.15-01-delete-confirmation.jpg\" alt=\"user03 示範快照的刪除確認視窗顯示作業執行中無法取消\" loading=\"lazy\"></a><figcaption>圖 6.15-2　從建立於 <code>2026/12/04 14:24:10</code> 的那一列開啟確認視窗。畫面底下仍可辨識原本的三筆快照，末列為刪除目標。</figcaption></figure>\n<h2>查看工作及核對列表</h2>\n<p>送出後，在下方背景工作查找相符的刪除工作，依使用者、工作時間及描述比對操作對象。待工作顯示成功，重新開啟 <code>user03-profile</code> 的「快照層列表」，用建立時間和描述核對目標列已移除，並查看應保留的快照是否仍在。若工作失敗或列表結果不符，記錄作業時間、狀態和訊息，先確認原因再決定是否重試。</p>\n<p>圖 6.15-2 記錄送出前的確認視窗。上面的核對步驟供實際送出後使用。</p>\n<h2>手動刪除與到期清除</h2>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">方式</th><th scope=\"col\">觸發條件</th></tr></thead><tbody><tr><th scope=\"row\">手動刪除</th><td>管理員在指定列送出。尚未到期或永久保留的快照也可使用手動流程評估是否清除。</td></tr><tr><th scope=\"row\">到期清除</th><td>系統依快照保留期限處理。有限期限的快照以「快照保留」欄顯示的時間判讀，永久保留的快照沒有期限倒數。</td></tr></tbody></table></div>\n<p>到期清除的實際時點、快照相依性、刪除後的容量釋放時間及能否復原，仍須依部署環境確認。列表中的快照層大小只是畫面顯示值，容量變化應以儲存系統讀值核對。</p>",
+  },
+  // END generated chapter 6.15
+  // BEGIN generated chapters 6.16–6.25
+  {
+    id: "6.16",
+    number: "6.16.",
+    title: "復原使用者磁碟快照",
+    level: 2,
+    keywords: "使用者磁碟 快照層 還原 復原點 user03-profile 綁定 維護時段",
+    lead: "核對私有磁碟與復原點，保護後續變更，並確認還原工作的結果。",
+    body: "<div class=\"callout\">復原會把指定的使用者私有磁碟回復到所選快照的時間點。此操作的對象是私有磁碟。即使它綁定雲桌面，雲桌面的系統磁碟、記憶體與執行狀態也不在本次復原範圍內。快照之後的磁碟變更可能因復原而無法再從原磁碟取得。</div>\n<h2>復原前確認目標與資料</h2>\n<ol><li>在 <strong>使用者管理 → 使用者列表</strong> 選擇 <code>user03</code>，進入 <strong>使用者私有磁碟</strong>。確認磁碟識別資訊與「綁定的雲桌面」欄。本例該欄顯示 <code>-</code>。</li><li>確認磁碟是否仍在使用，記錄目前狀態，安排維護時段並通知受影響的使用者。先將快照時間點之後仍需保留的資料備份到可獨立取用的位置。</li><li>按頁面標題旁的 <strong>快照</strong>，確認畫面對象是 <code>user03-profile</code>。在列表核對建立時間 <code>2026/12/04 14:24:10</code>、描述 <code>Manual : 6.14 user03 示範</code> 與狀態「正常」。辨識方式見 <a href=\"#6.12\">6.12 使用者磁碟之已經拍攝之快照列表</a>。</li></ol>\n<p>列表沒有表示快照相依性。若維護計畫要求保留其他復原點，應在送出前查核相關快照及保護副本。</p>\n<h2>開啟還原確認</h2>\n<ol><li>如「操作」欄未完整顯示，沿列表底部向右捲動。在已核對的同一列按迴轉箭頭 <strong>還原快照層</strong>。</li><li>閱讀「執行過程中無法取消，要繼續？」提示。確認視窗內未重列快照的建立時間或描述。若對操作對象或影響有疑問，先按 <strong>取消</strong> 並返回列表核對。</li><li>實際維護時，確認資料保護及作業安排後，按 <strong>確認還原</strong> 送出。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/16-restore-user-disk-snapshot/assets/screenshots/6.16-01-restore-confirmation.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03 私有磁碟的還原快照層視窗顯示執行中無法取消\"><img src=\"manual/06-vm-vdi-backup/16-restore-user-disk-snapshot/assets/screenshots/6.16-01-restore-confirmation.jpg\" alt=\"user03 私有磁碟的還原快照層視窗顯示執行中無法取消\" loading=\"lazy\"></a><figcaption>圖 6.16-1　從建立於 <code>2026/12/04 14:24:10</code> 的示範快照開啟還原確認。畫面停在送出前的確認步驟。</figcaption></figure>\n<h2>實際送出後的檢查</h2>\n<p>在背景工作依操作時間與使用者磁碟辨識本次還原，待工作成功後，再查核私有磁碟的可用性、預期復原的檔案與存取權限。若磁碟有綁定雲桌面，應回磁碟資訊頁查看綁定對象，再從預定的雲桌面確認使用者可存取該磁碟。工作失敗時先記錄狀態和訊息，確認原因與資料現況後再決定是否重試。</p>\n<p>若磁碟已綁定或正在使用，須先依部署環境確認可還原的條件。送出前也應確認撤銷方式與對其他快照的影響。</p>",
+  },
+  {
+    id: "6.17",
+    number: "6.17.",
+    title: "排程快照列表",
+    level: 2,
+    keywords: "排程快照 列表 排程規則 易讀解析 雲主機 使用者磁碟",
+    lead: "查看排程是否啟用、納入的項目數量，以及規則的日期與時段。",
+    body: "<p>在 AcroFlex Client 選擇 <strong>資料保全 → 排程快照</strong>，即可查看排程規則、啟用狀態和各類排程項目的數量。後續的規則修改、項目調整、啟停和刪除，都應先在此頁核對對象。</p>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/17-scheduled-snapshot-list/assets/screenshots/6.17-01-scheduled-snapshot-list.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：排程快照列表顯示 Month、Week、Day 的狀態與資源數量\"><img src=\"manual/06-vm-vdi-backup/17-scheduled-snapshot-list/assets/screenshots/6.17-01-scheduled-snapshot-list.jpg\" alt=\"排程快照列表顯示 Month、Week、Day 的狀態與資源數量\" loading=\"lazy\"></a><figcaption>圖 6.17-1　擷取時有三筆既有排程。<code>Month</code> 已啟用，包含 3 台雲主機。圖中「易讀解析」欄因欄寬而截斷，可沿列表底部向右捲動查看。</figcaption></figure>\n<h2>欄位判讀</h2>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">讀法</th></tr></thead><tbody><tr><th scope=\"row\">名稱</th><td>記錄排程規則的識別名稱，例如 <code>Month</code>、<code>Week</code> 或 <code>Day</code>。</td></tr><tr><th scope=\"row\">啟用</th><td>「是」代表規則已啟用，「否」代表停用。</td></tr><tr><th scope=\"row\">雲主機、使用者磁碟</th><td>各自顯示納入規則的項目數量。可點選有連結的數字查看對應資源。</td></tr><tr><th scope=\"row\">描述</th><td>顯示管理員填寫的補充文字。圖中三筆規則都顯示 <code>-</code>。</td></tr><tr><th scope=\"row\">易讀解析</th><td>用文字摘要排程類型、日期或時段。例如 <code>Month</code> 顯示每月相對日期「最後一個／星期一」及設定的時間區間。</td></tr></tbody></table></div>\n<p>此表呈現規則摘要。要查保留期限，請勾選目標列並從 <strong>動作 → 規則</strong> 查看原設定，查閱完可按 <strong>取消</strong>。要查特定執行的結果，請依日期及目標到 <strong>快照任務</strong> 或目的資源的快照列表核對。本例列表未另列最近或下一次執行時間。</p>\n<h2>檢視已納入的資源</h2>\n<p>點選 <code>Month</code> 同列「雲主機」欄的 <code>3</code>，會開啟已套用排程篩選的「雲主機操作」頁。圖中回報的三筆雲主機為 <code>RD</code>、<code>Windows10</code> 和 <code>Office</code>。若需回到規則列表，可返回 <strong>資料保全 → 排程快照</strong>。</p>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/17-scheduled-snapshot-list/assets/screenshots/6.17-02-filtered-vms.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：雲主機操作頁已依 Month 排程篩選出 RD、Windows10 及 Office\"><img src=\"manual/06-vm-vdi-backup/17-scheduled-snapshot-list/assets/screenshots/6.17-02-filtered-vms.jpg\" alt=\"雲主機操作頁已依 Month 排程篩選出 RD、Windows10 及 Office\" loading=\"lazy\"></a><figcaption>圖 6.17-2　頁面上方提示「只顯示列入排程 Month 的雲主機。」核對這行提示可確認目前看的資源屬於哪條排程。</figcaption></figure>\n<p>要直接查詢或管理兩類項目，可勾選單筆排程後，從 <strong>動作 → 項目</strong> 開啟清單。新增及修改方式見 <a href=\"#6.18\">6.18 新增排程快照</a>和 <a href=\"#6.20\">6.20 修改排程快照項目</a>。</p>",
+  },
+  {
+    id: "6.18",
+    number: "6.18.",
+    title: "新增排程快照",
+    level: 2,
+    keywords: "新增排程快照 建立排程 建立排程項目 保留期限 單次 星期 Windows10 user03",
+    lead: "設定排程時間和保留期限，再指定雲主機與使用者磁碟。",
+    body: "<p>新增排程要先設定規則，再指定目標。本節建立 <code>Manual-6-18</code>，示範在 <code>2026/12/31 03:00</code> 執行一次，快照保留 <code>1 天</code>，目標包含 <code>Windows10</code> 雲主機及 <code>user03</code> 使用者磁碟。</p>\n<h2>規則的類型與欄位</h2>\n<p>在 <strong>資料保全 → 排程快照 → 動作 → 建立排程</strong> 開啟表單。排程名稱可使用英文字母、數字、連字號及底線。填寫用途易辨識的名稱與描述。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">排程類型</th><th scope=\"col\">設定方式</th></tr></thead><tbody><tr><th scope=\"row\">僅一次</th><td>選擇一次性的開始日期和時間。此類型不顯示「間隔」。</td></tr><tr><th scope=\"row\">每天</th><td>依每天的開始時間執行。選擇間隔可在每日時段內重複執行。</td></tr><tr><th scope=\"row\">每週</th><td>在「每週間隔」勾選星期，再設定當日的時間條件。</td></tr><tr><th scope=\"row\">每月</th><td>在「每月間隔」選擇月中的日期，再設定當日的時間條件。</td></tr><tr><th scope=\"row\">每月（相對日期）</th><td>在「每月（相對）區間」選擇索引和星期，例如「第一個」和「星期一」。</td></tr></tbody></table></div>\n<p>「開始日期」設定規則起始日。「每天開始時間」決定當天開始拍攝的時間。重複排程若將「間隔」設為「無」，每個符合規則的日期只在開始時間執行一次。選擇間隔後，由開始時間依間隔執行，並受「每天結束時間」限制。時間設定應配合測試或正式環境的時鐘及維護時段。</p>\n<p>「快照保留」可選擇「永久保留」，或取消勾選後以「小時」或「天」指定期限。保留值是排程產生之快照的保留設定。實際快照的到期值依各目標的快照層列表核對。</p>\n<h2>設定並建立示範規則</h2>\n<ol><li>輸入排程名稱 <code>Manual-6-18</code>，選擇「僅一次」。</li><li>選擇開始日期 <code>2026/12/31</code>，將每天開始時間設為 <code>03:00</code>，畫面上的每天結束時間沿用 <code>23:59</code>。</li><li>描述輸入 <code>第六章排程快照示範</code>。取消勾選「永久保留」，設定為 <code>1 天</code>，核對後按 <strong>確認</strong>，進入「建立排程項目」。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/18-create-scheduled-snapshot/assets/screenshots/6.18-01-create-rule.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：建立排程規則表單顯示 Manual-6-18 的單次日期、開始時間與 1 天保留\"><img src=\"manual/06-vm-vdi-backup/18-create-scheduled-snapshot/assets/screenshots/6.18-01-create-rule.jpg\" alt=\"建立排程規則表單顯示 Manual-6-18 的單次日期、開始時間與 1 天保留\" loading=\"lazy\"></a><figcaption>圖 6.18-1　規則表單已填妥「僅一次」、<code>2026/12/31 03:00</code> 和 <code>1 天</code> 的保留期限。</figcaption></figure>\n<h2>加入雲主機及使用者磁碟</h2>\n<ol><li>在「建立排程項目」切換到 <strong>雲主機</strong>。從左側「可排程的項目列表」勾選 <code>Windows10</code>，按 <strong>加入已選項目</strong>，核對右側「已排程的列表」。</li><li>切換到 <strong>使用者磁碟</strong>，核對擁有者與描述，勾選左側的 <code>user03</code>，再按 <strong>加入已選項目</strong>。確認右側出現 <code>user03</code>。</li><li>按 <strong>確認</strong> 完成。回排程列表核對名稱、啟用狀態、兩類項目數量與「易讀解析」。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/18-create-scheduled-snapshot/assets/screenshots/6.18-02-add-vm.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：Windows10 已從可排程清單加入右側已排程清單\"><img src=\"manual/06-vm-vdi-backup/18-create-scheduled-snapshot/assets/screenshots/6.18-02-add-vm.jpg\" alt=\"Windows10 已從可排程清單加入右側已排程清單\" loading=\"lazy\"></a><figcaption>圖 6.18-2　「雲主機」頁籤的右側已排程項目有 <code>Windows10</code>。</figcaption></figure>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/18-create-scheduled-snapshot/assets/screenshots/6.18-03-add-user-disk.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：user03 出現在使用者磁碟的已排程清單\"><img src=\"manual/06-vm-vdi-backup/18-create-scheduled-snapshot/assets/screenshots/6.18-03-add-user-disk.jpg\" alt=\"user03 出現在使用者磁碟的已排程清單\" loading=\"lazy\"></a><figcaption>圖 6.18-3　切換「使用者磁碟」後，右側列出 <code>user03</code>。兩個頁籤應分別核對。</figcaption></figure>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/18-create-scheduled-snapshot/assets/screenshots/6.18-04-created-rule.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：排程列表顯示 Manual-6-18 已啟用，雲主機及使用者磁碟各一筆\"><img src=\"manual/06-vm-vdi-backup/18-create-scheduled-snapshot/assets/screenshots/6.18-04-created-rule.jpg\" alt=\"排程列表顯示 Manual-6-18 已啟用，雲主機及使用者磁碟各一筆\" loading=\"lazy\"></a><figcaption>圖 6.18-4　新增完成後，「啟用」顯示「是」，兩類項目都是 <code>1</code>。「易讀解析」顯示 <code>2026/12/31 03:00 至 23:59</code>，類型仍是「僅一次」。</figcaption></figure>\n<p>本例驗證規則及項目已儲存。後續修改見 <a href=\"#6.19\">6.19 修改排程快照規則</a>。確認某次排程是否實際拍攝，須依快照任務與資源的快照列表核對。</p>",
+  },
+  {
+    id: "6.19",
+    number: "6.19.",
+    title: "修改排程快照規則",
+    level: 2,
+    keywords: "排程快照 修改規則 時間 保留期限 永久保留 描述",
+    lead: "調整排程的開始時間與快照保留期限，重新開啟規則驗證。",
+    body: "<p>排程規則控制何時拍攝、如何辨識排程，以及新快照的保留方式。本節使用 <a href=\"#6.18\">6.18 建立的示範規則</a> <code>Manual-6-18</code>，將開始時間由 <code>03:00</code> 調至 <code>04:00</code>，保留期限由 <code>1 天</code> 調為 <code>2 天</code>，並更新描述。</p>\n<h2>開啟規則並核對要修改的欄位</h2>\n<ol><li>在 <strong>資料保全 → 排程快照</strong> 勾選 <code>Manual-6-18</code>，比對原描述、啟用狀態和「易讀解析」，再選 <strong>動作 → 規則</strong>。</li><li>在「修改排程規則」核對名稱、排程類型、開始日期與時間。若要更改排程類型，請重新核對該類型的完整條件。</li></ol>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">修改的類型</th><th scope=\"col\">需要一起核對的欄位</th></tr></thead><tbody><tr><th scope=\"row\">僅一次</th><td>日期和開始時間。</td></tr><tr><th scope=\"row\">每天</th><td>開始日期、當天開始時間、間隔和結束時間。若只在每天開始時拍攝一次，可選「無」間隔。</td></tr><tr><th scope=\"row\">每週</th><td>時間欄位及「每週間隔」的星期。</td></tr><tr><th scope=\"row\">每月</th><td>時間欄位及「每月間隔」的日期。</td></tr><tr><th scope=\"row\">每月（相對日期）</th><td>時間欄位及「每月（相對）區間」的索引和星期。</td></tr></tbody></table></div>\n<h2>修改並驗證儲存值</h2>\n<ol><li>本例沿用「僅一次」和 <code>2026/12/31</code>，將「每天開始時間」改為 <code>04:00</code>。描述改為 <code>第六章排程快照示範（已修改）</code>。</li><li>保持「永久保留」未勾選，將「快照保留」改為 <code>2 天</code>。如果業務需要永久保留，可用「永久保留」選項。設定有限期限時須一併核對數值與「小時／天」單位。</li><li>按 <strong>確認</strong>。回列表核對「易讀解析」顯示 <code>2026/12/31 04:00 至 23:59</code>、描述已更新，雲主機和使用者磁碟仍各為一筆。</li><li>由同一列重新開啟 <strong>動作 → 規則</strong>，核對保留期限確實顯示 <code>2 天</code>。此例在重新開啟後讀到的新值與送出值一致。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/19-edit-scheduled-snapshot-rule/assets/screenshots/6.19-01-edit-rule.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：修改排程規則表單顯示 04:00、新描述及 2 天保留\"><img src=\"manual/06-vm-vdi-backup/19-edit-scheduled-snapshot-rule/assets/screenshots/6.19-01-edit-rule.jpg\" alt=\"修改排程規則表單顯示 04:00、新描述及 2 天保留\" loading=\"lazy\"></a><figcaption>圖 6.19-1　送出前核對原排程名稱及新欄位，其中保留期限為 <code>2 天</code>。</figcaption></figure>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/19-edit-scheduled-snapshot-rule/assets/screenshots/6.19-02-updated-rule.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：排程列表顯示 Manual-6-18 的起始時間已改成 04:00\"><img src=\"manual/06-vm-vdi-backup/19-edit-scheduled-snapshot-rule/assets/screenshots/6.19-02-updated-rule.jpg\" alt=\"排程列表顯示 Manual-6-18 的起始時間已改成 04:00\" loading=\"lazy\"></a><figcaption>圖 6.19-2　列表的描述和「易讀解析」反映新設定。保留期限應在規則表單核對。</figcaption></figure>\n<p>此例核對的是已儲存規則。先前已存在的快照仍應以各自的「快照保留」欄判讀，不應從新規則推算它們的到期時間。如要變更拍攝對象，使用 <a href=\"#6.20\">6.20 修改排程快照項目</a>。</p>",
+  },
+  {
+    id: "6.20",
+    number: "6.20.",
+    title: "修改排程快照項目",
+    level: 2,
+    keywords: "排程快照 修改排程項目 已排程列表 加入已選項目 移除已選項目",
+    lead: "調整排程中的雲主機及使用者磁碟，儲存後核對項目數量。",
+    body: "<p>排程項目指定規則將拍攝的資源。以 <code>Manual-6-18</code> 為例，原本包含 <code>Windows10</code> 雲主機與 <code>user03</code> 使用者磁碟。本節移除 <code>Windows10</code>，保留 <code>user03</code> 作為排程對象。</p>\n<h2>開啟項目清單</h2>\n<p>在 <strong>資料保全 → 排程快照</strong> 勾選目標列，選擇 <strong>動作 → 項目</strong>。核對視窗標題為「修改排程項目（Manual-6-18）」。使用「雲主機」或「使用者磁碟」頁籤切換類型。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">區域或動作</th><th scope=\"col\">用途</th></tr></thead><tbody><tr><th scope=\"row\">左側「可排程的項目列表」</th><td>查找可選資源。欲加入時，核對名稱及擁有者，勾選資源，再按 <strong>加入已選項目</strong>。</td></tr><tr><th scope=\"row\">右側「已排程的列表」</th><td>查看目前納入規則的資源。欲移除時，在右側勾選資源，再按 <strong>移除已選項目</strong>。</td></tr><tr><th scope=\"row\">確認</th><td>核對兩個頁籤右側的名單後按 <strong>確認</strong>，儲存這次調整。</td></tr></tbody></table></div>\n<p>同一資源可能同時出現在左側可排程列表及右側已排程列表。比對名稱後，仍須依要加入或移除的動作在正確一側勾選。</p>\n<h2>調整並重新核對</h2>\n<ol><li>切到 <strong>雲主機</strong>，在右側勾選 <code>Windows10</code>，按 <strong>移除已選項目</strong>。</li><li>切到 <strong>使用者磁碟</strong>，核對右側仍為 <code>user03</code>。若要調整磁碟項目，同樣從左側加入、從右側移除。</li><li>按 <strong>確認</strong>。回排程列表核對雲主機數量是 <code>0</code>，使用者磁碟數量是 <code>1</code>。重新開啟「項目」並分別核對右側，本次確認雲主機清單為空，使用者磁碟仍是 <code>user03</code>。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/20-edit-scheduled-snapshot-items/assets/screenshots/6.20-01-remove-vm.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：修改排程項目視窗在右側勾選 Windows10 並顯示移除已選項目\"><img src=\"manual/06-vm-vdi-backup/20-edit-scheduled-snapshot-items/assets/screenshots/6.20-01-remove-vm.jpg\" alt=\"修改排程項目視窗在右側勾選 Windows10 並顯示移除已選項目\" loading=\"lazy\"></a><figcaption>圖 6.20-1　勾選右側已排程的 <code>Windows10</code> 後，「移除已選項目」可用。</figcaption></figure>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/20-edit-scheduled-snapshot-items/assets/screenshots/6.20-02-user-disk-tab.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：切換到使用者磁碟頁籤後右側仍有 user03\"><img src=\"manual/06-vm-vdi-backup/20-edit-scheduled-snapshot-items/assets/screenshots/6.20-02-user-disk-tab.jpg\" alt=\"切換到使用者磁碟頁籤後右側仍有 user03\" loading=\"lazy\"></a><figcaption>圖 6.20-2　移除雲主機後，切換頁籤再核對 <code>user03</code> 仍列在右側。</figcaption></figure>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/20-edit-scheduled-snapshot-items/assets/screenshots/6.20-03-updated-item-count.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：排程列表顯示 Manual-6-18 的雲主機為 0、使用者磁碟為 1\"><img src=\"manual/06-vm-vdi-backup/20-edit-scheduled-snapshot-items/assets/screenshots/6.20-03-updated-item-count.jpg\" alt=\"排程列表顯示 Manual-6-18 的雲主機為 0、使用者磁碟為 1\" loading=\"lazy\"></a><figcaption>圖 6.20-3　儲存後，列表顯示兩類目標的新數量。</figcaption></figure>\n<p>這項操作調整後續拍攝對象。本例驗證項目清單與數量。若還需要盤點先前已產生的快照，請另外查看各項資源的「快照層列表」。</p>",
+  },
+  {
+    id: "6.21",
+    number: "6.21.",
+    title: "啟用/停用排程快照",
+    level: 2,
+    keywords: "排程快照 啟用 停用 安全性 原則 啟停",
+    lead: "切換排程規則的啟用狀態，回列表確認同一筆規則。",
+    body: "<p>從排程列表可以控制既有規則是否依其條件觸發。以 <code>Manual-6-18</code> 為例，本節分別核對「啟用」欄從「是」切換為「否」，以及重新啟用後回到「是」。</p>\n<h2>切換規則狀態</h2>\n<ol><li>在 <strong>資料保全 → 排程快照</strong> 核對名稱、目前的「啟用」欄及「易讀解析」。停用前，先確認該規則涵蓋的資源是否需要替代保護。重新啟用前，核對目前日期、時段與項目。</li><li>勾選目標列，開啟 <strong>動作 → 安全性 / 原則</strong>。</li><li>選擇 <strong>停用</strong> 或 <strong>啟用</strong>，回列表核對同一列。「否」表示已停用，「是」表示已啟用。本例操作出現「變更排程規則啟用狀態」訊息，並以列表的狀態確認。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/21-toggle-scheduled-snapshot/assets/screenshots/6.21-01-toggle-actions.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：排程快照動作選單的安全性原則子選單顯示啟用及停用\"><img src=\"manual/06-vm-vdi-backup/21-toggle-scheduled-snapshot/assets/screenshots/6.21-01-toggle-actions.jpg\" alt=\"排程快照動作選單的安全性原則子選單顯示啟用及停用\" loading=\"lazy\"></a><figcaption>圖 6.21-1　勾選目標列後，在「安全性 / 原則」下可找到 <strong>啟用</strong> 與 <strong>停用</strong>。</figcaption></figure>\n<h2>核對列表結果</h2>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/21-toggle-scheduled-snapshot/assets/screenshots/6.21-02-enabled.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：Manual-6-18 重新啟用後欄位顯示是\"><img src=\"manual/06-vm-vdi-backup/21-toggle-scheduled-snapshot/assets/screenshots/6.21-02-enabled.jpg\" alt=\"Manual-6-18 重新啟用後欄位顯示是\" loading=\"lazy\"></a><figcaption>圖 6.21-2　重新啟用後，<code>Manual-6-18</code> 的「啟用」欄為「是」。</figcaption></figure>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/21-toggle-scheduled-snapshot/assets/screenshots/6.21-03-disabled.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：Manual-6-18 停用後欄位顯示否\"><img src=\"manual/06-vm-vdi-backup/21-toggle-scheduled-snapshot/assets/screenshots/6.21-03-disabled.jpg\" alt=\"Manual-6-18 停用後欄位顯示否\" loading=\"lazy\"></a><figcaption>圖 6.21-3　示範最後將規則設為停用，「啟用」欄為「否」。項目數量仍可在相鄰欄位核對。</figcaption></figure>\n<p>「易讀解析」呈現規則設定的日期與時段，應連同啟用欄一起讀取。若要判斷某次拍攝是否實際執行，請查閱「快照任務」及各資源的快照列表。此例驗證啟停狀態，操作時未到示範規則的執行日期。</p>",
+  },
+  {
+    id: "6.22",
+    number: "6.22.",
+    title: "刪除排程快照",
+    level: 2,
+    keywords: "排程快照 刪除排程規則 取消 快照層列表 Manual-6-18",
+    lead: "核對規則和涵蓋的資源，確認刪除後從排程列表移除。",
+    body: "<p>刪除適用於不再需要的排程規則。執行前，先盤點規則涵蓋的資源、保留原設定的紀錄，並確認這些資源已有必要的保護安排。若只需暫停後續拍攝，可用 <a href=\"#6.21\">6.21 的停用功能</a>。</p>\n<h2>確認要刪除的規則</h2>\n<ol><li>在 <strong>資料保全 → 排程快照</strong> 找到示範規則 <code>Manual-6-18</code>。畫面顯示「啟用」為「否」，「雲主機」為 <code>0</code>，「使用者磁碟」為 <code>1</code>。可依 <a href=\"#6.20\">6.20 修改排程快照項目</a> 的方式查明剩餘目標是 <code>user03</code>。</li><li>只勾選已核對的規則，開啟 <strong>動作 → 刪除</strong>。在「刪除排程」視窗核對規則名稱。</li><li>若需要繼續保留此規則，按 <strong>取消</strong>。實際維護時，只有核對規則及受影響的拍攝安排後，才按確認視窗的 <strong>刪除</strong> 送出。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/22-delete-scheduled-snapshot/assets/screenshots/6.22-01-delete-rule-confirmation.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：刪除排程視窗要求確認是否刪除 Manual-6-18\"><img src=\"manual/06-vm-vdi-backup/22-delete-scheduled-snapshot/assets/screenshots/6.22-01-delete-rule-confirmation.jpg\" alt=\"刪除排程視窗要求確認是否刪除 Manual-6-18\" loading=\"lazy\"></a><figcaption>圖 6.22-1　確認視窗列出欲刪除的規則名稱。本例取圖後按「取消」，<code>Manual-6-18</code> 仍可在列表中找到。</figcaption></figure>\n<h2>送出後查核</h2>\n<p>實際送出後，等待介面回報結果。必要時使用 <strong>動作 → 重新整理</strong>，核對指定規則已從列表移除，而且其他需要的規則仍在。若仍顯示原規則或收到錯誤訊息，先記錄規則名稱、操作時間及系統訊息，再判斷後續處理。</p>\n<p>這個流程處理的是排程規則。既有快照是否保留，以及刪除對進行中工作的影響，須依資源的「快照層列表」、任務與實際部署確認。</p>",
+  },
+  {
+    id: "6.23",
+    number: "6.23.",
+    title: "雲主機備份說明",
+    level: 2,
+    keywords: "雲主機備份 Windows10 僅磁碟 完整系統 快照 還原點 儲存器 目的地",
+    lead: "掌握雲主機備份的保存範圍、目的地與來源快照的關係。",
+    body: "<p>AcroFlex 以整台雲主機為備份單位。備份模式決定要保存哪些虛擬機器資料，備份連線則決定要把備份寫到哪一台儲存器。本節以 <code>Windows10</code> 為例，說明開始備份前應核對的設定，以及如何辨識來源快照與備份端紀錄。</p>\n<h2>確認備份範圍</h2>\n<p>在 <strong>雲主機管理 → 雲主機操作</strong> 選取目標雲主機，從 <strong>修改 → 桌面設定 → 執行環境／安全性</strong> 查看 <strong>快照模式</strong>。查看後可按 <strong>取消</strong> 關閉視窗。設定方式見 <a href=\"#5.22\">5.22 設定雲主機快照模式</a>。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">快照模式</th><th scope=\"col\">雲主機備份範圍</th></tr></thead><tbody><tr><th scope=\"row\"><strong>僅磁碟</strong></th><td>虛擬機器設定檔與虛擬磁碟。</td></tr><tr><th scope=\"row\"><strong>完整系統</strong></th><td>虛擬機器設定檔、虛擬磁碟，以及雲主機執行中的記憶體與 CPU 狀態。若維運目標包含恢復執行中的狀態，須在目標部署版本確認適用的電源狀態及實際可還原的內容。</td></tr></tbody></table></div>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/01-vm-snapshot-overview/assets/screenshots/6.1-02-snapshot-mode.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：Windows10 修改畫面的快照模式提供僅磁碟與完整系統\"><img src=\"manual/06-vm-vdi-backup/01-vm-snapshot-overview/assets/screenshots/6.1-02-snapshot-mode.png\" alt=\"Windows10 修改畫面的快照模式提供僅磁碟與完整系統\" loading=\"lazy\"></a><figcaption>圖 6.23-1　<strong>快照模式</strong> 位於雲主機修改畫面。圖中的 <code>Windows10</code> 選用 <strong>僅磁碟</strong>。</figcaption></figure>\n<h2>確認備份目的地</h2>\n<p>開啟 <strong>資料保全 → 備份 → 備份連線設定</strong>，先核對 <strong>備份到</strong> 和目前顯示的連線資料，再到 <strong>備份管理 → 雲主機</strong> 查看備份空間的 <strong>可用容量</strong>。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">目的地</th><th scope=\"col\">設定方式</th></tr></thead><tbody><tr><th scope=\"row\">iSCSI 儲存器</th><td>依儲存器提供的 IP、埠號、目標名稱及 CHAP 設定連接。見 <a href=\"#6.24\">6.24 設定備份連線-iSCSI備份儲存器</a>。</td></tr><tr><th scope=\"row\">NAS 儲存器</th><td>以 <code>Samba</code> 連線至指定分享路徑。見 <a href=\"#6.25\">6.25 設定備份連線-NAS備份儲存器</a>。</td></tr><tr><th scope=\"row\">USB 外接磁碟機</th><td>適用於單機版 AcroFlex，且須有對應功能授權。見 <a href=\"#6.26\">6.26 設定備份連線-USB外接硬碟</a>。</td></tr></tbody></table></div>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/25-configure-nas-backup-storage/assets/screenshots/6.25-02-existing-backup.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：雲主機備份管理畫面列出容量摘要、左側來源與右側備份結果\"><img src=\"manual/06-vm-vdi-backup/25-configure-nas-backup-storage/assets/screenshots/6.25-02-existing-backup.png\" alt=\"雲主機備份管理畫面列出容量摘要、左側來源與右側備份結果\" loading=\"lazy\"></a><figcaption>圖 6.23-2　左側是來源雲主機，右側是備份端紀錄。<code>Windows10</code> 在右側顯示 <strong>成功</strong> 與備份時間，畫面上方的 <strong>可用容量</strong> 是目前備份空間的容量資訊。</figcaption></figure>\n<h2>備份版本與來源快照</h2>\n<p>依備份設計，雲主機每完成一次備份，來源便多一層快照。不同備份時間可形成多個版本，供還原時選取。備份所對應的快照層與該備份版本同壽命。版本到期與快照清理的實際時點須依部署版本核對。</p>\n<p>核對某一次備份時，先在<strong>背景工作 → 備份任務</strong>查看該次工作結果，再到 <strong>備份管理 → 雲主機</strong> 核對備份端的名稱、時間和可用版本，最後回來源雲主機的 <strong>快照</strong> 視窗查看對應的快照層。來源的快照列表只能確認快照層。備份是否可供還原，應從備份目的地查核可用版本。</p>\n<p>參閱 <a href=\"#6.27\">6.27 備份管理-雲主機</a>。手動備份見 <a href=\"#6.28\">6.28 手動備份雲主機</a>，還原流程見 <a href=\"#6.29\">6.29 還原雲主機</a>。</p>",
+  },
+  {
+    id: "6.24",
+    number: "6.24.",
+    title: "設定備份連線-iSCSI備份儲存器",
+    level: 2,
+    keywords: "iSCSI 備份儲存器 IPv4 IQN CHAP 加入磁碟 檢查磁碟",
+    lead: "辨識 iSCSI 連線欄位，檢查目標磁碟並核對可用容量。",
+    body: "<p>本節說明如何將 iSCSI 儲存器設為 AcroFlex 的備份目的地。正式設定前，向儲存管理員取得 iSCSI 目標的 IPv4 位址、埠號、目標名稱及 CHAP 驗證設定，並確認該目標可供此 AcroFlex 系統使用。</p>\n<h2>開啟設定入口</h2>\n<ol><li>在 AcroFlex Client 開啟 <strong>資料保全 → 備份 → 備份連線設定</strong>。</li><li>開啟標題旁的 <strong>動作</strong>。在尚未設定備份空間且 <strong>加入磁碟</strong> 可用的環境，按 <strong>加入磁碟</strong> 開啟 <strong>新增備份空間</strong>，再將 <strong>備份到</strong> 選為 <strong>iSCSI</strong>。</li><li>若頁面已列出備份空間且 <strong>加入磁碟</strong> 停用，先核對既有目的地。需要示範或建立另一條連線時，應在可新增備份空間的環境進行。更換既有目的地前，須先確認正在使用該目的地的備份工作及既有版本的使用安排。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/24-configure-iscsi-backup-storage/assets/screenshots/6.24-01-add-disk.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：備份連線設定顯示尚未設定備份空間，動作選單中的加入磁碟可用\"><img src=\"manual/06-vm-vdi-backup/24-configure-iscsi-backup-storage/assets/screenshots/6.24-01-add-disk.png\" alt=\"備份連線設定顯示尚未設定備份空間，動作選單中的加入磁碟可用\" loading=\"lazy\"></a><figcaption>圖 6.24-1　頁面顯示「尚未設定備份空間」時，可從 <strong>動作 → 加入磁碟</strong> 開啟新增表單。</figcaption></figure>\n<h2>填寫 iSCSI 連線資料</h2>\n<p>在 <strong>新增備份空間</strong> 的 <strong>連線設定</strong> 區塊選取 <strong>iSCSI</strong>，依序填寫 IP、埠號、目標名稱和驗證資料。圖 6.24-2 使用虛構的連線值，實際設定時請填入儲存管理員提供的資料。</p>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">填法與示例</th></tr></thead><tbody><tr><th scope=\"row\"><strong>儲存器 IP</strong></th><td>填寫提供 iSCSI 服務的 IPv4 位址。文件示例為 <code>192.0.2.24</code>。</td></tr><tr><th scope=\"row\"><strong>埠號</strong></th><td>填寫目標服務接聽的埠號。示例使用 <code>3260</code>。</td></tr><tr><th scope=\"row\"><strong>目標名稱</strong></th><td>填入儲存器提供的完整 iSCSI 目標識別（IQN）。示例為 <code>iqn.2026-12.test.ex:bk</code>。</td></tr><tr><th scope=\"row\"><strong>CHAP 驗證</strong></th><td>依目標端設定按 <strong>啟用</strong> 或 <strong>停用</strong>。圖中選用 <strong>啟用</strong>。</td></tr><tr><th scope=\"row\"><strong>帳號</strong>、<strong>密碼</strong></th><td>啟用 CHAP 後，填入儲存器為該目標提供的驗證資料。圖中帳號為 <code>chap-demo</code>，密碼以圓點遮蔽。停用時這兩欄不可輸入。</td></tr><tr><th scope=\"row\"><strong>空間名稱</strong></th><td>位於 <strong>檢查結果</strong> 區塊，用於辨識備份空間。示例為 <code>iSCSI-Backup</code>，按 <strong>確認</strong> 或 <strong>格式化</strong> 前須填寫。</td></tr></tbody></table></div>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/24-configure-iscsi-backup-storage/assets/screenshots/6.24-02-iscsi-connection-input.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：新增備份空間選取 iSCSI，已填入示例 IP、埠號、目標名稱、CHAP 帳號與遮蔽的密碼\"><img src=\"manual/06-vm-vdi-backup/24-configure-iscsi-backup-storage/assets/screenshots/6.24-02-iscsi-connection-input.png\" alt=\"新增備份空間選取 iSCSI，已填入示例 IP、埠號、目標名稱、CHAP 帳號與遮蔽的密碼\" loading=\"lazy\"></a><figcaption>圖 6.24-2　示例值已填入，<strong>檢查磁碟</strong> 可按。此時尚未送出連線測試，<strong>備份空間狀態</strong> 顯示「不適用」，<strong>本機版本</strong> 和 <strong>空間版本</strong> 顯示 <code>-</code>，<strong>確認</strong> 仍停用。</figcaption></figure>\n<h2>檢查磁碟與核對結果</h2>\n<ol><li>填妥實際資料後，按 <strong>檢查磁碟</strong>。在 <strong>檢查結果</strong> 查看 <strong>備份空間狀態</strong>、<strong>本機版本</strong> 和 <strong>空間版本</strong>。若檢查失敗，依畫面提示核對 IP、埠號、目標名稱及 CHAP 設定。</li><li>若檢查結果允許使用，核對 <strong>空間名稱</strong>，再按 <strong>確認</strong> 套用。若系統要求 <strong>格式化</strong>，先核對目標磁碟與現有資料，並確認已有初始化授權。格式化可能影響目標上的既有資料。</li><li>回到 <strong>備份連線設定</strong>，核對 <strong>備份到</strong> 為 <code>iSCSI</code>，並比對儲存器 IP、埠號與目標名稱。再到 <strong>資料保全 → 備份 → 備份管理 → 雲主機</strong> 查看 <strong>總容量</strong> 與 <strong>可用容量</strong>。之後執行備份時，再以背景工作的結果和備份端紀錄核對寫入是否成功。</li></ol>\n<p>連線查驗與容量核對須使用實際的 iSCSI 儲存器。後續備份與還原使用 <a href=\"#6.25\">6.25 的 NAS</a>。</p>",
+  },
+  {
+    id: "6.25",
+    number: "6.25.",
+    title: "設定備份連線-NAS備份儲存器",
+    level: 2,
+    keywords: "NAS Samba SMB 備份空間 資源路徑 分享資料夾 檢查磁碟",
+    lead: "填寫 Samba 資源路徑和帳號，核對備份空間與既有備份紀錄。",
+    body: "<p>在 AcroFlex Client 中，以 <strong>Samba</strong> 設定 NAS 分享資料夾。本節使用測試分享 <code>//192.168.89.32/manubk</code>，作為 6.28–6.35 的備份目的地與還原來源。</p>\n<h2>新增 Samba 備份空間</h2>\n<ol><li>開啟 <strong>資料保全 → 備份 → 備份連線設定</strong>。若已顯示指定的分享路徑，直接執行下方的結果核對。尚未設定時，選 <strong>動作 → 加入磁碟</strong>。</li><li>在 <strong>新增備份空間</strong> 將 <strong>備份到</strong> 選為 <strong>Samba</strong>，填寫下表欄位。正式環境請使用該 NAS 提供的分享設定與憑證。\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">本節使用的資料</th></tr></thead><tbody><tr><th scope=\"row\"><strong>資源路徑</strong></th><td><code>//192.168.89.32/manubk</code>。前段是 NAS 位址，後段是分享名稱。</td></tr><tr><th scope=\"row\"><strong>埠號</strong></th><td><code>445</code>，為本測試分享目前設定的埠號。</td></tr><tr><th scope=\"row\"><strong>帳號</strong></th><td><code>manubk</code>。</td></tr><tr><th scope=\"row\"><strong>密碼</strong></th><td>實際設定時，使用 NAS 管理員提供的分享帳號密碼。圖中僅填入遮蔽的示意密碼。</td></tr><tr><th scope=\"row\"><strong>空間名稱</strong></th><td>在 <strong>檢查結果</strong> 區塊填入 <code>manubk</code>，供套用後辨識備份空間。按 <strong>確認</strong> 或 <strong>格式化</strong> 前須填寫。</td></tr></tbody></table></div>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/25-configure-nas-backup-storage/assets/screenshots/6.25-nas-connection-input.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：Samba 連線表單已填妥 NAS 資源路徑、埠號、帳號、遮蔽的密碼與空間名稱\"><img src=\"manual/06-vm-vdi-backup/25-configure-nas-backup-storage/assets/screenshots/6.25-nas-connection-input.png\" alt=\"Samba 連線表單已填妥 NAS 資源路徑、埠號、帳號、遮蔽的密碼與空間名稱\" loading=\"lazy\"></a><figcaption>圖 6.25-1　<strong>備份到</strong> 選為 <strong>Samba</strong>。資料填妥後，<strong>檢查磁碟</strong> 可按。送出檢查前，<strong>備份空間狀態</strong> 顯示「不適用」，<strong>本機版本</strong> 和 <strong>空間版本</strong> 顯示 <code>-</code>，<strong>確認</strong> 仍停用。</figcaption></figure></li><li>填入實際憑證後，按 <strong>檢查磁碟</strong>，查看 <strong>檢查結果</strong> 中的 <strong>備份空間狀態</strong>、<strong>本機版本</strong> 與 <strong>空間版本</strong>。檢查失敗時，先核對整段分享路徑、埠號及登入資料，並確認該帳號具備分享的存取權限。</li><li>若檢查結果允許使用，核對 <strong>空間名稱</strong> 後按 <strong>確認</strong>。若預定作為備份寫入目的地，須確認分享可寫入。若系統要求 <strong>格式化</strong>，須先查明分享內的既有資料及初始化影響，再依管理授權處理。</li></ol>\n<h2>核對連線設定與可用空間</h2>\n<ol><li>回到 <strong>備份連線設定</strong>，核對 <strong>備份到</strong>、<strong>資源路徑</strong>、<strong>埠號</strong> 與 <strong>帳號</strong>。本例顯示 <code>Samba</code>、<code>//192.168.89.32/manubk</code>、<code>445</code> 及 <code>manubk</code>。<strong>本地伺服器版本</strong>與<strong>備份空間版本</strong>均顯示 <code>3</code>，<strong>唯讀</strong>顯示 <strong>否</strong>，<strong>描述</strong>為 <code>manubk</code>。\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/25-configure-nas-backup-storage/assets/screenshots/6.25-01-nas-configured.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：備份連線設定顯示 Samba 分享路徑、埠號、帳號、版本與唯讀設定\"><img src=\"manual/06-vm-vdi-backup/25-configure-nas-backup-storage/assets/screenshots/6.25-01-nas-configured.jpg\" alt=\"備份連線設定顯示 Samba 分享路徑、埠號、帳號、版本與唯讀設定\" loading=\"lazy\"></a><figcaption>圖 6.25-2　核對指定的 Samba 分享與 <strong>唯讀</strong> 欄位。這是測試環境先前已套用的設定畫面。</figcaption></figure></li><li>開啟 <strong>資料保全 → 備份 → 備份管理 → 雲主機</strong>，查看頁面上方的容量與右側的備份端紀錄。測試畫面顯示 <strong>總容量 2.1 TB</strong>、<strong>可用容量 2.1 TB</strong> 和 <strong>已用容量 15 GB</strong>。容量以當下畫面為準。\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/25-configure-nas-backup-storage/assets/screenshots/6.25-02-existing-backup.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：雲主機備份管理上方顯示 NAS 容量摘要，右側 Windows10 的最後狀態為成功\"><img src=\"manual/06-vm-vdi-backup/25-configure-nas-backup-storage/assets/screenshots/6.25-02-existing-backup.png\" alt=\"雲主機備份管理上方顯示 NAS 容量摘要，右側 Windows10 的最後狀態為成功\" loading=\"lazy\"></a><figcaption>圖 6.25-3　NAS 備份清單可讀取。右側 <code>Windows10</code> 的既有紀錄顯示 <strong>成功</strong>，備份時間為 <code>2026/12/04 09:22:39</code>，檔案大小為 <code>15 GB</code>。</figcaption></figure></li></ol>\n<p>圖 6.25-2 與圖 6.25-3 為指定 NAS 先前的設定、容量及既有備份紀錄。</p>",
+  },
+  // END generated chapters 6.16–6.25
+  // BEGIN generated chapter 6.26
+  {
+    id: "6.26",
+    number: "6.26.",
+    title: "設定備份連線-USB外接硬碟",
+    level: 2,
+    keywords: "USB 外接硬碟 備份連線 單節點 單機版 BKLite 加入磁碟 檢查磁碟 備份空間 移除磁碟 卸載",
+    lead: "在單節點 AcroFlex 辨識 USB 外接硬碟，檢查備份空間，並核對容量與卸載狀態。",
+    body: "<p>AcroFlex 可將直接接在伺服器上的 USB 外接硬碟設為備份目的地。這項功能適用於只有一個節點、且具備 USB 備份授權（<code>BKLite</code>）的 AcroFlex。本節以 <code>192.168.95.135</code> 的單機測試環境及 <code>Western Digital My Passport 07A8</code> 為例。</p>\n<h2>確認部署及磁碟</h2>\n<ol><li>在 AcroFlex Client 開啟 <strong>基礎架構 → 超融合主機雲 → 主機雲資訊</strong>，核對 <strong>主機資訊</strong> 中的節點數量。本例只有一台混合主機 <code>AcroFlex-133</code>，狀態為「正常」，連線為「就緒」。</li><li>將外接硬碟接到這台伺服器的 USB 埠。若有多顆同型號硬碟，先記下目標磁碟的型號及序號，供選擇時比對。</li><li>若備份表單中的 <strong>USB</strong> 選項不可用，核對是否為單節點部署，以及是否具備 <code>BKLite</code> 授權。多節點環境可評估 <a href=\"#6.24\">6.24 的 iSCSI</a> 或 <a href=\"#6.25\">6.25 的 NAS</a>。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/26-configure-usb-backup-disk/assets/screenshots/6.26-01-single-node.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：超融合主機雲的主機資訊列出一台混合主機 AcroFlex-133，狀態正常且連線就緒\"><img src=\"manual/06-vm-vdi-backup/26-configure-usb-backup-disk/assets/screenshots/6.26-01-single-node.png\" alt=\"超融合主機雲的主機資訊列出一台混合主機 AcroFlex-133，狀態正常且連線就緒\" loading=\"lazy\"></a><figcaption>圖 6.26-1　指定測試環境的「主機資訊」只有一筆主機紀錄。先確認部署為單節點，再核對伺服器上的 USB 裝置。</figcaption></figure>\n<h2>選擇 USB 磁碟並執行檢查</h2>\n<ol><li>開啟 <strong>資料保全 → 備份 → 備份連線設定</strong>。若目前尚未設定備份空間，從 <strong>動作 → 加入磁碟</strong> 開啟 <strong>新增備份空間</strong>。若已有目的地，先查閱使用該空間的備份工作與既有版本，再安排更換。</li><li>將 <strong>備份到</strong> 選為 <strong>USB</strong>，在 <strong>可用的本機 USB 磁碟</strong> 選擇硬碟。清單項目顯示廠牌、產品名稱及括號內的序號。本例選用 <code>Western Digital My Passport 07A8</code>，畫面序號末六碼為 <code>4E4D35</code>。</li><li>按 <strong>檢查磁碟</strong>，等候 <strong>備份空間狀態</strong> 更新後，再核對版本和名稱。如果介面顯示「沒有可用的 USB 裝置」，先核對伺服器端的實體連接，再重新開啟新增表單查看裝置清單。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/26-configure-usb-backup-disk/assets/screenshots/6.26-02-usb-backup-device.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：新增備份空間選取 USB，磁碟下拉清單顯示 Western Digital My Passport 07A8 及序號\"><img src=\"manual/06-vm-vdi-backup/26-configure-usb-backup-disk/assets/screenshots/6.26-02-usb-backup-device.png\" alt=\"新增備份空間選取 USB，磁碟下拉清單顯示 Western Digital My Passport 07A8 及序號\" loading=\"lazy\"></a><figcaption>圖 6.26-2　已選定 USB 磁碟，尚未執行檢查。此時狀態為「不適用」，兩個版本欄位顯示 <code>-</code>，<strong>確認</strong> 尚不可按。</figcaption></figure>\n<h2>判讀檢查結果與套用條件</h2>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">本例結果與判讀方式</th></tr></thead><tbody><tr><th scope=\"row\"><strong>備份空間狀態</strong></th><td>檢查完成後顯示「使用中」。這是所選磁碟的檢查結果。是否已套用為目前的備份目的地，須回「備份連線設定」核對。</td></tr><tr><th scope=\"row\"><strong>本機版本</strong>、<strong>空間版本</strong></th><td>本例兩欄均為 <code>3</code>，分別顯示本機與磁碟備份空間的版本。若介面提示版本不相容，先確認相容性及既有備份的處理方式。</td></tr><tr><th scope=\"row\"><strong>空間名稱</strong></th><td>本例檢查後帶入磁碟既有的名稱 <code>abc</code>。套用前請核對名稱與磁碟序號，確定選的是預定的備份空間。</td></tr></tbody></table></div>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/26-configure-usb-backup-disk/assets/screenshots/6.26-03-usb-disk-check.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：USB 磁碟檢查後顯示使用中，本機版本與空間版本均為 3，並帶入空間名稱 abc\"><img src=\"manual/06-vm-vdi-backup/26-configure-usb-backup-disk/assets/screenshots/6.26-03-usb-disk-check.png\" alt=\"USB 磁碟檢查後顯示使用中，本機版本與空間版本均為 3，並帶入空間名稱 abc\" loading=\"lazy\"></a><figcaption>圖 6.26-3　檢查完成後可讀到空間狀態、版本與既有名稱。此畫面停在套用前。</figcaption></figure>\n<p>已有可用備份空間時，核對內容及空間名稱，待 <strong>確認</strong> 可用後再按下以套用。</p>\n<div class=\"callout\">若磁碟需初始化，先辨識實體裝置、確認已保護仍需保留的資料，並取得管理授權。<strong>格式化會刪除備份空間上的所有資料</strong>。</div>\n<h2>核對備份目的地與容量</h2>\n<ol><li>套用後，回到 <strong>備份連線設定</strong>，核對 <strong>備份到</strong> 為 <code>USB</code>，再比對 <strong>本機 USB 磁碟</strong>、<strong>序號</strong>、兩個版本欄位及 <strong>描述</strong>。若要寫入新備份，也應確認 <strong>唯讀</strong> 欄為「否」。</li><li>開啟 <strong>資料保全 → 備份 → 備份管理 → 雲主機</strong>，查看 <strong>總容量</strong>、<strong>可用容量</strong> 與 <strong>已用容量</strong>。這些欄位反映目前備份空間的容量，應以部署當下的讀值為準。</li><li>實際執行備份時，在 <strong>背景工作 → 備份任務</strong> 核對工作結果，再到備份管理頁檢查目的地是否出現該筆紀錄。</li></ol>\n<h2>移除備份空間及拔除硬碟</h2>\n<ol><li>先確認 <strong>背景工作 → 備份任務</strong> 及其他相關工作沒有正在讀寫這顆硬碟，並確認排程與還原工作已有替代安排。</li><li>如果要撤下目前的備份目的地，從 <strong>備份連線設定 → 動作 → 移除磁碟</strong> 核對對象並依提示處理。等介面回報結果，再確認原 USB 磁碟已從目前的備份連線設定移除。</li><li>實體拔除前，依部署環境確認伺服器已卸載該磁碟，且沒有其他工作在使用。<strong>移除磁碟</strong> 是管理介面中撤下備份空間的操作，卸載狀態須另行核對。</li></ol>\n<p>本例在單機測試環境完成裝置辨識與磁碟檢查後取消表單。套用後的容量與卸載狀態請依實際環境核對。6.27–6.35 的備份與還原示範使用 <a href=\"#6.25\">6.25 的 NAS</a>。</p>",
+  },
+  // END generated chapter 6.26
+  // BEGIN generated chapter 6.27
+  {
+    id: "6.27",
+    number: "6.27.",
+    title: "備份管理-雲主機",
+    level: 2,
+    keywords: "備份管理 雲主機 NAS Samba 備份名稱 備份時間 最後狀態 還原點 重設空間 刪除 Windows10",
+    lead: "核對目前的 NAS 備份空間，對照來源雲主機與備份紀錄，辨識備份和還原入口。",
+    body: "<p>「備份管理 → 雲主機」將 AcroFlex 系統上的來源雲主機與備份空間中的備份紀錄並列。左側供辨識來源，右側供核對已儲存的資料。中間的箭頭指示備份與還原的資料方向。本節以 <code>192.168.95.130</code> 和 <code>Windows10</code> 為例。</p>\n<h2>核對目前使用的 NAS</h2>\n<ol><li>在 AcroFlex Client 開啟 <strong>資料保全 → 備份 → 備份連線設定</strong>。</li><li>核對 <strong>備份到</strong> 為 <code>Samba</code>、<strong>資源路徑</strong> 為 <code>//192.168.89.32/manubk</code>。本例 <strong>唯讀</strong> 顯示「否」。若目的地不同，應先核對連線設定及既有工作再安排更換。設定方式見 <a href=\"#6.25\">6.25 設定備份連線-NAS備份儲存器</a>。</li><li>由同一個 <strong>備份</strong> 選單開啟 <strong>備份管理 → 雲主機</strong>。此頁使用目前已套用的備份空間，畫面上沒有另外的 NAS 選單。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/27-vm-backup-management/assets/screenshots/6.27-01-nas-destination.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：備份連線設定顯示 Samba 資源路徑和唯讀欄位，左側備份管理有雲主機入口\"><img src=\"manual/06-vm-vdi-backup/27-vm-backup-management/assets/screenshots/6.27-01-nas-destination.png\" alt=\"備份連線設定顯示 Samba 資源路徑和唯讀欄位，左側備份管理有雲主機入口\" loading=\"lazy\"></a><figcaption>圖 6.27-1　先核對 Samba 分享路徑及「唯讀」，再按左側 <strong>備份管理 → 雲主機</strong>。</figcaption></figure>\n<h2>對照兩側清單與容量</h2>\n<ol><li>查看頁面上方的 <strong>總容量</strong>、<strong>可用容量</strong>、<strong>已用容量</strong>，以及 <strong>備份檔</strong> 和 <strong>系統檔</strong> 的用量。本例依序顯示 <code>2.1 TB</code>、<code>2.1 TB</code>、<code>15 GB</code>、<code>15 GB</code>、<code>12 MB</code>。介面會將數值四捨五入，容量規劃應以操作當下的可用容量為準。</li><li>在左側 <code>Windows10</code> 同列按 <strong>選取</strong>。本例左右兩側的 <code>Windows10</code> 同時標示。從右側按 <strong>選取</strong> 也會選定相同配對。若要開啟來源雲主機資料，按左側的 <strong>雲主機名稱</strong>。</li><li>在右側核對 <strong>備份名稱</strong>、<strong>最後狀態</strong>、<strong>備份時間</strong> 及 <strong>檔案大小</strong>。本例 <code>Windows10</code> 顯示「成功」、<code>2026/12/04 09:22:39</code>、<code>15 GB</code>。若欄位因畫面寬度截斷，可在表格內水平捲動。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/27-vm-backup-management/assets/screenshots/6.27-02-backup-management.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：Windows10 在來源和備份清單同步選取，上方顯示 NAS 容量，中間顯示備份及還原方向\"><img src=\"manual/06-vm-vdi-backup/27-vm-backup-management/assets/screenshots/6.27-02-backup-management.png\" alt=\"Windows10 在來源和備份清單同步選取，上方顯示 NAS 容量，中間顯示備份及還原方向\" loading=\"lazy\"></a><figcaption>圖 6.27-2　左側是 AcroFlex 來源資料，右側是目前備份空間的紀錄。兩側標示同一組 <code>Windows10</code>，中間可看到從左往右備份、從右往左還原的操作入口。</figcaption></figure>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">區域</th><th scope=\"col\">欄位</th><th scope=\"col\">判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">左側來源</th><td><strong>雲主機名稱</strong>、<strong>建立時間</strong></td><td>辨識 AcroFlex 端的雲主機及其建立時間。本例 <code>Windows10</code> 的建立時間為 <code>2026/12/02 16:57:12</code>。</td></tr><tr><th scope=\"row\">左側來源</th><td><strong>還原點</strong></td><td>顯示來源端的還原點時間。本例為 <code>2026/12/01 15:04:01</code>。右側備份的時間應另外查閱 <strong>備份時間</strong>。</td></tr><tr><th scope=\"row\">左側來源</th><td><strong>檔案大小</strong>、<strong>花費時間</strong>、<strong>上次空間重整</strong>、<strong>描述</strong></td><td>查看來源大小、作業耗時、最近一次空間重整時間及補充說明。本例 <code>Windows10</code> 左側大小為 <code>9.6 GB</code>，與右側備份檔大小是不同的讀值。時間欄顯示 <code>-</code> 代表該欄未列出值。</td></tr><tr><th scope=\"row\">右側備份</th><td><strong>備份名稱</strong>、<strong>最後狀態</strong></td><td>辨識 NAS 上的備份資料及最近一次結果。「成功」表示該備份紀錄的狀態，還原是否完成須另查還原工作的結果。</td></tr><tr><th scope=\"row\">右側備份</th><td><strong>備份時間</strong>、<strong>檔案大小</strong></td><td>確認備份紀錄的時間與大小。此清單顯示備份摘要，沒有獨立版本欄或歷史版本清單。</td></tr></tbody></table></div>\n<p>若 <strong>備份名稱</strong> 顯示 <code>-</code> 或找不到目標紀錄，先核對目前的備份空間、是否有載入錯誤，再按 <strong>重新整理</strong>。尚未設定備份空間時，介面會提示先設定並停用備份管理動作。若備份空間為唯讀，備份及刪除動作會停用。</p>\n<h2>辨識備份、還原與空間管理動作</h2>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">入口</th><th scope=\"col\">操作對象與用途</th></tr></thead><tbody><tr><th scope=\"row\">中間 <strong>備份 --&gt;</strong></th><td>使用已選的左側來源雲主機，將資料備份至目前的備份空間。手動備份見 <a href=\"#6.28\">6.28 手動備份雲主機</a>。</td></tr><tr><th scope=\"row\">中間 <strong>&lt;-- 還原</strong></th><td>使用已選的右側備份。先比對名稱、備份時間及「成功」狀態，再確認預定還原目標和維護安排。還原流程見 <a href=\"#6.29\">6.29 還原雲主機</a>。</td></tr><tr><th scope=\"row\">中間 <strong>重新整理</strong></th><td>重讀兩側清單及備份管理資料。可用來核對已完成工作反映的最新狀態。</td></tr><tr><th scope=\"row\">左側 <strong>重設空間</strong></th><td>作用於該列對應的雲主機。執行前先核對目標、影響範圍及須保留的復原點。</td></tr><tr><th scope=\"row\">右側 <strong>刪除</strong></th><td>刪除該列的備份資料。執行前確認已不再需要這份備份，並查核其他可用的復原副本。</td></tr></tbody></table></div>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/27-vm-backup-management/assets/screenshots/6.27-03-table-actions.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：水平捲動後可查看左側重設空間及右側刪除按鈕\"><img src=\"manual/06-vm-vdi-backup/27-vm-backup-management/assets/screenshots/6.27-03-table-actions.png\" alt=\"水平捲動後可查看左側重設空間及右側刪除按鈕\" loading=\"lazy\"></a><figcaption>圖 6.27-3　將表格向右捲動，左側可見「花費時間」「上次空間重整」及 <strong>重設空間</strong>，右側動作欄則是 <strong>刪除</strong>。確認對象時，應先記下目標列的名稱與時間。</figcaption></figure>\n<p>本例從右側選取 <code>Windows10</code>，開啟 <strong>&lt;-- 還原</strong> 後，第一個確認視窗只顯示雲主機名稱，沒有列出版本或備份時間。要保留還原來源的紀錄，請在開啟視窗前先記下右側資料。比對來源快照及備份紀錄時，應分別核對各自的作業結果。</p>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/27-vm-backup-management/assets/screenshots/6.27-04-restore-entry.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：Windows10 的還原確認視窗顯示要從備份快照還原，並提供取消與還原按鈕\"><img src=\"manual/06-vm-vdi-backup/27-vm-backup-management/assets/screenshots/6.27-04-restore-entry.png\" alt=\"Windows10 的還原確認視窗顯示要從備份快照還原，並提供取消與還原按鈕\" loading=\"lazy\"></a><figcaption>圖 6.27-4　這是還原入口的第一個確認畫面。畫面只列出 <code>Windows10</code> 的名稱。若需回清單核對備份資料，按 <strong>取消</strong>。</figcaption></figure>",
+  },
+  // END generated chapter 6.27
+  // BEGIN generated chapter 6.28
+  {
+    id: "6.28",
+    number: "6.28.",
+    title: "手動備份雲主機",
+    level: 2,
+    keywords: "手動備份 雲主機 RD NAS Samba 備份任務 快照 快照層 Auto Backup DiskOnly",
+    lead: "將 RD 手動備份至 NAS，分別核對背景工作、備份紀錄與來源快照。",
+    body: "<p>本例從 <code>192.168.95.130</code> 手動備份已關機的 <code>RD</code>，目的地為 <a href=\"#6.25\">6.25 設定的 NAS</a> <code>//192.168.89.32/manubk</code>。完成後分別核對背景工作、NAS 紀錄及來源快照。</p>\n<h2>確認來源與備份空間</h2>\n<ol><li>依 <a href=\"#6.27\">6.27 備份管理-雲主機</a> 確認備份空間為指定 NAS、<strong>唯讀</strong>為「否」，且有足夠的可用容量。</li><li>從備份管理左側按 <code>RD</code> 開啟來源摘要，核對電源狀態及快照模式。本例為「關機」，模式為 <code>DiskOnly</code>。若雲主機仍在使用，先確認資料一致性及可執行的維護時段。</li><li>按摘要標題旁的 <strong>快照</strong>，記下原有快照的時間和描述。範例備份前已有 <code>2026/12/04 09:21:09</code> 的 <code>Day_Backup</code> 排程快照。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-01-rd-before.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：RD 備份前的快照層清單列出既有排程快照\"><img src=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-01-rd-before.jpg\" alt=\"RD 備份前的快照層清單列出既有排程快照\" loading=\"lazy\"></a><figcaption>圖 6.28-1　先記錄原有的排程快照，供備份後比對。</figcaption></figure>\n<h2>送出手動備份</h2>\n<ol><li>開啟 <strong>資料保全 → 備份 → 備份管理 → 雲主機</strong>，在左側 <strong>雲主機名稱</strong> 找到 <code>RD</code>，按同列的 <strong>選取</strong>。確認該列反白，再進行下一步。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-rd-source-selection.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：左側 RD 已反白選取為備份來源，中間顯示備份按鈕，右側列出 RD 的既有 NAS 備份\"><img src=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-rd-source-selection.png\" alt=\"左側 RD 已反白選取為備份來源，中間顯示備份按鈕，右側列出 RD 的既有 NAS 備份\" loading=\"lazy\"></a><figcaption>圖 6.28-2　左側 <code>RD</code> 反白代表已選定備份來源。右側同步反白的是 NAS 上同一台雲主機的既有備份紀錄。此時尚未送出新備份，下一步是按中間的 <strong>備份 --&gt;</strong>。</figcaption></figure>\n<ol start=\"2\"><li>按中間 <strong>備份 --&gt;</strong>。確認視窗顯示「要開始備份『RD』嗎？」後，按 <strong>備份</strong>。如名稱不符，按 <strong>取消</strong> 返回清單。</li><li>開啟下方 <strong>備份任務</strong>，對照工作類型、名稱及開始時間。當狀態顯示「成功」且進度達 <code>100%</code>，再查備份端。加入佇列表示已受理，可在這裡追蹤實際結果。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-02-rd-backup-confirm.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：手動備份確認視窗列出 RD 作為備份對象\"><img src=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-02-rd-backup-confirm.jpg\" alt=\"手動備份確認視窗列出 RD 作為備份對象\" loading=\"lazy\"></a><figcaption>圖 6.28-3　送出前核對視窗中的來源雲主機名稱。</figcaption></figure>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-03-rd-success.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：背景備份任務顯示手動備份 RD 成功\"><img src=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-03-rd-success.jpg\" alt=\"背景備份任務顯示手動備份 RD 成功\" loading=\"lazy\"></a><figcaption>圖 6.28-4　本次「備份雲桌面」工作由 <code>2026/12/04 23:53:15</code> 開始，於 <code>23:53:49</code> 成功完成。用工作類型與時間區分同名的既有排程工作。</figcaption></figure>\n<h2>核對 NAS 紀錄與新增快照</h2>\n<ol><li>回到備份管理，按 <strong>重新整理</strong>，確認右側 <code>RD</code> 的 <strong>最後狀態</strong>為「成功」、<strong>備份時間</strong>為 <code>2026/12/04 23:53:48</code>、<strong>檔案大小</strong>為 <code>1.7 MB</code>。右側沒有獨立版本欄，還原時以備份名稱與時間辨識這筆紀錄。</li><li>回左側 <code>RD</code> 的 <strong>快照</strong> 視窗比對清單。本次新增 <code>2026/12/04 23:53:15</code> 的 <code>Auto : Backup</code> 快照，大小 <code>16.5 KB</code>，狀態「正常」，保留方式為「永久保留」。</li><li>保留工作時間與右側備份時間，供 <a href=\"#6.29\">6.29 還原雲主機</a>使用。若工作失敗或清單沒有更新，先記錄工作狀態及訊息，再核對目前備份空間和來源快照。</li></ol>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-04-rd-nas-result.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：RD 的 NAS 紀錄顯示成功、備份時間與大小\"><img src=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-04-rd-nas-result.jpg\" alt=\"RD 的 NAS 紀錄顯示成功、備份時間與大小\" loading=\"lazy\"></a><figcaption>圖 6.28-5　右側的時間來自 NAS 備份紀錄，與快照建立時間和任務完成時間各有用途。</figcaption></figure>\n<figure class=\"figure-card manual-screenshot\"><a href=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-05-rd-after.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：RD 備份後清單同時顯示原排程快照與新增 Auto Backup 快照\"><img src=\"manual/06-vm-vdi-backup/28-manual-vm-backup/assets/screenshots/6.28-05-rd-after.jpg\" alt=\"RD 備份後清單同時顯示原排程快照與新增 Auto Backup 快照\" loading=\"lazy\"></a><figcaption>圖 6.28-6　清單新增一層 <code>Auto : Backup</code>，可以描述及建立時間核對。此次使用已關機的雲主機，執行中工作負載的資料一致性仍須依業務及部署條件確認。</figcaption></figure>",
+  },
+  // END generated chapter 6.28
+  {
+    id: "6.29", number: "6.29.", title: "還原雲主機", level: 2,
+    keywords: "RD NAS 雲主機還原 備份快照 覆寫雲桌面 還原點",
+    lead: "從 NAS 還原 RD，核對覆寫確認、備份任務與還原點。",
+    body: `<p>本例使用 <a href="#6.28">6.28 手動備份</a>產生的 <code>RD</code> 紀錄，從 <code>//192.168.89.32/manubk</code> 還原至 <code>192.168.95.130</code>。</p>
+<p class="callout"><strong>本次還原會覆寫既有同名雲主機。</strong>操作前先確認維護時段與電源狀態，並獨立保留備份時間點之後仍需使用的資料。</p>
+<h2>選取右側備份並送出還原</h2>
+<ol>
+  <li>開啟 <strong>資料保全 → 備份 → 備份管理 → 雲主機</strong>，核對目前使用 <a href="#6.25">6.25 設定的 NAS</a>。</li>
+  <li>在右側 <code>RD</code> 同列核對「成功」、備份時間 <code>2026/12/04 23:53:48</code>、大小 <code>1.7 MB</code>，再按 <strong>選取</strong>。記錄備份時間後，按中間 <strong>&lt;-- 還原</strong>。</li>
+  <li>核對提示「要從備份快照還原『RD』嗎？」。此視窗只顯示名稱，沒有時間或替代目標欄位。若仍須比對來源或目的地，按 <strong>取消</strong>。確認可接受對既有 <code>RD</code> 的覆寫後，按 <strong>還原</strong> 並追蹤工作。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/06-vm-vdi-backup/29-restore-vm-backup/assets/screenshots/6.29-01-rd-restore-confirm.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟 RD 還原確認視窗"><img src="manual/06-vm-vdi-backup/29-restore-vm-backup/assets/screenshots/6.29-01-rd-restore-confirm.jpg" width="530" height="210" alt="RD 還原確認視窗提供取消與還原按鈕" loading="lazy"></a>
+  <figcaption>圖 6.29-1　送出前核對 <code>RD</code>，所選備份的時間須回右側清單查看。</figcaption>
+</figure>
+<h2>驗證工作和雲主機狀態</h2>
+<ol>
+  <li>從 <strong>備份任務</strong> 查找本次 <code>RD</code>。工作類型為「覆寫雲桌面」，起始為 <code>2026/12/04 23:59:05</code>，於 <code>23:59:38</code> 成功完成，進度 <code>100%</code>。</li>
+  <li>返回備份管理並重新整理。本例左側 <code>RD</code> 的 <strong>建立時間</strong> 為 <code>2026/12/04 23:59:38</code>，<strong>還原點</strong> 為 <code>2026/12/04 23:53:48</code>。按名稱開啟雲主機摘要，查核磁碟與電源狀態，本例為「關機」。</li>
+  <li>在預定維護時段依業務要求查核資料、服務與網路。若工作失敗或還原點不符，先記下任務時間、狀態與訊息，再判斷後續處理。</li>
+</ol>
+<figure class="figure-card manual-screenshot">
+  <a href="manual/06-vm-vdi-backup/29-restore-vm-backup/assets/screenshots/6.29-02-rd-restore-success.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟 RD 還原任務結果"><img src="manual/06-vm-vdi-backup/29-restore-vm-backup/assets/screenshots/6.29-02-rd-restore-success.jpg" width="1366" height="247" alt="備份任務顯示 RD 覆寫雲桌面工作成功" loading="lazy"></a>
+  <figcaption>圖 6.29-2　工作類型「覆寫雲桌面」確認此例作用於既有 <code>RD</code>。</figcaption>
+</figure>
+<figure class="figure-card manual-screenshot">
+  <a href="manual/06-vm-vdi-backup/29-restore-vm-backup/assets/screenshots/6.29-03-rd-after-restore.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟還原後的 RD 摘要"><img src="manual/06-vm-vdi-backup/29-restore-vm-backup/assets/screenshots/6.29-03-rd-after-restore.jpg" width="1366" height="750" alt="還原後可開啟 RD 雲主機摘要" loading="lazy"></a>
+  <figcaption>圖 6.29-3　重新開啟來源後可查到 <code>RD</code>。本例核對管理介面及電源狀態，未開機查核客體系統內的檔案，也未測試替代位置還原。</figcaption>
+</figure>`,
+  },
+  {
+    id: "6.30", number: "6.30.", title: "備份管理-種子桌面", level: 2,
+    keywords: "種子桌面 備份管理 Office_Seed RD_Seed NAS 選取 備份時間",
+    lead: "對照 AcroFlex 上的種子桌面與備份空間中的紀錄。",
+    body: `<p>在 <code>192.168.95.130</code> 開啟 <strong>資料保全 → 備份 → 備份管理 → 種子</strong>。左側可定位 AcroFlex 上的種子桌面，右側列出目前備份空間的紀錄。此頁沿用 <strong>備份連線設定</strong> 的目的地，先核對 <a href="#6.25">6.25 設定的 NAS</a> <code>//192.168.89.32/manubk</code> 及當下可用容量。</p>
+<h2>對照種子桌面與備份紀錄</h2>
+<div class="table-scroll"><table class="feature-table">
+  <thead><tr><th scope="col">區域</th><th scope="col">欄位及判讀</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">左側種子</th><td><strong>種子名稱</strong>辨識來源，可按名稱開啟摘要。<strong>建立時間</strong>、<strong>還原點</strong>、<strong>檔案大小</strong>、<strong>花費時間</strong>及<strong>描述</strong>用於核對來源資料與記錄。</td></tr>
+    <tr><th scope="row">右側備份</th><td><strong>備份名稱</strong>、<strong>最後狀態</strong>、<strong>備份時間</strong>、<strong>檔案大小</strong>用來比對 NAS 上的紀錄。沒有獨立的歷史版本清單。</td></tr>
+    <tr><th scope="row">兩側配對</th><td>按某列的 <strong>選取</strong> 核對對應項目。任一側沒有資料時，仍可能看到另一側的項目。時間或名稱欄的 <code>-</code> 表示該欄沒有可用值。</td></tr>
+  </tbody>
+</table></div>
+<p>圖中左側已選 <code>Office_Seed</code>，當時右側還沒有它的備份。另一列右側有 <code>RD_Seed</code>，左側沒有對應的現有來源。查看時應逐列核對，避免按到相鄰的備份。</p>
+<figure class="figure-card manual-screenshot">
+  <a href="manual/06-vm-vdi-backup/30-seed-desktop-backup-management/assets/screenshots/6.30-01-office-seed-lists.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟種子桌面與備份的對照列表"><img src="manual/06-vm-vdi-backup/30-seed-desktop-backup-management/assets/screenshots/6.30-01-office-seed-lists.jpg" width="1366" height="374" alt="Office_Seed 來源列尚無 NAS 備份，另一列右側可見 RD_Seed" loading="lazy"></a>
+  <figcaption>圖 6.30-1　選取左側 <code>Office_Seed</code> 可備份。右側尚無對應紀錄，因此此例的 <strong>&lt;-- 還原</strong> 停用。</figcaption>
+</figure>
+<h2>辨識作業入口</h2>
+<ul>
+  <li><strong>備份 --&gt;</strong> 使用左側來源並寫到目前的備份空間，見 <a href="#6.31">6.31 備份種子桌面</a>。</li>
+  <li><strong>&lt;-- 還原</strong> 使用右側狀態為「成功」的備份。應先核對時間及相依雲桌面，見 <a href="#6.32">6.32 還原種子桌面</a>。</li>
+  <li><strong>重新整理</strong> 更新兩側資料。右側 <strong>刪除</strong> 作用於該列的備份，變更前先確認須保留的副本。</li>
+</ul>`,
+  },
+  {
+    id: "6.31", number: "6.31.", title: "備份種子桌面", level: 2,
+    keywords: "Office_Seed 種子桌面備份 備份任務 NAS 種子快照",
+    lead: "將 Office_Seed 備份至 NAS，並核對備份任務及目的地紀錄。",
+    body: `<p>本例在 <code>192.168.95.130</code> 將 <code>Office_Seed</code> 備份至 <code>//192.168.89.32/manubk</code>。操作前依 <a href="#6.30">6.30 備份管理-種子桌面</a>核對 NAS 可用容量及可寫入狀態，再查看種子摘要的 <strong>產生的雲桌面</strong> 和使用情況，安排操作時段。</p>
+<figure class="figure-card manual-screenshot">
+  <a href="manual/06-vm-vdi-backup/31-backup-seed-desktop/assets/screenshots/6.31-01-seed-source.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟 Office_Seed 摘要"><img src="manual/06-vm-vdi-backup/31-backup-seed-desktop/assets/screenshots/6.31-01-seed-source.jpg" width="1366" height="750" alt="Office_Seed 的種子桌面摘要及來源磁碟" loading="lazy"></a>
+  <figcaption>圖 6.31-1　從左側按 <code>Office_Seed</code> 可開啟摘要，先確認選到預定的種子桌面。</figcaption>
+</figure>
+<h2>備份並核對成功紀錄</h2>
+<ol>
+  <li>回 <strong>資料保全 → 備份 → 備份管理 → 種子</strong>，在左側 <code>Office_Seed</code> 同列按 <strong>選取</strong>，再按 <strong>備份 --&gt;</strong>。</li>
+  <li>核對視窗顯示「要開始備份『Office_Seed』嗎？」後按 <strong>備份</strong>。</li>
+  <li>到下方 <strong>備份任務</strong> 檢查「備份種子桌面」。本例 <code>2026/12/04 23:53:54</code> 開始，於 <code>23:54:17</code> 成功完成，進度 <code>100%</code>。</li>
+  <li>回「種子」按 <strong>重新整理</strong>。右側 <code>Office_Seed</code> 的最後狀態為「成功」、備份時間 <code>2026/12/04 23:54:17</code>、大小 <code>1.5 MB</code>。記錄名稱、時間及狀態供 <a href="#6.32">6.32 還原種子桌面</a>使用。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/06-vm-vdi-backup/31-backup-seed-desktop/assets/screenshots/6.31-02-seed-backup-confirm.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟 Office_Seed 備份確認視窗"><img src="manual/06-vm-vdi-backup/31-backup-seed-desktop/assets/screenshots/6.31-02-seed-backup-confirm.jpg" width="530" height="210" alt="備份種子桌面確認視窗顯示 Office_Seed" loading="lazy"></a>
+  <figcaption>圖 6.31-2　核對來源的完整名稱後再送出。</figcaption>
+</figure>
+<figure class="figure-card manual-screenshot">
+  <a href="manual/06-vm-vdi-backup/31-backup-seed-desktop/assets/screenshots/6.31-03-seed-task-success.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟 Office_Seed 備份任務結果"><img src="manual/06-vm-vdi-backup/31-backup-seed-desktop/assets/screenshots/6.31-03-seed-task-success.jpg" width="1366" height="247" alt="背景工作顯示 Office_Seed 的備份種子桌面工作成功" loading="lazy"></a>
+  <figcaption>圖 6.31-3　以工作類型「備份種子桌面」及 <code>Office_Seed</code> 找到本次結果。</figcaption>
+</figure>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/06-vm-vdi-backup/31-backup-seed-desktop/assets/screenshots/6.31-04-seed-nas-result.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟 Office_Seed 的 NAS 備份紀錄"><img src="manual/06-vm-vdi-backup/31-backup-seed-desktop/assets/screenshots/6.31-04-seed-nas-result.jpg" width="540" height="167" alt="NAS 上 Office_Seed 的備份時間、狀態及檔案大小" loading="lazy"></a>
+  <figcaption>圖 6.31-4　右側新紀錄可用名稱與時間辨識，介面未列獨立版本編號。</figcaption>
+</figure>
+<h2>判讀快照行為</h2>
+<p>種子桌面備份不會在來源新增一層快照。本次工作完成後，備份管理左側的 <strong>還原點</strong> 仍顯示 <code>-</code>，操作前後也沒有看到額外的快照任務。來源摘要沒有雲主機的快照層列表入口。核對備份結果時，以 <strong>備份任務</strong> 的狀態及 NAS 備份紀錄為準。本例的查核範圍為管理介面及 NAS 紀錄。</p>`,
+  },
+  {
+    id: "6.32", number: "6.32.", title: "還原種子桌面", level: 2,
+    keywords: "Office_Seed NAS 種子桌面還原 覆寫種子桌面",
+    lead: "從 NAS 還原 Office_Seed，並核對覆寫任務和相依雲桌面。",
+    body: `<p>本例將 <a href="#6.31">6.31 建立的 Office_Seed 備份</a> 還原至 <code>192.168.95.130</code>。</p>
+<p class="callout"><strong>本次還原會覆寫既有同名種子。</strong> 開始前應核對種子桌面的使用狀態、由該種子產生的雲桌面，以及須獨立保留的資料，並先安排維護時段。</p>
+<h2>選取 NAS 備份與送出還原</h2>
+<ol><li>確認目前備份空間是 <a href="#6.25">6.25 的 NAS</a> <code>//192.168.89.32/manubk</code>，進入 <strong>資料保全 → 備份 → 備份管理 → 種子</strong>。</li><li>在右側找 <code>Office_Seed</code>，核對「成功」、備份時間 <code>2026/12/04 23:54:17</code> 和檔案大小 <code>1.5 MB</code>，再按 <strong>選取 → &lt;-- 還原</strong>。</li><li>確認視窗顯示「要從備份快照還原『Office_Seed』嗎？」。此畫面使用產品共用的還原訊息，只有名稱與確認按鈕。若目的地或相依桌面仍未核對，先按 <strong>取消</strong>。本例確認同名種子可覆寫後，按 <strong>還原</strong>。</li></ol>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/06-vm-vdi-backup/32-restore-seed-desktop/assets/screenshots/6.32-01-seed-restore-confirm.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：Office_Seed 還原前的確認視窗"><img src="manual/06-vm-vdi-backup/32-restore-seed-desktop/assets/screenshots/6.32-01-seed-restore-confirm.jpg" width="530" height="210" alt="Office_Seed 還原前的確認視窗" loading="lazy"></a><figcaption>圖 6.32-1　確認視窗顯示種子名稱，備份時間須在右側清單核對。</figcaption></figure>
+<h2>核對還原工作與種子資料</h2>
+<ol><li>開啟 <strong>備份任務</strong>，比對 <code>Office_Seed</code> 的「覆寫種子桌面」工作。本例開始於 <code>2026/12/04 23:59:40</code>，於 <code>2026/12/05 00:00:00</code> 成功完成，進度 <code>100%</code>。</li><li>回 <strong>備份管理 → 種子</strong> 按 <strong>重新整理</strong>，確認左側出現 <code>Office_Seed</code>，本例建立時間更新為 <code>2026/12/05 00:00:00</code>，右側仍顯示原先選用的備份時間。</li><li>開啟左側種子摘要以確認磁碟與依賴資源。本例「產生的雲桌面」為 <code>1</code>。若需查核該雲桌面的可用性與內容，應另依維護計畫檢查。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/32-restore-seed-desktop/assets/screenshots/6.32-02-seed-restore-success.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：背景工作顯示覆寫 Office_Seed 成功"><img src="manual/06-vm-vdi-backup/32-restore-seed-desktop/assets/screenshots/6.32-02-seed-restore-success.jpg" width="1366" height="247" alt="背景工作顯示覆寫 Office_Seed 成功" loading="lazy"></a><figcaption>圖 6.32-2　以「覆寫種子桌面」和 <code>Office_Seed</code> 辨識本次工作，確認成功與完成時間。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/32-restore-seed-desktop/assets/screenshots/6.32-03-seed-after-restore.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：還原後可開啟 Office_Seed 摘要"><img src="manual/06-vm-vdi-backup/32-restore-seed-desktop/assets/screenshots/6.32-03-seed-after-restore.jpg" width="1366" height="750" alt="還原後可開啟 Office_Seed 摘要" loading="lazy"></a><figcaption>圖 6.32-3　還原後回到來源摘要確認 <code>Office_Seed</code> 可查閱。本例沒有驗證另建不同名稱的種子或由相依雲桌面登入後的結果。</figcaption></figure>`,
+  },
+  {
+    id: "6.33", number: "6.33.", title: "備份管理-使用者磁碟", level: 2,
+    keywords: "使用者私有磁碟 user03 NAS 擁有者 備份管理 重設空間",
+    lead: "對照 AcroFlex 的使用者私有磁碟與 NAS 備份紀錄。",
+    body: `<p>在 <code>192.168.95.130</code> 開啟 <strong>資料保全 → 備份 → 備份管理 → 使用者磁碟</strong>。備份對象是帳號的私有磁碟。雲桌面系統磁碟及其他磁碟上的資料須另行保護。先從 <strong>備份連線設定</strong> 核對目前使用 <a href="#6.25">6.25 的 NAS</a> <code>//192.168.89.32/manubk</code>，再查閱頁面上方的可用容量。</p>
+<h2>核對來源與備份欄位</h2>
+<div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">區域</th><th scope="col">判讀方式</th></tr></thead><tbody><tr><th scope="row">左側 <strong>擁有者</strong></th><td>系統上的使用者帳號。按 <code>user03</code> 開啟使用者工作區，再到 <strong>使用者私有磁碟</strong> 核對磁碟、容量與綁定情形。</td></tr><tr><th scope="row">左側 <strong>還原點</strong>、<strong>檔案大小</strong>、<strong>花費時間</strong>、<strong>上次空間重整</strong></th><td>查看來源磁碟及作業讀值。<code>-</code> 表示欄位沒有顯示資料。本例手動備份前大小為 <code>86 KB</code>。</td></tr><tr><th scope="row">右側 <strong>擁有者</strong>、<strong>最後狀態</strong>、<strong>備份時間</strong>、<strong>檔案大小</strong></th><td>以帳號和時間比對 NAS 紀錄。本例先前的 <code>user03</code> 紀錄為「成功」、<code>2026/12/04 09:23:05</code>、<code>384 KB</code>。右側沒有獨立的歷史版本清單。</td></tr></tbody></table></div>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/33-user-disk-backup-management/assets/screenshots/6.33-01-user-disk-lists.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：使用者磁碟備份管理顯示左右兩側的 user03 及既有備份資料"><img src="manual/06-vm-vdi-backup/33-user-disk-backup-management/assets/screenshots/6.33-01-user-disk-lists.jpg" width="1366" height="374" alt="使用者磁碟備份管理顯示左右兩側的 user03 及既有備份資料" loading="lazy"></a><figcaption>圖 6.33-1　按 <code>user03</code> 同列的 <strong>選取</strong>，比對兩側擁有者。左側是來源，右側是備份空間中的紀錄。</figcaption></figure>
+<h2>辨識操作方向</h2>
+<ul><li><strong>備份 --&gt;</strong> 將左側選取的私有磁碟備份至目前空間，見 <a href="#6.34">6.34 備份使用者磁碟</a>。</li><li><strong>&lt;-- 還原</strong> 使用右側已成功的備份。先核對擁有者、備份時間與目的磁碟，見 <a href="#6.35">6.35 還原使用者磁碟</a>。</li><li><strong>重新整理</strong> 重讀清單。左側 <strong>重設空間</strong> 和右側 <strong>刪除</strong> 作用於各自所屬的資料。送出前要核對目前的備份空間、目標列與須保留的復原副本。</li></ul>`,
+  },
+  {
+    id: "6.34", number: "6.34.", title: "備份使用者磁碟", level: 2,
+    keywords: "user03 user03-profile NAS 備份使用者資料 Auto Backup 快照",
+    lead: "備份 user03 的私有磁碟，核對 NAS 紀錄及來源新增的快照。",
+    body: `<p>本例在 <code>192.168.95.130</code> 將 <code>user03</code> 的私有磁碟備份到 <a href="#6.25">6.25 的 NAS</a> <code>//192.168.89.32/manubk</code>。先確認備份空間可寫入且容量足夠，並核對目標使用者及磁碟的使用情況。</p>
+<h2>記錄磁碟與既有快照</h2>
+<ol><li>到 <strong>使用者管理 → 使用者列表 → user03 → 使用者私有磁碟</strong>，核對磁碟大小、識別資訊與 <strong>綁定的雲桌面</strong>。若仍有使用者或服務在寫入，先確認資料一致性及維護安排。</li><li>按 <strong>快照</strong>，核對標題中的 <code>user03-profile</code>。依 <a href="#6.12">6.12 快照列表</a> 記錄現有快照的時間和描述，供操作後比對。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/34-backup-user-disk/assets/screenshots/6.34-01-profile-before.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：user03 私有磁碟在備份前的三層快照"><img src="manual/06-vm-vdi-backup/34-backup-user-disk/assets/screenshots/6.34-01-profile-before.jpg" width="1030" height="728" alt="user03 私有磁碟在備份前的三層快照" loading="lazy"></a><figcaption>圖 6.34-1　備份前有三層快照，含先前 <code>Day_Backup</code> 及兩筆手動快照。</figcaption></figure>
+<h2>送出並查核兩側結果</h2>
+<ol><li>回 <a href="#6.33">6.33 的使用者磁碟備份管理</a>，在左側 <code>user03</code> 同列按 <strong>選取</strong>。按 <strong>備份 --&gt;</strong>，核對確認視窗中的 <code>user03</code> 後按 <strong>備份</strong>。</li><li>在 <strong>備份任務</strong> 找到「備份使用者資料」。本例 <code>2026/12/04 23:54:22</code> 開始，於 <code>23:54:57</code> 成功，進度 <code>100%</code>。</li><li>回備份管理按 <strong>重新整理</strong>，右側 <code>user03</code> 顯示「成功」、備份時間 <code>2026/12/04 23:54:56</code>、大小 <code>1.5 MB</code>。記下帳號與備份時間，供 <a href="#6.35">6.35 還原</a> 定位。</li><li>回 <code>user03-profile</code> 的 <strong>快照層列表</strong>，比對備份前清單。本例新增 <code>2026/12/04 23:54:22</code>、大小 <code>20.5 KB</code> 的 <code>Auto : Backup</code> 快照，狀態「正常」，保留方式為「永久保留」。</li></ol>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/06-vm-vdi-backup/34-backup-user-disk/assets/screenshots/6.34-02-profile-backup-confirm.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：備份確認視窗顯示 user03"><img src="manual/06-vm-vdi-backup/34-backup-user-disk/assets/screenshots/6.34-02-profile-backup-confirm.jpg" width="530" height="210" alt="備份確認視窗顯示 user03" loading="lazy"></a><figcaption>圖 6.34-2　確認操作對象為 <code>user03</code> 的私有磁碟。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/34-backup-user-disk/assets/screenshots/6.34-03-profile-task-success.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：背景工作顯示本次備份使用者資料成功"><img src="manual/06-vm-vdi-backup/34-backup-user-disk/assets/screenshots/6.34-03-profile-task-success.jpg" width="1366" height="247" alt="背景工作顯示本次備份使用者資料成功" loading="lazy"></a><figcaption>圖 6.34-3　用「備份使用者資料」及開始時間找到本次工作，先前的排程工作會以不同類型呈現。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/34-backup-user-disk/assets/screenshots/6.34-04-profile-nas-result.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：NAS 上 user03 的備份摘要更新為成功"><img src="manual/06-vm-vdi-backup/34-backup-user-disk/assets/screenshots/6.34-04-profile-nas-result.jpg" width="1366" height="374" alt="NAS 上 user03 的備份摘要更新為成功" loading="lazy"></a><figcaption>圖 6.34-4　以右側的備份時間辨識已完成紀錄。此處顯示備份摘要，沒有另列版本識別碼。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/34-backup-user-disk/assets/screenshots/6.34-05-profile-after.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：user03 的快照層列表新增 Auto Backup"><img src="manual/06-vm-vdi-backup/34-backup-user-disk/assets/screenshots/6.34-05-profile-after.jpg" width="1030" height="728" alt="user03 的快照層列表新增 Auto Backup" loading="lazy"></a><figcaption>圖 6.34-5　本次新增一層 <code>Auto : Backup</code>。備份完成與來源新增快照須分開核對。</figcaption></figure>`,
+  },
+  {
+    id: "6.35", number: "6.35.", title: "還原使用者磁碟", level: 2,
+    keywords: "user03 私有磁碟還原 覆寫使用者資料 VIRTIO 雲桌面綁定",
+    lead: "從 NAS 還原 user03 的私有磁碟，核對覆寫任務及磁碟摘要。",
+    body: `<p>本例從 NAS 還原 <a href="#6.34">6.34 建立的 user03 備份</a>。</p>
+<p class="callout"><strong>本次還原會覆寫現有的 <code>user03</code> 私有磁碟。</strong> 還原前先通知受影響的使用者，核對雲桌面綁定和正在使用的工作，並保護備份時間點之後仍需保留的資料。</p>
+<h2>確認來源及目的磁碟</h2>
+<ol><li>回 <strong>使用者管理 → 使用者列表 → user03 → 使用者私有磁碟</strong>，核對擁有者、磁碟識別及 <strong>綁定的雲桌面</strong>。本例無綁定。磁碟在使用中或有綁定時，應先核對部署的維護與解除綁定條件。</li><li>確認目前的備份空間為 <code>//192.168.89.32/manubk</code>。在 <strong>資料保全 → 備份 → 備份管理 → 使用者磁碟</strong> 右側找 <code>user03</code>，核對「成功」、<code>2026/12/04 23:54:56</code>、<code>1.5 MB</code> 後按 <strong>選取</strong>。</li><li>按 <strong>&lt;-- 還原</strong>，核對視窗「要從備份快照還原『user03』嗎？」。視窗未重列備份時間或替代磁碟。若名稱、備份或目的磁碟有疑問，先取消。確認能覆寫後，再按 <strong>還原</strong>。</li></ol>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/06-vm-vdi-backup/35-restore-user-disk/assets/screenshots/6.35-01-profile-restore-confirm.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：user03 私有磁碟的還原確認視窗"><img src="manual/06-vm-vdi-backup/35-restore-user-disk/assets/screenshots/6.35-01-profile-restore-confirm.jpg" width="530" height="210" alt="user03 私有磁碟的還原確認視窗" loading="lazy"></a><figcaption>圖 6.35-1　先在右側清單比對擁有者與時間，再核對確認視窗中的 <code>user03</code>。</figcaption></figure>
+<h2>核對工作與磁碟狀態</h2>
+<ol><li>開啟 <strong>備份任務</strong>，查找「覆寫使用者資料」。本例針對 <code>user03</code>，於 <code>2026/12/05 00:00:04</code> 開始、<code>00:00:28</code> 成功完成，進度 <code>100%</code>。</li><li>回使用者工作區確認 <strong>使用者私有磁碟</strong>仍可查閱，核對大小、匯流排、Volume 名稱與預期綁定。本例磁碟大小 <code>2 GB</code>、匯流排 <code>VIRTIO</code>，<strong>綁定的雲桌面</strong>顯示 <code>-</code>。</li><li>若磁碟應由使用者存取，在維護安排下以預定帳號確認所需檔案與權限。工作失敗時先保留系統訊息及時間，再決定是否重試。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/35-restore-user-disk/assets/screenshots/6.35-02-profile-restore-success.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：背景工作顯示 user03 覆寫使用者資料成功"><img src="manual/06-vm-vdi-backup/35-restore-user-disk/assets/screenshots/6.35-02-profile-restore-success.jpg" width="1366" height="247" alt="背景工作顯示 user03 覆寫使用者資料成功" loading="lazy"></a><figcaption>圖 6.35-2　本次工作以「覆寫使用者資料」呈現，可依 <code>user03</code> 與開始時間對照。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/35-restore-user-disk/assets/screenshots/6.35-03-profile-after-restore.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：還原後的 user03 私有磁碟資訊顯示 2 GB 與無雲桌面綁定"><img src="manual/06-vm-vdi-backup/35-restore-user-disk/assets/screenshots/6.35-03-profile-after-restore.jpg" width="1366" height="750" alt="還原後的 user03 私有磁碟資訊顯示 2 GB 與無雲桌面綁定" loading="lazy"></a><figcaption>圖 6.35-3　本例查核了磁碟摘要及綁定欄位。實際檔案內容、還原至替代磁碟及有綁定時的操作條件，未在本例驗證。</figcaption></figure>`,
+  },
+  {
+    id: "6.36", number: "6.36.", title: "新增排程備份", level: 2,
+    keywords: "建立排程 僅一次 每月相對日期 快照保留 NAS RD user03",
+    lead: "建立排程規則，設定執行日期、快照保留期限及備份項目。",
+    body: `<p>先建立排程規則，再指定要備份的雲主機與使用者磁碟。本例在 <code>192.168.95.130</code> 使用 <a href="#6.25">6.25 的 NAS</a>，以 <code>Manual-6-36</code> 示範於 <code>2026/12/31 03:00</code> 執行一次，快照保留 <code>1 天</code>，項目為 <code>RD</code> 及 <code>user03</code>。設定前先確認備份目的地、可寫入狀態與容量，並核對 AcroFlex 的系統日期和時間。</p>
+<h2>設定排程類型、時段及快照保留</h2>
+<p>在 <strong>資料保全 → 備份 → 備份排程 → 動作 → 建立排程</strong> 開啟「建立排程規則」。用 <strong>排程名稱</strong> 辨識規則，在 <strong>描述</strong> 記錄用途。</p>
+<div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">排程類型</th><th scope="col">設定方式</th></tr></thead><tbody><tr><th scope="row">僅一次</th><td>指定執行日期與開始時間，適合只需執行一次的備份。</td></tr><tr><th scope="row">每天</th><td>每天在指定時間或時段執行。</td></tr><tr><th scope="row">每週</th><td>在 <strong>每週間隔</strong> 勾選星期，再設定當日的時間條件。</td></tr><tr><th scope="row">每月</th><td>在 <strong>每月間隔</strong> 選擇月中的日期，再設定當日的時間條件。</td></tr><tr><th scope="row">每月（相對日期）</th><td>在 <strong>每月（相對）區間</strong> 選擇序位與星期，例如「第一個」與「星期一」。</td></tr></tbody></table></div>
+<p><strong>開始日期</strong> 是規則起始日，<strong>每天開始時間</strong> 是符合條件當日的起始時間。重複排程的 <strong>間隔</strong> 設為「無」時，每個符合條件的日期在開始時間執行一次。選擇間隔後，從開始時間起依間隔執行，超過 <strong>每天結束時間</strong> 就不再觸發當日作業。</p>
+<p>在 <strong>快照保留</strong> 可選 <strong>永久保留</strong>，或取消勾選後按「小時」或「天」設定有限期限。永久保留的快照沒有自動到期的期限。有限期限的快照依壽命處理，應在資源的 <strong>快照層列表</strong> 核對到期值。到期清除的實際時點仍須依部署與工作結果查核。</p>
+<ol><li>填入 <code>Manual-6-36</code>，選 <strong>僅一次</strong>，將開始日期設為 <code>2026/12/31</code>，每天開始時間設為 <code>03:00</code>。</li><li>本例沿用畫面中的每天結束時間 <code>23:59</code>。描述填入 <code>第六章排程備份示範</code>，取消勾選 <strong>永久保留</strong>，保留設為 <code>1 天</code>。</li><li>核對欄位後按 <strong>確認</strong>，進入「建立排程項目」。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/36-create-scheduled-backup/assets/screenshots/6.36-01-create-rule.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：建立備份排程表單顯示 Manual-6-36 的單次日期、開始時間及保留設定"><img src="manual/06-vm-vdi-backup/36-create-scheduled-backup/assets/screenshots/6.36-01-create-rule.jpg" width="950" height="739" alt="建立備份排程表單顯示 Manual-6-36 的單次日期、開始時間及保留設定" loading="lazy"></a><figcaption>圖 6.36-1　設定規則時先比對日期、時間、描述及保留單位。</figcaption></figure>
+<h2>加入雲主機與使用者磁碟</h2>
+<ol><li>在 <strong>雲主機</strong> 頁籤，勾選左側「可排程的項目列表」的 <code>RD</code>，按 <strong>加入已選項目</strong>，核對右側「已排程的列表」。</li><li>切到 <strong>使用者磁碟</strong> 頁籤，核對擁有者及描述，勾選 <code>user03</code> 後按 <strong>加入已選項目</strong>，確認右側出現 <code>user03</code>。</li><li>按 <strong>確認</strong>。回「備份排程」核對名稱、<strong>啟用</strong>、項目數量及 <strong>易讀解析</strong>。本例啟用為「是」，雲主機與使用者磁碟各 <code>1</code> 筆，規則摘要為「僅一次」與 <code>2026/12/31 03:00 至 23:59</code>。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/36-create-scheduled-backup/assets/screenshots/6.36-02-add-rd.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：建立排程項目的雲主機頁籤已加入 RD"><img src="manual/06-vm-vdi-backup/36-create-scheduled-backup/assets/screenshots/6.36-02-add-rd.jpg" width="1174" height="446" alt="建立排程項目的雲主機頁籤已加入 RD" loading="lazy"></a><figcaption>圖 6.36-2　在右側核對雲主機 <code>RD</code>。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/36-create-scheduled-backup/assets/screenshots/6.36-03-add-user03.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：建立排程項目的使用者磁碟頁籤已加入 user03"><img src="manual/06-vm-vdi-backup/36-create-scheduled-backup/assets/screenshots/6.36-03-add-user03.jpg" width="1174" height="446" alt="建立排程項目的使用者磁碟頁籤已加入 user03" loading="lazy"></a><figcaption>圖 6.36-3　在使用者磁碟頁籤右側核對 <code>user03</code>。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/36-create-scheduled-backup/assets/screenshots/6.36-04-created.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：新增後備份排程列表顯示 Manual-6-36 和兩類項目數量"><img src="manual/06-vm-vdi-backup/36-create-scheduled-backup/assets/screenshots/6.36-04-created.jpg" width="1366" height="377" alt="新增後備份排程列表顯示 Manual-6-36 和兩類項目數量" loading="lazy"></a><figcaption>圖 6.36-4　建立後核對 <code>Manual-6-36</code> 及兩類項目數字。畫面可見操作完成的通知。</figcaption></figure>
+<p>本例驗證規則及目標已儲存，驗證時尚未到達排程日期。實際執行須在 <strong>備份任務</strong> 核對排程工作，再比對備份管理及來源快照。後續規則與項目修改見 <a href="#6.37">6.37</a> 及 <a href="#6.38">6.38</a>。</p>`,
+  },
+  {
+    id: "6.37", number: "6.37.", title: "修改排程備份規則", level: 2,
+    keywords: "修改規則 開始日期 易讀解析 描述 保留期限 每週間隔",
+    lead: "修改排程時間、描述及快照保留期限，重新開啟規則查核。",
+    body: `<p>本例修改 <a href="#6.36">6.36 建立的 <code>Manual-6-36</code></a>，將開始時間由 <code>03:00</code> 改為 <code>04:00</code>、保留期限由 <code>1 天</code> 改為 <code>2 天</code>，並更新描述。項目清單由 <a href="#6.38">6.38</a> 的入口管理。</p>
+<h2>開啟規則並核對變更範圍</h2>
+<ol><li>在 <strong>資料保全 → 備份 → 備份排程</strong> 勾選唯一要調整的規則。核對名稱、啟用狀態、原描述及 <strong>易讀解析</strong>。</li><li>按 <strong>動作 → 規則</strong>，核對表單名稱。更換排程類型時，應一併檢查下列欄位。</li></ol>
+<div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">類型</th><th scope="col">要一起核對的欄位</th></tr></thead><tbody><tr><th scope="row">僅一次</th><td>開始日期與開始時間。</td></tr><tr><th scope="row">每天</th><td>開始日期、每天開始／結束時間及間隔。間隔為「無」時，在符合規則的日期只於開始時間執行一次。</td></tr><tr><th scope="row">每週</th><td>共同時段設定及 <strong>每週間隔</strong> 的星期。</td></tr><tr><th scope="row">每月</th><td>共同時段設定及 <strong>每月間隔</strong> 的月中日期。</td></tr><tr><th scope="row">每月（相對日期）</th><td>共同時段設定及 <strong>每月（相對）區間</strong> 的序位與星期。</td></tr></tbody></table></div>
+<h2>儲存並重新查看</h2>
+<ol><li>本例保留「僅一次」與 <code>2026/12/31</code>，將 <strong>每天開始時間</strong>改為 <code>04:00</code>、<strong>描述</strong>改為 <code>第六章排程備份示範（已修改）</code>。</li><li>在 <strong>快照保留</strong> 核對 <strong>永久保留</strong>未勾選，將保留改為 <code>2 天</code>。選擇有限期限時應同時核對數值與單位。若改採永久保留，須考量持續累積的容量。</li><li>按 <strong>確認</strong>。回清單核對新描述與 <code>2026/12/31 04:00 至 23:59</code>，兩類項目仍各 <code>1</code> 筆。</li><li>重新開啟 <strong>動作 → 規則</strong> 核對確已儲存 <code>2 天</code>。查閱完可按 <strong>取消</strong>，避免再次送出。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/37-edit-scheduled-backup-rule/assets/screenshots/6.37-01-edited-rule.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：修改排程備份表單顯示 04:00 及兩天保留"><img src="manual/06-vm-vdi-backup/37-edit-scheduled-backup-rule/assets/screenshots/6.37-01-edited-rule.jpg" width="950" height="739" alt="修改排程備份表單顯示 04:00 及兩天保留" loading="lazy"></a><figcaption>圖 6.37-1　核對開始時間、新描述與 <code>2 天</code> 的保留條件。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/37-edit-scheduled-backup-rule/assets/screenshots/6.37-02-updated-list.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：清單出現排程規則更新訊息與 Manual-6-36"><img src="manual/06-vm-vdi-backup/37-edit-scheduled-backup-rule/assets/screenshots/6.37-02-updated-list.jpg" width="1366" height="377" alt="清單出現排程規則更新訊息與 Manual-6-36" loading="lazy"></a><figcaption>圖 6.37-2　更新通知及列表可用來核對規則。保留期限應重新開啟規則表單查閱。</figcaption></figure>
+<p>本例重新開啟表單後查到 <code>2 天</code>，當時未達應執行時間。既有備份與快照應回查備份管理及各資源清單，依顯示的時間與保留值判讀。</p>`,
+  },
+  {
+    id: "6.38", number: "6.38.", title: "修改排程備份項目", level: 2,
+    keywords: "加入已選項目 移除已選項目 雲主機 使用者磁碟 RD user03",
+    lead: "核對左右清單，移除 RD 並保留 user03 的私有磁碟。",
+    body: `<p>本例調整 <code>Manual-6-36</code> 的備份對象，從 <a href="#6.36">6.36 建立的項目</a> 中移除雲主機 <code>RD</code>，保留 <code>user03</code> 的私有磁碟。移除仍需保護的資源前，先確認後續由哪一條規則或手動作業接手。</p>
+<h2>開啟項目並比對左右清單</h2>
+<ol><li>在 <strong>資料保全 → 備份 → 備份排程</strong> 核對規則名稱及項目數量，勾選正確的 <code>Manual-6-36</code>。</li><li>按 <strong>動作 → 項目</strong>，核對視窗為「修改排程項目（Manual-6-36）」。在 <strong>雲主機</strong> 或 <strong>使用者磁碟</strong> 頁籤中分別核對來源。</li><li>如要加入資源，從左側 <strong>可排程的項目列表</strong> 勾選、按 <strong>加入已選項目</strong>。如要移除資源，從右側 <strong>已排程的列表</strong> 勾選、按 <strong>移除已選項目</strong>。同一資源可能同時出現在兩側，須核對勾選位置。</li></ol>
+<h2>移除 RD 並驗證 user03</h2>
+<ol><li>在 <strong>雲主機</strong> 頁籤的右側勾選 <code>RD</code>，按 <strong>移除已選項目</strong>，核對右側已不再列出 <code>RD</code>。</li><li>切至 <strong>使用者磁碟</strong>，確認右側仍有 <code>user03</code>。如需改動使用者磁碟，也以擁有者與描述比對後再加入或移除。</li><li>按 <strong>確認</strong>、回列表核對。本例 <code>Manual-6-36</code> 的雲主機為 <code>0</code>、使用者磁碟為 <code>1</code>。可重開 <strong>項目</strong> 核對實際名單。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/38-edit-scheduled-backup-items/assets/screenshots/6.38-01-remove-rd.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：修改排程項目中右側選取 RD 並可移除已選項目"><img src="manual/06-vm-vdi-backup/38-edit-scheduled-backup-items/assets/screenshots/6.38-01-remove-rd.jpg" width="1174" height="446" alt="修改排程項目中右側選取 RD 並可移除已選項目" loading="lazy"></a><figcaption>圖 6.38-1　從 <strong>已排程的列表</strong> 選取 <code>RD</code> 後執行移除。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/38-edit-scheduled-backup-items/assets/screenshots/6.38-02-keep-user03.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：使用者磁碟頁籤右側仍列出 user03"><img src="manual/06-vm-vdi-backup/38-edit-scheduled-backup-items/assets/screenshots/6.38-02-keep-user03.jpg" width="1174" height="446" alt="使用者磁碟頁籤右側仍列出 user03" loading="lazy"></a><figcaption>圖 6.38-2　送出前分別核對兩個頁籤。本例保留 <code>user03</code>。</figcaption></figure>
+<p>變更項目後，舊備份是否仍可用應查閱目前備份空間的紀錄。若只需暫停整條規則，可以使用 <a href="#6.39">6.39 的停用功能</a>。</p>`,
+  },
+  {
+    id: "6.39", number: "6.39.", title: "啟用/停用排程備份", level: 2,
+    keywords: "啟用 停用 暫停 安全性 原則 易讀解析 備份任務",
+    lead: "切換排程備份的啟用狀態，並在清單核對結果。",
+    body: `<p>以 <code>Manual-6-36</code> 示範暫停後續備份，再重新啟用。此例沿用 <a href="#6.38">6.38 修改後的清單</a>，雲主機 <code>0</code> 筆、使用者磁碟 <code>1</code> 筆。停用前先核對資源是否需要替代保護。重新啟用前核對日期、時段、項目及備份空間。</p>
+<h2>切換狀態</h2>
+<ol><li>在 <strong>資料保全 → 備份 → 備份排程</strong> 核對規則名稱、目前 <strong>啟用</strong> 狀態與 <strong>易讀解析</strong>，僅勾選預定操作的規則。</li><li>選 <strong>動作 → 安全性 / 原則</strong>，再按 <strong>停用</strong> 或 <strong>啟用</strong>。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/39-toggle-scheduled-backup/assets/screenshots/6.39-01-security-menu.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：備份排程的安全性原則子選單顯示啟用與停用"><img src="manual/06-vm-vdi-backup/39-toggle-scheduled-backup/assets/screenshots/6.39-01-security-menu.jpg" width="1366" height="392" alt="備份排程的安全性原則子選單顯示啟用與停用" loading="lazy"></a><figcaption>圖 6.39-1　在 <strong>安全性 / 原則</strong> 選擇動作，儲存後以列表的 <strong>啟用</strong> 欄核對。</figcaption></figure>
+<h2>核對列表與後續作業</h2>
+<ol><li>等系統完成變更，再查同一列。<strong>啟用</strong>顯示「否」表示停用，顯示「是」表示啟用。本例核對「是 → 否 → 是」，最後再次設為「否」，項目數量保持 <code>0</code> 和 <code>1</code>。</li><li>確認下一次備份時，將 <strong>啟用</strong> 和 <strong>易讀解析</strong> 一起檢視。若有正在執行的工作，應到 <strong>備份任務</strong> 查閱工作本身的狀態。既有備份則在各資源的備份管理頁核對。</li></ol>
+<p>本例驗證的是狀態切換，實際執行結果須於排程時間後查閱。如果後續不再使用這條規則，依 <a href="#6.40">6.40 刪除排程備份</a> 管理。</p>`,
+  },
+  {
+    id: "6.40", number: "6.40.", title: "刪除排程備份", level: 2,
+    keywords: "刪除排程 Manual-6-36 既有備份 Auto Backup 快照",
+    lead: "刪除指定的排程備份規則，並核對規則、既有備份及來源快照。",
+    body: `<p>刪除適用於不再需要的排程規則。刪除後，系統不再依這條規則觸發新的備份。</p>
+<p class="callout">執行前先記錄規則條件及目標，並確認替代保護安排。若只需暫停，見 <a href="#6.39">6.39 啟用/停用排程備份</a>。</p>
+<h2>核對規則並刪除</h2>
+<ol><li>在 <strong>資料保全 → 備份 → 備份排程</strong> 找到 <code>Manual-6-36</code>。本例已停用，<strong>雲主機</strong>為 <code>0</code>、<strong>使用者磁碟</strong>為 <code>1</code>。可從 <strong>項目</strong> 核對剩餘的 <code>user03</code>，並檢查當下有無作業需要保留。</li><li>只勾選該規則，選 <strong>動作 → 刪除</strong>。在「刪除排程」視窗核對規則名稱 <code>Manual-6-36</code>。若清單與確認視窗的對象不符，按 <strong>取消</strong> 重新查核。</li><li>確認可以撤除規則後，按 <strong>刪除</strong>。等介面回報，再以列表核對。</li></ol>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/06-vm-vdi-backup/40-delete-scheduled-backup/assets/screenshots/6.40-01-delete-confirm.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：刪除排程確認視窗顯示 Manual-6-36"><img src="manual/06-vm-vdi-backup/40-delete-scheduled-backup/assets/screenshots/6.40-01-delete-confirm.jpg" width="530" height="210" alt="刪除排程確認視窗顯示 Manual-6-36" loading="lazy"></a><figcaption>圖 6.40-1　只在確認視窗列出預定刪除的規則時送出。</figcaption></figure>
+<h2>查核規則與既有資料</h2>
+<ol><li>核對 <code>Manual-6-36</code> 已從列表移除。本例原有的 <code>Month_Backup</code>、<code>Week_Backup</code>、<code>Day_Backup</code> 仍在。必要時用 <strong>動作 → 重新整理</strong> 再查一次。</li><li>若須保留既有的復原能力，在 <strong>備份管理</strong> 核對相關資源的備份狀態與時間，再到來源檢視必要的快照。本例刪除後，仍可查到 <code>user03</code> 先前的手動備份 <code>2026/12/04 23:54:56</code>，及來源端 <code>2026/12/04 23:54:22</code> 的 <code>Auto : Backup</code> 快照。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/40-delete-scheduled-backup/assets/screenshots/6.40-02-deleted-list.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：刪除示範規則後只列出原有的三筆備份排程"><img src="manual/06-vm-vdi-backup/40-delete-scheduled-backup/assets/screenshots/6.40-02-deleted-list.jpg" width="1366" height="377" alt="刪除示範規則後只列出原有的三筆備份排程" loading="lazy"></a><figcaption>圖 6.40-2　目標規則已移除，其餘規則仍列在清單。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/40-delete-scheduled-backup/assets/screenshots/6.40-03-existing-backup.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：刪除規則後使用者磁碟備份管理仍可查閱 user03 既有備份"><img src="manual/06-vm-vdi-backup/40-delete-scheduled-backup/assets/screenshots/6.40-03-existing-backup.jpg" width="1366" height="374" alt="刪除規則後使用者磁碟備份管理仍可查閱 user03 既有備份" loading="lazy"></a><figcaption>圖 6.40-3　到備份端核對既有的手動備份紀錄。</figcaption></figure>
+<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/40-delete-scheduled-backup/assets/screenshots/6.40-04-existing-snapshot.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：刪除規則後 user03 快照清單仍可見 Auto Backup"><img src="manual/06-vm-vdi-backup/40-delete-scheduled-backup/assets/screenshots/6.40-04-existing-snapshot.jpg" width="1030" height="728" alt="刪除規則後 user03 快照清單仍可見 Auto Backup" loading="lazy"></a><figcaption>圖 6.40-4　回來源核對 <code>Auto : Backup</code> 快照。本例刪除的示範規則尚未到執行日期，沒有由它產生的版本可比對。</figcaption></figure>`,
+  },
+  { id: "7", number: "7.", title: "停電防護系統", level: 1, keywords: "停電 防護 UPS USHA SNMP 電源", lead: "說明停電防護的處置順序、UPS 設定與狀態核對。", body: `<h2>章節導覽</h2>
+<h3>停電防護與 UPS</h3><p>了解停電與復電時的處置，設定 UPS 位址，並在管理介面核對已儲存的設定與 UPS 狀態。</p>
+<ul class="chapter-directory" data-start="1"></ul>` },
   // BEGIN generated chapters 7.1–7.3
   {
     id: "7.1", number: "7.1.", title: "停電防護說明", level: 2,
@@ -2048,8 +2491,641 @@ const chapters = [
     body: "<p>本節以 2026 年 12 月 4 日測試環境的管理畫面，說明如何從「停電防護」頁與「超融合主機雲」頁核對 UPS 設定和當下讀值。本次檢查的目標是確認 <code>192.168.92.178</code> 已設定進系統；沒有執行斷電或復電測試。</p>\n<h2>一、核對停電防護設定</h2>\n<p>登入 AcroFlex Client，選取「資料保全 → 停電防護」。檢查摘要中的 <strong>類別</strong>、<strong>不斷電系統 IP</strong>、<strong>觸發斷電通知前的延遲時間 (秒)</strong>，以及 <strong>主機重啟後自動恢復暫停的桌面</strong>。</p>\n<figure class=\"figure-card manual-screenshot compact-screenshot\"><a href=\"manual/07-power-outage-protection/assets/screenshots/7.1-7.3-01-pfp-configured-20261204.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：停電防護摘要顯示 SNMP、UPS IP、延遲時間及自動恢復設定\"><img src=\"manual/07-power-outage-protection/assets/screenshots/7.1-7.3-01-pfp-configured-20261204.png\" alt=\"停電防護摘要顯示 SNMP、UPS IP、延遲時間及自動恢復設定\" loading=\"lazy\"></a><figcaption>圖 7.3-1　設定頁顯示 SNMP、<code>192.168.92.178</code>、60 秒及「是」。這些值可用於核對設定已保存，不等於已驗證實際停電處置。</figcaption></figure>\n<h2>二、核對主機雲的 UPS 資訊</h2>\n<p>在左側主功能選取「基礎架構」，開啟「超融合主機雲 → 主機雲資訊」。查看頁面下方的「不斷電系統資訊」區塊；同時確認目前檢視的是正確的主機雲。</p>\n<figure class=\"figure-card manual-screenshot compact-screenshot\"><a href=\"manual/07-power-outage-protection/03-check-power-outage-protection/assets/screenshots/7.3-01-cluster-ups-status-20261204.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：超融合主機雲的不斷電系統資訊顯示 UPS IP、延遲、電池狀態、剩餘電量與已供電時間\"><img src=\"manual/07-power-outage-protection/03-check-power-outage-protection/assets/screenshots/7.3-01-cluster-ups-status-20261204.png\" alt=\"超融合主機雲的不斷電系統資訊顯示 UPS IP、延遲、電池狀態、剩餘電量與已供電時間\" loading=\"lazy\"></a><figcaption>圖 7.3-2　主機雲頁面的「不斷電系統資訊」。當下畫面顯示 IP <code>192.168.92.178</code>、延遲 60 秒、電池狀態「電池正常」、剩餘電量 100%、已供電時間 0 秒。</figcaption></figure>\n<div class=\"table-scroll\"><table class=\"feature-table\"><thead><tr><th scope=\"col\">欄位</th><th scope=\"col\">本次畫面讀值</th><th scope=\"col\">判讀方式</th></tr></thead><tbody><tr><th scope=\"row\">不斷電系統 IP</th><td><code>192.168.92.178</code></td><td>與停電防護設定頁相同，確認主機雲目前顯示指定的 UPS 位址。</td></tr><tr><th scope=\"row\">觸發斷電通知前的延遲時間 (秒)</th><td>60</td><td>與設定頁一致；這是設定值，不是本次量測的反應時間。</td></tr><tr><th scope=\"row\">電池狀態</th><td>電池正常</td><td>當下管理介面的狀態文字。</td></tr><tr><th scope=\"row\">剩餘電量</th><td>100%</td><td>當下管理介面的讀值，會隨 UPS 狀態改變。</td></tr><tr><th scope=\"row\">已供電時間 (秒)</th><td>0</td><td>當下管理介面的讀值；本次未做斷電測試。</td></tr></tbody></table></div>\n<h2>本次確認結果</h2>\n<p>兩個管理頁面都顯示 <code>192.168.92.178</code> 與 60 秒，且「停電防護」頁的自動恢復選項顯示「是」，符合本次設定目標。主機雲另顯示 UPS 的當下電池讀值；這些讀值不能代替停電、封存、關機與復電的端到端測試。</p>\n<p>日後若兩頁 IP 或延遲不一致，先確認是否位於同一個主機雲，再重新載入頁面並記錄畫面時間與內容；若仍不一致，交由系統管理員檢查 USHA 卡、管理網路及相關事件記錄。不要為了核對設定而直接中斷市電。</p>",
   },
   // END generated chapters 7.1–7.3
-  { id: "8", number: "8.", title: "其他設定", level: 1, keywords: "其他 設定 系統", lead: "本章收錄未歸類於其他章節的系統設定。", body: `<div class="empty-state">內容準備中。</div>` },
-  { id: "9", number: "9.", title: "附錄", level: 1, keywords: "附錄 名詞 常見問題", lead: "本章收錄名詞解釋、參考資訊與補充資料。", body: `<div class="empty-state">內容準備中。</div>` }
+  {
+    id: "8", number: "8.", title: "其他設定", level: 1,
+    keywords: "其他 設定 系統 AcroGateway 閘道",
+    lead: "管理 AcroGateway，設定電子郵件、蜂鳴器、Syslog 與 SNMP 監控。",
+    body: `<h2>章節導覽</h2>
+<h3>AcroGateway</h3><p>查閱閘道的建立及電源操作，管理 IP、DHCP、轉送埠號和虛擬機器資源，並確認選定閘道後再刪除。</p>
+<ul class="chapter-directory" data-start="1"></ul>
+<h3>電子郵件通知</h3><p>設定通知資料、管理啟用狀態，並以測試郵件確認設定。</p>
+<ul class="chapter-directory" data-start="12"></ul>
+<h3>蜂鳴器與系統日誌</h3><p>管理蜂鳴器的啟用狀態，並查閱、新增或刪除 Syslog 伺服器。</p>
+<ul class="chapter-directory" data-start="17"></ul>
+<h3>SNMP 與 SNMP Trap</h3><p>設定 SNMP，啟用 Trap 回報，並管理接收回報的目標。</p>
+<ul class="chapter-directory" data-start="21"></ul>
+<h3>授權與用戶端版本</h3><p>查閱功能啟用狀態與授權數，了解如何升級授權，以及在回報問題時取得用戶端版本。</p>
+<ul class="chapter-directory" data-start="25"></ul>`,
+  },
+  {
+    id: "8.1", number: "8.1.", title: "AcroGateway說明", level: 2,
+    keywords: "閘道 防火牆 WAN LAN DHCP RDP AcroViewer 虛擬交換器",
+    lead: "AcroGateway 是在 AcroFlex 上執行的虛擬機器，提供防火牆與 IP 分享功能。它以外部及內部的虛擬交換器連接兩側網路。管理員可在 AcroFlex Client 管理閘道電源、網路與服務設定。",
+    body: `<h2>外部網路與內部網路</h2>
+<div class="table-scroll"><table class="feature-table">
+  <thead><tr><th scope="col">介面</th><th scope="col">用途</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">外部設定</th><td>連接上游網路，作用類似 IP 分享器的 WAN。設定包括外部 IP、遮罩、上游閘道和 DNS。</td></tr>
+    <tr><th scope="row">內部設定</th><td>連接雲主機或雲桌面的內部網路，作用類似 LAN。設定內部 IP 及遮罩後，可依部署需求在這個網路使用 AcroGateway 的 DHCP。</td></tr>
+  </tbody>
+</table></div>
+<p>在 AcroFlex Client 選 <strong>其它 → AcroGateway</strong>，按閘道名稱開啟詳情。以 <a href="#8.3" aria-label="8.3 新增一台 AcroGateway">8.3</a> 建立的 <code>Manual-GW-8</code> 為例，外部交換器為 <code>vSwitch1_VLAN0</code>，內部為 <code>vSwitch3_VLAN0</code>。<strong>主機狀態</strong> 表示虛擬機的電源狀態。確認主機開機且 <strong>服務狀態</strong> 為「就緒」後，才能修改閘道的網路設定。</p>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/01-acrogateway-overview/assets/screenshots/8.1-01-gateway-overview.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟 Manual-GW-8 詳情截圖"><img src="manual/08-other-settings/01-acrogateway-overview/assets/screenshots/8.1-01-gateway-overview.jpg" width="685" height="510" alt="Manual-GW-8 詳情顯示服務未就緒、主機關機及外部交換器" loading="lazy"></a>
+  <figcaption>圖 8.1-1　新建立的 <code>Manual-GW-8</code> 已可查看詳情。此時主機為「關機」、服務「未就緒」。圖中顯示外部交換器，向下捲動可查內部交換器。</figcaption>
+</figure>
+<h2>安全連線如何使用 AcroGateway</h2>
+<p>受 AcroFlex 安全連線管理的對外 RDP 連線，需先由使用者通過網頁或 AcroViewer 認證。此機制由 AcroFlex 管理防火牆規則，並以登入時的來源 IP 限定該用戶端。流量由外部服務位址與埠號進入，再轉送到對應的內部雲主機或雲桌面。使用前須核對目標位址、轉送配置與部署的安全連線條件，並依實際環境驗證認證與防火牆行為。</p>
+<p>可從 <a href="#8.2">8.2 AcroGateway列表說明</a> 查閱閘道。<a href="#8.3">建立新閘道</a>後，先依 <a href="#8.4">8.4 開機</a>。確認服務就緒後，再設定 <a href="#8.5">8.5 閘道 IP</a>、<a href="#8.6">8.6 DHCP</a> 與 <a href="#8.7">8.7 轉送埠號</a>。</p>`,
+  },
+  {
+    id: "8.2", number: "8.2.", title: "AcroGateway列表說明", level: 2,
+    keywords: "閘道列表 關機 未就緒 主機狀態 服務狀態 重新整理",
+    lead: "在 AcroFlex Client 選「其它 → AcroGateway」。列表用於辨識閘道、查看電源與服務狀態，或開啟指定閘道的詳情。",
+    body: `<div class="table-scroll"><table class="feature-table">
+  <thead><tr><th scope="col">欄位</th><th scope="col">判讀方式</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">名稱</th><td>閘道識別名稱。按名稱，例如 <code>manu_test</code>，可開啟該閘道的詳情。</td></tr>
+    <tr><th scope="row">服務狀態</th><td>顯示閘道服務是否就緒。本例為「未就緒」。</td></tr>
+    <tr><th scope="row">主機狀態</th><td>顯示 AcroGateway 虛擬機器的電源狀態，本例為「關機」。</td></tr>
+    <tr><th scope="row">描述</th><td>顯示建立或修改閘道時填寫的辨識文字，本例為 <code>an acrogateway for Manu</code>。</td></tr>
+  </tbody>
+</table></div>
+<figure class="figure-card manual-screenshot">
+  <a href="manual/08-other-settings/02-acrogateway-list/assets/screenshots/8.2-01-gateway-list.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟 AcroGateway 列表截圖"><img src="manual/08-other-settings/02-acrogateway-list/assets/screenshots/8.2-01-gateway-list.jpg" width="1115" height="241" alt="AcroGateway 列表顯示 manu_test 的名稱、服務狀態、主機狀態與描述" loading="lazy"></a>
+  <figcaption>圖 8.2-1　先用名稱和描述確認對象，再分別閱讀服務與電源欄位。左側核取方塊用於選取清單列，按名稱則進入詳情。</figcaption>
+</figure>
+<h2>查看詳情與重新整理</h2>
+<ol>
+  <li>按要管理的閘道名稱，核對詳情標題及 <strong>基本資料</strong>。</li>
+  <li>閘道詳情的 <strong>動作</strong> 選單會依主機狀態提供對應操作。網路交換器、IP、DHCP 與轉送資訊在詳情頁查閱。</li>
+  <li>回到列表可用 <strong>動作 → 重新整理</strong> 更新狀態。欄首的欄位設定和欄寬控制可用於調整表格。列表沒有閘道時，先確認目前管理的 AcroFlex 系統，再判斷是否需<a href="#8.3">建立新閘道</a>。</li>
+</ol>
+<p>空列表會顯示「找不到閘道伺服器。」新增閘道後，先確認名稱及描述已出現在列表，再各自核對主機與服務狀態。<a href="#8.3">8.3 新增一台 AcroGateway</a> 的圖 8.3-2 顯示新建的 <code>Manual-GW-8</code> 初始為「關機」及「未就緒」。</p>`,
+  },
+  {
+    id: "8.3", number: "8.3.", title: "新增一台AcroGateway(閘道)", level: 2,
+    keywords: "建立新閘道 新增 AcroGateway 虛擬交換器 外部網路 內部網路 WAN LAN",
+    lead: "新增閘道前，先確認哪一個虛擬交換器連往上游，哪一個連往要由閘道服務的雲主機或雲桌面。",
+    body: `<p>以下以 <code>Manual-GW-8</code> 示範。圖中的交換器名稱取自測試環境。</p>
+<h2>填寫建立新閘道表單</h2>
+<ol>
+  <li>在 <strong>其它 → AcroGateway</strong> 的列表頁，選 <strong>動作 → 建立新閘道</strong>。</li>
+  <li>填寫名稱與描述，再分別選擇外部及內部交換器。</li>
+</ol>
+<div class="table-scroll"><table class="feature-table">
+  <thead><tr><th scope="col">欄位</th><th scope="col">填寫方式</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">閘道名稱</th><td>必填。此表單允許 3–20 字元，範例為 <code>Manual-GW-8</code>。使用便於在列表辨識的名稱。</td></tr>
+    <tr><th scope="row">描述</th><td>補充管理用途，最多 80 字元。範例為 <code>第八章閘道示範</code>。</td></tr>
+    <tr><th scope="row">外部網路</th><td>選擇連往上游的虛擬交換器，作用類似 WAN。範例為 <code>vSwitch1_VLAN0</code>。</td></tr>
+    <tr><th scope="row">內部網路</th><td>選擇受服務的內部虛擬交換器，作用類似 LAN。範例為 <code>vSwitch3_VLAN0</code>。啟用 DHCP 後，閘道在這個內部網路配發位址。</td></tr>
+  </tbody>
+</table></div>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/03-create-acrogateway/assets/screenshots/8.3-01-create-gateway.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟建立新閘道表單"><img src="manual/08-other-settings/03-create-acrogateway/assets/screenshots/8.3-01-create-gateway.jpg" width="500" height="488" alt="建立新閘道的表單顯示名稱、描述及外部與內部網路" loading="lazy"></a>
+  <figcaption>圖 8.3-1　輸入 <code>Manual-GW-8</code> 與描述，核對兩個交換器的用途後按 <strong>確認</strong>。</figcaption>
+</figure>
+<h2>核對建立結果及後續設定</h2>
+<ol>
+  <li>完成填寫後按 <strong>確認</strong>。回<a href="#8.2">列表</a>核對新名稱與描述，再按名稱查看詳情，確認 <strong>虛擬交換器</strong> 分別對應預定的外部和內部網路。</li>
+  <li>依 <a href="#8.4">8.4 開機</a>。確認 <strong>主機狀態</strong> 為「開機」且 <strong>服務狀態</strong> 為「就緒」後，再依 <a href="#8.5">8.5 設定閘道 IP</a>、<a href="#8.6">8.6 設定 DHCP</a> 及 <a href="#8.7">8.7 設定轉送埠號</a> 完成網路配置。</li>
+  <li>在安排的維護時段核對要使用的服務。列表出現新閘道可用來核對建立結果，轉送與位址配發須另確認。</li>
+</ol>
+<figure class="figure-card manual-screenshot">
+  <a href="manual/08-other-settings/03-create-acrogateway/assets/screenshots/8.3-02-gateway-created.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟新增後的閘道列表"><img src="manual/08-other-settings/03-create-acrogateway/assets/screenshots/8.3-02-gateway-created.jpg" width="1100" height="280" alt="Manual-GW-8 建立後出現在 AcroGateway 列表，初始為關機和未就緒" loading="lazy"></a>
+  <figcaption>圖 8.3-2　建立成功後，列表已出現 <code>Manual-GW-8</code>，初始為「關機」及「未就緒」。按閘道名稱可核對已選擇的虛擬交換器。</figcaption>
+</figure>`,
+  },
+  {
+    id: "8.4", number: "8.4.", title: "啟動一台AcroGateway", level: 2,
+    keywords: "開機 啟動 主機狀態 服務狀態 就緒 Ready 記錄",
+    lead: "啟動 AcroGateway，核對主機與服務狀態，再開始網路設定。",
+    body: `<p>依 <a href="#8.3">8.3 建立新閘道</a> 後，先核對外部與內部交換器，再開機。若是既有閘道，開機前也要核對現有 IP、DHCP 和轉送配置，確認原有服務可在目前網路上啟動。</p>
+<h2>啟動閘道</h2>
+<ol>
+  <li>在 <strong>其它 → AcroGateway</strong> 按目標名稱。確認詳情標題是要啟動的閘道，且 <strong>主機狀態</strong> 為「關機」。本例使用 <code>manu_875</code>。</li>
+  <li>選 <strong>動作 → 開機</strong>。按下 <strong>開機</strong> 後，AcroFlex Client 會直接送出命令。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/04-start-acrogateway/assets/screenshots/8.4-01-power-on-manu-875.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：manu_875 關機時的動作選單顯示開機可用、關機停用"><img src="manual/08-other-settings/04-start-acrogateway/assets/screenshots/8.4-01-power-on-manu-875.jpg" width="675" height="296" alt="manu_875 關機時的動作選單顯示開機可用、關機停用" loading="lazy"></a>
+  <figcaption>圖 8.4-1　<code>manu_875</code> 關機時，<strong>動作</strong> 選單中的 <strong>開機</strong> 可用，<strong>關機</strong> 呈灰色。</figcaption>
+</figure>
+<h2>查核主機與服務</h2>
+<ol>
+  <li>送出命令後重新整理閘道詳情，先確認 <strong>主機狀態</strong> 變為「開機」。</li>
+  <li>查看 <strong>服務狀態</strong> 是否顯示「就緒」。主機已開機但服務仍未就緒時，先等待服務啟動，再重新整理確認。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/04-start-acrogateway/assets/screenshots/8.4-02-gateway-ready.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：manu_875 啟動後的基本資料顯示服務就緒、主機開機"><img src="manual/08-other-settings/04-start-acrogateway/assets/screenshots/8.4-02-gateway-ready.jpg" width="675" height="268" alt="manu_875 啟動後的基本資料顯示服務就緒、主機開機" loading="lazy"></a>
+  <figcaption>圖 8.4-2　重新整理後，<code>manu_875</code> 的 <strong>主機狀態</strong> 為「開機」，<strong>服務狀態</strong> 為「就緒」。兩個欄位分別顯示虛擬機器電源與閘道服務狀態。</figcaption>
+</figure>
+<p>兩個條件均達成後，可繼續設定 <a href="#8.5">8.5 閘道 IP</a>、<a href="#8.6">8.6 DHCP</a> 與 <a href="#8.7">8.7 轉送埠號</a>。依維護需求，再從用戶端核對連線、位址配發或安全轉送。</p>
+<h2>狀態未更新時</h2>
+<ul>
+  <li>若訊息面板顯示「成功」，但重新整理後主機仍為「關機」，開啟下方 <strong>記錄</strong>，用閘道名稱及時間查閱開機紀錄。</li>
+  <li>若主機已開機但服務持續「未就緒」，查看操作訊息，並核對虛擬交換器和現有網路設定。</li>
+</ul>`,
+  },
+  {
+    id: "8.5", number: "8.5.", title: "修改閘道IP設定", level: 2,
+    keywords: "閘道 IP 外部設定 內部設定 IP 位置 遮罩 DNS 虛擬交換器",
+    lead: "在閘道開機且服務就緒後，設定內外部網路位址。",
+    body: `<p>AcroGateway 必須開機且服務就緒，才能修改並儲存閘道 IP 設定。在 <strong>其它 → AcroGateway</strong> 按閘道名稱，確認 <strong>主機狀態</strong> 為「開機」、<strong>服務狀態</strong> 為「就緒」（Ready），再到 <strong>閘道 IP 設定</strong>。若閘道仍關機或服務未就緒，先依 <a href="#8.4">8.4 開機</a> 處理。變更 IP 可能中斷經由該閘道的連線，請先記錄原值並安排維護時段。</p>
+<h2>核對兩側交換器並輸入位址</h2>
+<p>本例使用已開機且服務就緒的測試閘道 <code>manu_875</code>。先在 <strong>閘道 IP 設定</strong> 核對 <strong>外部設定</strong> 與 <strong>內部設定</strong> 的虛擬交換器。圖中的外部交換器為 <code>vSwitch1_VLAN0</code>，內部交換器為 <code>vSwitch2_VLAN0</code>。在實際部署中，應使用管理員分配且確認無衝突的位址。</p>
+<div class="table-scroll">
+  <table class="feature-table"><thead><tr><th scope="col">區域</th><th scope="col">欄位</th><th scope="col">範例與用途</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">外部設定</th><td><strong>IP 位置</strong></td><td><code>192.168.95.136</code>，AcroGateway 外部介面的位址。</td></tr>
+      <tr><th scope="row">外部設定</th><td><strong>遮罩</strong></td><td><code>255.255.248.0</code>，用來判斷外部介面所在的子網路。</td></tr>
+      <tr><th scope="row">外部設定</th><td><strong>閘道</strong></td><td><code>192.168.88.1</code>，外部介面使用的上游閘道。</td></tr>
+      <tr><th scope="row">外部設定</th><td><strong>DNS</strong></td><td>第一欄填測試值 <code>8.8.8.8</code>，將既有的 <code>168.95.1.1</code> 保留在第二欄。</td></tr>
+      <tr><th scope="row">內部設定</th><td><strong>IP 位置</strong></td><td><code>192.168.151.1</code>，AcroGateway 在內部網路上的位址。本例也是 <a href="#8.6">8.6 DHCP</a> 提供給用戶端的預設閘道。</td></tr>
+      <tr><th scope="row">內部設定</th><td><strong>遮罩</strong></td><td><code>255.255.255.0</code>，範例內部網段為 <code>192.168.151.0/24</code>。</td></tr>
+    </tbody>
+  </table>
+</div>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/05-edit-acrogateway-ip/assets/screenshots/8.5-01-external-ip-saved.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：manu_875 的外部設定讀回測試 IP、遮罩、上游閘道及兩筆 DNS"><img src="manual/08-other-settings/05-edit-acrogateway-ip/assets/screenshots/8.5-01-external-ip-saved.jpg" width="670" height="363" alt="manu_875 的外部設定讀回測試 IP、遮罩、上游閘道及兩筆 DNS" loading="lazy"></a>
+  <figcaption>圖 8.5-1　重開詳情後，外部設定顯示 IP <code>192.168.95.136</code>、遮罩 <code>255.255.248.0</code>、上游閘道 <code>192.168.88.1</code>，以及依序填寫的兩筆 DNS。</figcaption>
+</figure>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/05-edit-acrogateway-ip/assets/screenshots/8.5-02-internal-ip-saved.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：manu_875 的內部設定讀回內部 IP 和遮罩，底部顯示儲存設定按鈕"><img src="manual/08-other-settings/05-edit-acrogateway-ip/assets/screenshots/8.5-02-internal-ip-saved.jpg" width="670" height="281" alt="manu_875 的內部設定讀回內部 IP 和遮罩，底部顯示儲存設定按鈕" loading="lazy"></a>
+  <figcaption>圖 8.5-2　內部設定讀回 IP <code>192.168.151.1</code> 與遮罩 <code>255.255.255.0</code>。區塊底部的 <strong>儲存設定</strong> 一次送出閘道的外部與內部設定。</figcaption>
+</figure>
+<h2>儲存後核對</h2>
+<ol>
+  <li>輸入需要修改的欄位，核對兩側 IP、遮罩及外部閘道、DNS，再按 <strong>閘道 IP 設定</strong> 區塊底部的 <strong>儲存設定</strong>。若要放棄編輯，在同一區塊按 <strong>取消</strong>。</li>
+  <li>查看訊息面板。本次調整 DNS 順序後，AcroFlex Client 回報「設定 RD Gateway IP」成功。</li>
+  <li>重新載入閘道詳情，確認 <strong>主機狀態</strong> 仍為「開機」、<strong>服務狀態</strong> 仍為「就緒」，並核對兩側設定與虛擬交換器。本次讀回結果如圖 8.5-1 和圖 8.5-2。</li>
+  <li>後續設定 <a href="#8.6">8.6 DHCP</a> 時，讓配發參數與本例的內部 IP 及遮罩一致。在維護時段另從用戶端核對連線與 DNS 解析。</li>
+</ol>`,
+  },
+  {
+    id: "8.6", number: "8.6.", title: "修改DHCP 設定", level: 2,
+    keywords: "DHCP 伺服器 網段 遮罩 閘道 DNS 租約 配發範圍",
+    lead: "在閘道開機且服務就緒後，設定 DHCP 配發參數。",
+    body: `<p>AcroGateway 的 DHCP 伺服器會向內部網路的用戶端配發 IP 位址、子網路遮罩、預設閘道與 DNS。設定前先查閱 <a href="#8.5">8.5 的內部 IP 和遮罩</a>，確認配發範圍不會與已分配的靜態位址重疊，並確認同一網路上的 DHCP 服務由預定的閘道負責。</p>
+<h2>填寫 DHCP 區塊</h2>
+<ol>
+  <li>在 <strong>其它 → AcroGateway</strong> 開啟 <code>manu_875</code>。確認 <strong>主機狀態</strong> 顯示「開機」、<strong>服務狀態</strong> 顯示「就緒」，才能修改並儲存 <strong>DHCP 設定</strong>。若條件未達成，先依 <a href="#8.4">8.4 開機</a> 處理。</li>
+  <li>核對本例的內部虛擬交換器為 <code>vSwitch2_VLAN0</code>，內部介面為 <code>192.168.151.1/24</code>。在 <strong>DHCP 設定</strong> 輸入下列測試值。</li>
+  <li>確認由這台閘道負責配發位址後，在 <strong>DHCP</strong> 這一列勾選 <strong>啟用</strong>。</li>
+</ol>
+<div class="table-scroll">
+  <table class="feature-table"><thead><tr><th scope="col">欄位</th><th scope="col">範例與用途</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><strong>網段</strong></th><td><code>192.168.151.0</code>，內部網路的網路位址。</td></tr>
+      <tr><th scope="row"><strong>遮罩</strong></th><td><code>255.255.255.0</code>。與網段合用，界定用戶端的子網路範圍。</td></tr>
+      <tr><th scope="row"><strong>閘道</strong></th><td><code>192.168.151.1</code>，配給用戶端的預設閘道，也就是本例的 AcroGateway 內部 IP。</td></tr>
+      <tr><th scope="row"><strong>DNS</strong></th><td>第一欄填 <code>8.8.8.8</code>，第二欄留空。用戶端以配發的 DNS 位址解析名稱。</td></tr>
+      <tr><th scope="row"><strong>IP 起始位置 / IP 結束位置</strong></th><td>左欄填 <code>192.168.151.11</code>，右欄填 <code>192.168.151.30</code>。含首尾共 <code>30 − 11 + 1 = 20</code> 個位址。配發範圍須避開閘道 IP。</td></tr>
+    </tbody>
+  </table>
+</div>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/06-edit-acrogateway-dhcp/assets/screenshots/8.6-01-dhcp-test-values.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：manu_875 的 DHCP 表單已勾選啟用，並填入測試網段、遮罩、閘道、DNS 與配發範圍"><img src="manual/08-other-settings/06-edit-acrogateway-dhcp/assets/screenshots/8.6-01-dhcp-test-values.jpg" width="670" height="336" alt="manu_875 的 DHCP 表單已勾選啟用，並填入測試網段、遮罩、閘道、DNS 與配發範圍" loading="lazy"></a>
+  <figcaption>圖 8.6-1　送出前確認 <strong>啟用</strong> 已勾選，並核對起訖位址 <code>192.168.151.11</code> 和 <code>192.168.151.30</code>。</figcaption>
+</figure>
+<h2>儲存與核對配發</h2>
+<ol>
+  <li>確認各欄位後，按 <strong>DHCP 設定</strong> 區塊底部的 <strong>儲存設定</strong>。送出前若要放棄編輯，在同一區塊按 <strong>取消</strong>。</li>
+  <li>查看訊息面板，確認「設定 RD Gateway DHCP」顯示「成功」。重新載入閘道詳情，再核對 <strong>啟用</strong> 和各欄位。本次重新載入後已讀回相同設定，且閘道仍為開機、服務仍就緒。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/06-edit-acrogateway-dhcp/assets/screenshots/8.6-02-dhcp-save-success.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：AcroFlex Client 訊息面板顯示設定 RD Gateway DHCP 成功"><img src="manual/08-other-settings/06-edit-acrogateway-dhcp/assets/screenshots/8.6-02-dhcp-save-success.jpg" width="408" height="78" alt="AcroFlex Client 訊息面板顯示設定 RD Gateway DHCP 成功" loading="lazy"></a>
+  <figcaption>圖 8.6-2　訊息面板顯示「設定 RD Gateway DHCP」成功。接著重新載入詳情，核對啟用狀態和已儲存的參數。</figcaption>
+</figure>
+<p>若需確認實際配發，讓一台接在內部交換器上的測試用戶端取得 DHCP 租約，確認分配的位址在範例範圍內，遮罩、預設閘道及 DNS 也符合設定。若結果不同，依序核對用戶端的虛擬交換器、現有租約，以及同一網路是否有其他 DHCP 來源。</p>`,
+  },
+  {
+    id: "8.7", number: "8.7.", title: "修改轉送埠號設定", level: 2,
+    keywords: "轉送埠號 TCP RDP 安全連線 外部 IP 內部起始 IP",
+    lead: "在閘道開機且服務就緒後，設定外部服務端點的 TCP 埠轉送。",
+    body: `<p>用這組設定建立外部服務端點與內部雲主機或雲桌面的對應，供 AcroFlex 安全連線保護的 RDP 使用。套用前確認外部位址及 TCP 埠已配給本部署，並核對每組內部 IP 及埠號實際對應的目標。若目標使用 <a href="#8.6">8.6 的 DHCP 設定</a> 取得 IP，須確認租約更新後仍能維持正確的對應。另須核對預定的驗證及安全閘道機制。</p>
+<h2>填寫轉送埠號設定</h2>
+<p>AcroGateway 必須開機且服務就緒，才能修改並儲存轉送埠號。本例在 <strong>其它 → AcroGateway</strong> 開啟 <code>manu_875</code>，確認 <strong>主機狀態</strong> 為「開機」、<strong>服務狀態</strong> 為「就緒」，再開啟 <strong>轉送埠號設定</strong>。若條件未達成，先依 <a href="#8.4">8.4 開機</a> 處理。</p>
+<p>本例以 <code>59.110.120.18</code> 作為示範用外部 IP。內部目標一共 20 個，對應 <a href="#8.6">8.6 的 DHCP 測試範圍</a> <code>192.168.151.11</code> 至 <code>192.168.151.30</code>。</p>
+<div class="table-scroll">
+  <table class="feature-table"><thead><tr><th scope="col">欄位</th><th scope="col">範例與用途</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><strong>外部 IP</strong></th><td><code>59.110.120.18</code>，文件示範值。正式設定時填入 AcroFlex 對外服務的位址，並核對 <a href="#8.5">8.5</a> 的閘道外部介面。</td></tr>
+      <tr><th scope="row"><strong>外部起始埠號</strong></th><td><code>10001</code>，第一組的對外 TCP 埠。</td></tr>
+      <tr><th scope="row"><strong>內部起始 IP</strong></th><td><code>192.168.151.11</code>，第一組規則的內部目標位址。</td></tr>
+      <tr><th scope="row"><strong>內部起始埠號</strong></th><td><code>20001</code>，第一組規則的內部 TCP 埠。</td></tr>
+      <tr><th scope="row"><strong>埠數</strong></th><td><code>20</code>，表示從起始值依序對應 20 組。每下一組的外部埠、內部 IP 和內部埠各加 1。</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="table-scroll">
+  <table class="feature-table"><thead><tr><th scope="col">組次</th><th scope="col">外部端點</th><th scope="col">轉送目的地</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">第 1 組</th><td><code>59.110.120.18:10001</code></td><td><code>192.168.151.11:20001</code></td></tr>
+      <tr><th scope="row">第 2 組</th><td><code>59.110.120.18:10002</code></td><td><code>192.168.151.12:20002</code></td></tr>
+      <tr><th scope="row">第 20 組</th><td><code>59.110.120.18:10020</code></td><td><code>192.168.151.30:20020</code></td></tr>
+    </tbody>
+  </table>
+</div>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/07-edit-acrogateway-port-forwarding/assets/screenshots/8.7-01-forward-test-values.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：manu_875 的轉送埠號表單已填入示範外部 IP、內外起始埠號、內部起始 IP 與埠數"><img src="manual/08-other-settings/07-edit-acrogateway-port-forwarding/assets/screenshots/8.7-01-forward-test-values.jpg" width="670" height="295" alt="manu_875 的轉送埠號表單已填入示範外部 IP、內外起始埠號、內部起始 IP 與埠數" loading="lazy"></a>
+  <figcaption>圖 8.7-1　<code>manu_875</code> 的實機表單已填入五個測試值。畫面停在按 <strong>儲存設定</strong> 前。</figcaption>
+</figure>
+<h2>儲存與確認安全連線</h2>
+<ol>
+  <li>正式套用前，以起始值加上「埠數 − 1」核對末組。本例外部末埠為 <code>10020</code>，內部末組為 <code>192.168.151.30:20020</code>。確認目標都在預定網段，且外部埠未與既有服務重疊。</li>
+  <li>使用正式配置時，按本區塊的 <strong>儲存設定</strong>，再重新開啟詳情核對。圖 8.7-1 的範例只用於展示填寫結果。</li>
+  <li>正式部署的使用者經網頁或 AcroViewer 認證後，才啟用對應規則，且來源 IP 限於登入時的 IP。部署檢查應涵蓋認證、來源 IP 限制與閒置停用，閒置時間以 15 分鐘為驗證基準，並依實際環境核對。</li>
+</ol>`,
+  },
+  {
+    id: "8.8", number: "8.8.", title: "修改AcroGateway的資源", level: 2,
+    keywords: "修改 Gateway 資源 CPU 核數 記憶體 預設執行主機 限制 CPU 時脈",
+    lead: "在閘道關機時修改資源，儲存後開機查核。",
+    body: `<p>AcroGateway 的名稱、描述、預設執行主機和運算資源都可從 <strong>動作 → 修改</strong> 調整。修改前須確認主機已關機。既有閘道若仍在提供服務，先安排維護時段並依 <a href="#8.9">8.9 正常關機</a> 停止閘道。</p>
+<h2>開啟修改 Gateway 表單</h2>
+<ol>
+  <li>在 <strong>其它 → AcroGateway</strong> 開啟目標閘道。本例使用 <code>namu_875</code>，在 <strong>基本資料</strong> 確認 <strong>主機狀態</strong> 為「關機」。</li>
+  <li>選 <strong>動作 → 修改</strong>。在表單核對原有的 <strong>預設執行主機</strong>、<strong>CPU 核數</strong> 與 <strong>記憶體 (MB)</strong>。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/08-edit-acrogateway-resources/assets/screenshots/8.8-01-edit-menu-stopped.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：namu_875 關機時，動作選單中的修改可用"><img src="manual/08-other-settings/08-edit-acrogateway-resources/assets/screenshots/8.8-01-edit-menu-stopped.jpg" width="675" height="290" alt="namu_875 關機時，動作選單中的修改可用" loading="lazy"></a>
+  <figcaption>圖 8.8-1　確認閘道已關機，再從 <strong>動作</strong> 選單選 <strong>修改</strong>。</figcaption>
+</figure>
+<h2>指定預設執行主機並調整資源</h2>
+<p>選擇具有足夠可用資源的執行主機。以下數值取自本次的測試閘道。</p>
+<div class="table-scroll">
+  <table class="feature-table"><thead><tr><th scope="col">欄位</th><th scope="col">本次填寫值與用途</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><strong>名稱</strong></th><td>沿用 <code>namu_875</code>。此名稱用於辨識列表和開機記錄中的閘道。</td></tr>
+      <tr><th scope="row"><strong>預設執行主機</strong></th><td>由「無」改為 <code>AcroFlex-132</code>。這個欄位用於設定下次開機的偏好主機。</td></tr>
+      <tr><th scope="row"><strong>描述</strong></th><td><code>手冊 8.8 預設主機測試</code>，用於辨識維護目的。</td></tr>
+      <tr><th scope="row"><strong>CPU 核數</strong></th><td>由 <code>2</code> 改為 <code>4</code>。此測試表單接受 <code>1</code> 或偶數，上限為 <code>16</code>。</td></tr>
+      <tr><th scope="row"><strong>記憶體 (MB)</strong></th><td>由 <code>2048</code> 改為 <code>4096</code>。依表單允許範圍及目標主機的資源填寫。</td></tr>
+      <tr><th scope="row"><strong>限制 CPU 時脈</strong> 與 <strong>CPU 時脈（MHz）</strong></th><td>勾選 <strong>限制 CPU 時脈</strong>，再填 <code>2400</code>。未勾選時使用自動時脈模式。</td></tr>
+    </tbody>
+  </table>
+</div>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/08-edit-acrogateway-resources/assets/screenshots/8.8-02-preferred-host-form.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：修改 Gateway 表單選取 AcroFlex-132，填入 4 核 CPU、4096 MB 記憶體與 2400 MHz 時脈"><img src="manual/08-other-settings/08-edit-acrogateway-resources/assets/screenshots/8.8-02-preferred-host-form.jpg" width="500" height="632" alt="修改 Gateway 表單選取 AcroFlex-132，填入 4 核 CPU、4096 MB 記憶體與 2400 MHz 時脈" loading="lazy"></a>
+  <figcaption>圖 8.8-2　核對下拉選單已選 <code>AcroFlex-132</code>，並檢查 CPU 與記憶體數值，再按 <strong>確認</strong>。</figcaption>
+</figure>
+<h2>讀回設定並查核實際執行主機</h2>
+<ol>
+  <li>按 <strong>確認</strong> 後，查看「雲主機設定已更新」的回報。</li>
+  <li>重新載入閘道詳情，在關機時核對 <strong>基本資料</strong>。本次讀回預設執行主機 <code>AcroFlex-132</code>、<code>4</code> 核 CPU、<code>4096 MB</code> 記憶體，以及 <code>2400 MHz</code> 時脈。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/08-edit-acrogateway-resources/assets/screenshots/8.8-03-preferred-host-saved.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：重新載入關機中的 namu_875，基本資料讀回 AcroFlex-132 與測試資源值"><img src="manual/08-other-settings/08-edit-acrogateway-resources/assets/screenshots/8.8-03-preferred-host-saved.jpg" width="670" height="414" alt="重新載入關機中的 namu_875，基本資料讀回 AcroFlex-132 與測試資源值" loading="lazy"></a>
+  <figcaption>圖 8.8-3　重新載入後，<strong>預設執行主機</strong> 仍顯示 <code>AcroFlex-132</code>，可據此確認設定已儲存。</figcaption>
+</figure>
+<ol start="3">
+  <li>依 <a href="#8.4">8.4 開機</a> 啟動閘道，確認 <strong>主機狀態</strong> 為「開機」、<strong>服務狀態</strong> 為「就緒」。</li>
+  <li>開啟下方 <strong>記錄</strong>，以閘道名稱和本次開機時間查找對應紀錄。<code>namu_875</code> 的開機紀錄顯示實際執行主機為 <code>AcroFlex-132</code>。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/08-edit-acrogateway-resources/assets/screenshots/8.8-04-preferred-host-ready.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：namu_875 開機後服務就緒，基本資料仍顯示 AcroFlex-132 為預設執行主機"><img src="manual/08-other-settings/08-edit-acrogateway-resources/assets/screenshots/8.8-04-preferred-host-ready.jpg" width="670" height="414" alt="namu_875 開機後服務就緒，基本資料仍顯示 AcroFlex-132 為預設執行主機" loading="lazy"></a>
+  <figcaption>圖 8.8-4　開機後先核對服務已就緒，再從記錄確認實際執行位置。</figcaption>
+</figure>
+<figure class="figure-card manual-screenshot">
+  <a href="manual/08-other-settings/08-edit-acrogateway-resources/assets/screenshots/8.8-05-preferred-host-log.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：開機記錄中的訊息以 AcroFlex-132:namu_875 開頭"><img src="manual/08-other-settings/08-edit-acrogateway-resources/assets/screenshots/8.8-05-preferred-host-log.jpg" width="1175" height="175" alt="開機記錄中的訊息以 AcroFlex-132:namu_875 開頭" loading="lazy"></a>
+  <figcaption>圖 8.8-5　同一時段的記錄顯示 <code>AcroFlex-132:namu_875</code>，可用主機與閘道名稱核對本次啟動位置。</figcaption>
+</figure>`,
+  },
+  {
+    id: "8.9", number: "8.9.", title: "關閉一台AcroGateway", level: 2,
+    keywords: "關機 正常關閉 維護 主機狀態 服務狀態 未就緒",
+    lead: "送出正常關機命令，確認閘道停止提供服務。",
+    body: `<p>在 AcroFlex Client，透過 <strong>動作 → 關機</strong> 正常關閉 AcroGateway。關機前先盤點依賴該閘道的內部用戶端、外部 RDP、轉送及 DHCP。安排維護時段並通知受影響的使用者，確認需持續運作的服務已有替代路徑。</p>
+<h2>送出正常關機</h2>
+<ol>
+  <li>在 <strong>其它 → AcroGateway</strong> 開啟測試閘道 <code>manu_875-88</code>。確認 <strong>主機狀態</strong> 為「開機」、<strong>服務狀態</strong> 為「就緒」。</li>
+  <li>打開 <strong>動作</strong> 選單，核對詳情左上角的閘道名稱，再按 <strong>關機</strong>。此範例的介面會直接送出正常關機命令。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/09-shut-down-acrogateway/assets/screenshots/8.9-01-shutdown-menu.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：manu_875-88 開機時的動作選單，關機按鈕可用"><img src="manual/08-other-settings/09-shut-down-acrogateway/assets/screenshots/8.9-01-shutdown-menu.jpg" width="674" height="278" alt="manu_875-88 開機時的動作選單，關機按鈕可用" loading="lazy"></a>
+  <figcaption>圖 8.9-1　<code>manu_875-88</code> 開機時，<strong>動作</strong> 選單中的 <strong>關機</strong> 可用，可從這裡送出正常關機命令。</figcaption>
+</figure>
+<h2>確認關機完成</h2>
+<ol>
+  <li>查看訊息面板。本次「關機」操作顯示「成功」。</li>
+  <li>重新整理閘道詳情，確認 <strong>主機狀態</strong> 已變為「關機」，並核對 <strong>服務狀態</strong>。本次重新整理後顯示「未就緒」。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/09-shut-down-acrogateway/assets/screenshots/8.9-02-gateway-stopped.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：manu_875-88 正常關機後顯示主機關機、服務未就緒"><img src="manual/08-other-settings/09-shut-down-acrogateway/assets/screenshots/8.9-02-gateway-stopped.jpg" width="674" height="269" alt="manu_875-88 正常關機後顯示主機關機、服務未就緒" loading="lazy"></a>
+  <figcaption>圖 8.9-2　重新整理後，<code>manu_875-88</code> 的 <strong>主機狀態</strong> 為「關機」，<strong>服務狀態</strong> 為「未就緒」。</figcaption>
+</figure>
+<p>若關機長時間未完成，先查看訊息面板和 <strong>記錄</strong>，再依 <a href="#8.10">8.10 強制關閉</a> 評估後續處置。維護完成後，如需重新提供服務，依 <a href="#8.4">8.4 啟動</a> 確認主機開機且服務就緒。</p>`,
+  },
+  {
+    id: "8.10", number: "8.10.", title: "強制關閉一台AcroGateway", level: 2,
+    keywords: "斷電 強制關閉 強制關機 AcroGateway RDP 轉送 DHCP",
+    lead: "核對服務影響及斷電入口，確認強制關閉後的主機狀態。",
+    body: `<p>AcroFlex Client 的 <strong>斷電</strong> 會強制關閉 AcroGateway，可能立即中斷 RDP、轉送及 DHCP 服務，也可能中止尚未完成的儲存作業。只有在 <a href="#8.9">8.9 正常關機</a> 無法完成，且已確認影響範圍與維護安排後，才考慮使用。</p>
+<h2>核對目標與斷電入口</h2>
+<ol>
+  <li>在 <strong>其它 → AcroGateway</strong> 開啟目標閘道，確認名稱與 <strong>主機狀態</strong>。若已顯示「關機」，結束操作。</li>
+  <li>本例依 <a href="#8.4">8.4 啟動</a> 啟動測試閘道 <code>manu_875-88</code>，等 <strong>主機狀態</strong> 為「開機」、<strong>服務狀態</strong> 為「就緒」（圖 8.10-1）。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/10-force-shut-down-acrogateway/assets/screenshots/8.10-01-gateway-ready.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：manu_875-88 啟動後，主機狀態顯示開機、服務狀態顯示就緒"><img src="manual/08-other-settings/10-force-shut-down-acrogateway/assets/screenshots/8.10-01-gateway-ready.jpg" width="674" height="269" alt="manu_875-88 啟動後，主機狀態顯示開機、服務狀態顯示就緒" loading="lazy"></a>
+  <figcaption>圖 8.10-1　開啟選單前，先從基本資料核對閘道名稱與主機狀態。本例顯示主機「開機」、服務「就緒」。</figcaption>
+</figure>
+<ol start="3">
+  <li>開啟 <strong>動作</strong> 選單，辨識 <strong>斷電</strong>。此版本按下 <strong>斷電</strong> 便直接送出命令。若仍在核對影響，先關閉選單。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/10-force-shut-down-acrogateway/assets/screenshots/8.10-02-power-off-menu.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：已開機的 manu_875-88 動作選單顯示關機和斷電入口"><img src="manual/08-other-settings/10-force-shut-down-acrogateway/assets/screenshots/8.10-02-power-off-menu.jpg" width="674" height="268" alt="已開機的 manu_875-88 動作選單顯示關機和斷電入口" loading="lazy"></a>
+  <figcaption>圖 8.10-2　<strong>斷電</strong> 位於 <strong>關機</strong> 下方。畫面停在送出前，示範閘道仍在運作。</figcaption>
+</figure>
+<h2>查核實際執行結果</h2>
+<p>實際執行後，查看訊息面板，再重新整理閘道詳情。<strong>主機狀態</strong> 顯示「關機」且 <strong>服務狀態</strong> 顯示「未就緒」時，表示閘道已停止運作。若仍顯示「開機」，先查閱同一時段的 <strong>記錄</strong>。需要恢復服務時，依 <a href="#8.4">8.4 啟動</a> 核對開機與就緒狀態，再從用戶端檢查受影響的連線。</p>`,
+  },
+  {
+    id: "8.11", number: "8.11.", title: "刪除一台AcroGateway", level: 2,
+    keywords: "刪除閘道器 退役 移除 找不到閘道伺服器 服務移交",
+    lead: "確認刪除對象並從 AcroGateway 列表核對移除結果。",
+    body: `<p>刪除已退役的 AcroGateway 前，先確認依賴它的雲主機、雲桌面及用戶端已改用替代網路路徑，並記錄需要保留的虛擬交換器、IP、DHCP、埠轉送及安全連線設定。服務移交完成後，依 <a href="#8.9">8.9 關機</a> 正常關閉目標閘道。</p>
+<h2>開啟刪除確認</h2>
+<ol>
+  <li>在 <strong>其它 → AcroGateway</strong> 開啟目標閘道。本例為 <code>manu_875-88</code>。先核對名稱和描述，確認 <strong>主機狀態</strong> 已變為「關機」。</li>
+  <li>選 <strong>動作 → 刪除</strong>，開啟「刪除閘道器」視窗。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/11-delete-acrogateway/assets/screenshots/8.11-01-delete-menu.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：manu_875-88 詳情的動作選單，底部顯示刪除入口"><img src="manual/08-other-settings/11-delete-acrogateway/assets/screenshots/8.11-01-delete-menu.jpg" width="674" height="269" alt="manu_875-88 詳情的動作選單，底部顯示刪除入口" loading="lazy"></a>
+  <figcaption>圖 8.11-1　核對詳情左上角的名稱後，從 <strong>動作</strong> 選單選 <strong>刪除</strong>。</figcaption>
+</figure>
+<ol start="3">
+  <li>將提示中的完整名稱與預定刪除的閘道比對。確認為 <code>manu_875-88</code>，且需要保留的設定已有紀錄後，再按 <strong>刪除</strong>。若名稱或服務影響仍需核對，按 <strong>取消</strong> 返回詳情。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/11-delete-acrogateway/assets/screenshots/8.11-02-delete-manu-875-88.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：刪除閘道器視窗顯示要刪除 manu_875-88 並提供取消與刪除按鈕"><img src="manual/08-other-settings/11-delete-acrogateway/assets/screenshots/8.11-02-delete-manu-875-88.jpg" width="498" height="156" alt="刪除閘道器視窗顯示要刪除 manu_875-88 並提供取消與刪除按鈕" loading="lazy"></a>
+  <figcaption>圖 8.11-2　確認視窗明確列出將刪除的閘道名稱 <code>manu_875-88</code>。</figcaption>
+</figure>
+<h2>查核列表與服務移交</h2>
+<ol>
+  <li>查看訊息面板。本次 AcroFlex Client 顯示「刪除雲主機／雲桌面」及「成功」。</li>
+  <li>回到 <strong>AcroGateway</strong> 列表並重新整理，確認目標已移除。如果原先有其他閘道，逐一核對仍顯示在列表中。本次刪除的是清單中唯一一台測試閘道，重新整理後顯示「找不到閘道伺服器。」。</li>
+  <li>依實際部署核對服務是否已移交，並檢查是否還有需要清理的 IP、DHCP、轉送或安全連線設定。</li>
+</ol>
+<figure class="figure-card manual-screenshot">
+  <a href="manual/08-other-settings/11-delete-acrogateway/assets/screenshots/8.11-03-gateway-list-empty.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：刪除並重新整理後的 AcroGateway 列表顯示找不到閘道伺服器"><img src="manual/08-other-settings/11-delete-acrogateway/assets/screenshots/8.11-03-gateway-list-empty.jpg" width="1010" height="218" alt="刪除並重新整理後的 AcroGateway 列表顯示找不到閘道伺服器" loading="lazy"></a>
+  <figcaption>圖 8.11-3　重新整理後，AcroGateway 列表顯示「找不到閘道伺服器。」。</figcaption>
+</figure>`,
+  },
+  {
+    id: "8.12", number: "8.12.", title: "啟用電子郵件通知", level: 2,
+    keywords: "SMTP 啟用 寄件者 收件者 伺服器 SSL/TLS STARTTLS Outlook 告警",
+    lead: "設定 SMTP 伺服器與收件者，啟用 AcroFlex 告警郵件。",
+    body: `<p>啟用後，AcroFlex 會依系統的告警條件寄送通知。先向郵件管理員取得可從 AcroFlex 連線的 SMTP 伺服器、連接埠、寄件帳號及安全連線方式，並確認收件名單。</p>
+<h2>開啟啟用流程</h2>
+<ol><li>在 AcroFlex Client 選 <strong>其它 → 通知 → 以電子郵件</strong>，核對「電子郵件通知」的目前狀態。</li><li>選 <strong>動作 → 啟用</strong>。已有完整設定時，系統會直接送出啟用命令。首次啟用或資料不完整時，會開啟「修改電子郵件通知設定」。</li></ol>
+<h2>填寫 SMTP 與收件者</h2>
+<div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">欄位</th><th scope="col">用途與填寫方式</th></tr></thead><tbody><tr><th scope="row"><strong>SMTP 伺服器</strong></th><td>輸入郵件管理員提供的 SMTP 位址。圖中以文件用 IPv4 位址 <code>192.0.2.25</code> 示範。</td></tr><tr><th scope="row"><strong>埠號</strong></th><td>用於連線的 SMTP 埠，必須與伺服器和安全連線模式一致。圖中的 <code>587</code> 是示例。</td></tr><tr><th scope="row"><strong>寄件者帳號</strong></th><td>輸入 SMTP 使用的寄件帳號，例如 <code>notify@example.com</code>。</td></tr><tr><th scope="row"><strong>密碼</strong></th><td>SMTP 要求密碼驗證時，填寫該帳號的密碼。</td></tr><tr><th scope="row"><strong>寄件者名稱</strong></th><td>設定收件者看到的寄件顯示名稱，例如 <code>AcroFlex Notification</code>。</td></tr><tr><th scope="row"><strong>收件者 1–5</strong></th><td>「收件者 1」必填，其餘依通知名單填寫。每欄一個電子郵件地址，最多五位。</td></tr><tr><th scope="row"><strong>安全連線</strong></th><td>按 SMTP 規格選擇 <strong>SSL/TLS</strong> 或 <strong>STARTTLS</strong>。介面另有 <strong>無</strong>，應依郵件伺服器和組織安全政策選擇。</td></tr><tr><th scope="row"><strong>郵件伺服器類型</strong></th><td>依使用的郵件服務選 <strong>Outlook</strong> 或 <strong>其他</strong>，再核對所填的埠號與安全連線。</td></tr></tbody></table></div>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/08-other-settings/12-enable-email-notifications/assets/screenshots/8.12-01-email-form.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：首次啟用開啟的 SMTP 與收件者設定表單"><img src="manual/08-other-settings/12-enable-email-notifications/assets/screenshots/8.12-01-email-form.jpg" width="500" height="738" alt="首次啟用開啟的 SMTP 與收件者設定表單" loading="lazy"></a><figcaption>圖 8.12-1　表單上半部輸入 SMTP 位址、登入資訊與收件者。圖中的位址、帳號及密碼均用於操作示範。</figcaption></figure>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/08-other-settings/12-enable-email-notifications/assets/screenshots/8.12-02-email-delivery.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：郵件表單底部顯示其餘收件者、安全連線、伺服器類型、測試與套用按鈕"><img src="manual/08-other-settings/12-enable-email-notifications/assets/screenshots/8.12-02-email-delivery.jpg" width="500" height="530" alt="郵件表單底部顯示其餘收件者、安全連線、伺服器類型、測試與套用按鈕" loading="lazy"></a><figcaption>圖 8.12-2　表單底部核對收件名單及安全連線。本例選 <strong>STARTTLS</strong> 與 <strong>其他</strong>，可從同一處發送測試郵件或套用設定。</figcaption></figure>
+<h2>套用並核對</h2>
+<ol><li>如要先驗證表單中的設定，可用 <strong>傳送測試郵件</strong>，操作及收信檢查見 <a href="#8.15">8.15</a>。</li><li>核對表單後按 <strong>套用</strong>。由「啟用」進入時，設定儲存成功後，系統才繼續送出啟用命令。</li><li>回到 <strong>以電子郵件</strong>，核對「目前狀態」為「啟用」，並核對 SMTP 及收件者摘要。由 <a href="#8.15">8.15</a> 執行一次使用已儲存設定的測試。</li></ol>
+<p>圖 8.12-1 和圖 8.12-2 顯示套用前的表單。請以實際部署的 SMTP 設定啟用通知，再從測試信箱確認投遞結果。</p>`,
+  },
+  {
+    id: "8.13", number: "8.13.", title: "停用電子郵件通知", level: 2,
+    keywords: "SMTP 停用 暫停 通知 告警 寄件者 收件者",
+    lead: "暫停自動告警郵件並保留 SMTP 與收件者設定。",
+    body: `<p>維護期間如需暫停 AcroFlex 自動寄送的告警通知，可停用電子郵件通知。SMTP、寄件者及收件者設定會保留，供維護結束後重新啟用。</p>
+<h2>停用並核對設定</h2>
+<ol><li>在 <strong>其它 → 通知 → 以電子郵件</strong> 確認「目前狀態」為「啟用」。如果仍需接收告警，先確認維護期間的替代通知方式。</li><li>選 <strong>動作 → 停用</strong>。當功能為啟用時，這個動作會直接送出狀態變更。</li><li>回摘要確認「目前狀態」為「停用」，並對照「SMTP 伺服器／連接埠」、「寄件者帳號 / 名稱」、「收件者」及安全設定是否仍為原值。</li></ol>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/08-other-settings/13-disable-email-notifications/assets/screenshots/8.13-01-email-actions.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：電子郵件動作選單顯示啟用、停用、清除、發送測試和修改"><img src="manual/08-other-settings/13-disable-email-notifications/assets/screenshots/8.13-01-email-actions.jpg" width="680" height="306" alt="電子郵件動作選單顯示啟用、停用、清除、發送測試和修改" loading="lazy"></a><figcaption>圖 8.13-1　從 <strong>動作</strong> 選 <strong>停用</strong> 可暫停自動告警郵件。<strong>清除</strong> 會移除設定，其操作見 <a href="#8.14">8.14</a>。</figcaption></figure>
+<p>維護結束時，按 <a href="#8.12">8.12</a> 恢復啟用。若期間更換了 SMTP 或收件者，可先用 <a href="#8.16">8.16</a> 更新設定，再按 <a href="#8.15">8.15</a> 驗證寄送。</p>
+<p>圖 8.13-1 顯示通知已停用時的選單。</p>`,
+  },
+  {
+    id: "8.14", number: "8.14.", title: "清除電子郵件通知", level: 2,
+    keywords: "清除 移除 SMTP 寄件者 收件者 電子郵件設定",
+    lead: "清除已儲存的電子郵件通知設定，並核對通知狀態。",
+    body: `<p>改用其他告警管道或汰換 SMTP 設定時，可清除已儲存的電子郵件通知設定。</p>
+<p class="callout">清除前可記錄 SMTP 位址、埠號、寄件者、收件者及安全連線方式，日後重建時由授權人員取用 SMTP 憑證。若只需暫停通知，使用 <a href="#8.13">8.13 停用電子郵件通知</a> 即可保留設定。</p>
+<h2>開啟確認並核對結果</h2>
+<ol><li>開啟 <strong>其它 → 通知 → 以電子郵件</strong>，確認系統及目前的設定摘要。</li><li>選 <strong>動作 → 清除</strong>。在「清除電子郵件設定」視窗核對「要清除 SMTP 與收件者設定嗎？」。</li><li>確定移除後按 <strong>清除</strong>。如果仍需沿用目前設定，按 <strong>取消</strong> 返回。</li><li>清除成功後，回摘要核對狀態為「停用」、SMTP、寄件者及收件者資料已清空。日後按 <a href="#8.12">8.12</a> 重建設定、啟用並測試。</li></ol>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/08-other-settings/14-clear-email-notification-settings/assets/screenshots/8.14-01-clear-confirm.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：確認是否清除 SMTP 與收件者設定的對話框"><img src="manual/08-other-settings/14-clear-email-notification-settings/assets/screenshots/8.14-01-clear-confirm.jpg" width="500" height="158" alt="確認是否清除 SMTP 與收件者設定的對話框" loading="lazy"></a><figcaption>圖 8.14-1　<strong>清除</strong> 會送出移除設定的命令。若要保留現有設定，按 <strong>取消</strong>。</figcaption></figure>`,
+  },
+  {
+    id: "8.15", number: "8.15.", title: "發送測試電子郵件", level: 2,
+    keywords: "測試郵件 傳送 SMTP 寄件 收件信箱 投遞 隔離區",
+    lead: "以已儲存的設定或目前表單值寄送測試郵件，並確認是否到達。",
+    body: `<p>用測試郵件檢查 SMTP 設定及收件結果。送出前核對寄件帳號，以及表單或摘要中所有已填寫的收件地址。測試時請使用可由維運人員確認收信的信箱。</p>
+<h2>選擇測試入口</h2>
+<div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">入口</th><th scope="col">使用的設定</th></tr></thead><tbody><tr><th scope="row"><strong>其它 → 通知 → 以電子郵件 → 動作 → 發送測試</strong></th><td>使用 AcroFlex 已儲存的設定。</td></tr><tr><th scope="row">「修改電子郵件通知設定」底部的 <strong>傳送測試郵件</strong></th><td>使用目前填寫的 SMTP、密碼及收件者，可於 <strong>套用</strong> 前測試。測試後回表單繼續編輯或套用。</td></tr></tbody></table></div>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/08-other-settings/13-disable-email-notifications/assets/screenshots/8.13-01-email-actions.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：電子郵件動作選單的發送測試入口"><img src="manual/08-other-settings/13-disable-email-notifications/assets/screenshots/8.13-01-email-actions.jpg" width="680" height="306" alt="電子郵件動作選單的發送測試入口" loading="lazy"></a><figcaption>圖 8.15-1　<strong>發送測試</strong> 使用既有設定。準備修改 SMTP 時，改從表單底部的 <strong>傳送測試郵件</strong> 驗證新值。</figcaption></figure>
+<h2>比對介面和收信結果</h2>
+<ol><li>送出後查看 AcroFlex 訊息面板的結果。在測試信箱核對最新信件的寄件資訊及到達時間。</li><li>若介面回報失敗，先對照 SMTP 位址、埠號、安全連線方式與登入資訊，再檢查 AcroFlex 至 SMTP 的連線。</li><li>若介面回報成功但未收信，核對收件者拼字、垃圾郵件、隔離區及郵件伺服器的投遞紀錄。</li></ol>
+<p>實際投遞以測試信箱的收件結果為準。若需確認停用時能否發送測試郵件，請以可控的 SMTP 伺服器和測試信箱驗證。</p>`,
+  },
+  {
+    id: "8.16", number: "8.16.", title: "修改電子郵件通知", level: 2,
+    keywords: "修改 SMTP 埠號 密碼 收件者 SSL/TLS STARTTLS Outlook",
+    lead: "修改郵件伺服器、寄件者及收件名單，測試後套用。",
+    body: `<p>更換 SMTP、寄件帳號或收件名單時，先從 <strong>其它 → 通知 → 以電子郵件</strong> 核對目前狀態及摘要，並備妥新的設定值。修改本身會沿用當前的啟用狀態。</p>
+<h2>編輯與測試</h2>
+<ol><li>選 <strong>動作 → 修改</strong>，開啟「修改電子郵件通知設定」。</li><li>更新 <strong>SMTP 伺服器</strong>、<strong>埠號</strong>、<strong>寄件者帳號</strong> 與 <strong>寄件者名稱</strong>。SMTP 要求驗證時，輸入與帳號相符的 <strong>密碼</strong>。表單重新開啟時密碼欄會留空。若空白套用，介面會詢問是否繼續，請先與郵件管理員核對該組態是否可使用空白密碼。</li><li>更新 <strong>收件者 1–5</strong>，至少保留「收件者 1」。刪除不再接收通知的地址，再核對 <strong>安全連線</strong> 的 <strong>SSL/TLS</strong> 或 <strong>STARTTLS</strong>，以及 <strong>郵件伺服器類型</strong> 的 <strong>Outlook</strong> 或 <strong>其他</strong>。欄位用途見 <a href="#8.12">8.12</a>。</li><li>如需在儲存前驗證新值，按 <strong>傳送測試郵件</strong>，依 <a href="#8.15">8.15</a> 查核結果。完成後按 <strong>套用</strong>。</li><li>回摘要核對新值及目前狀態。若 SMTP 需要驗證，再以已儲存設定發送一次測試，核對測試信箱。</li></ol>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/08-other-settings/16-edit-email-notifications/assets/screenshots/8.16-01-edit-email.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：修改電子郵件通知設定的 SMTP、寄件者及變更後的第一位收件者"><img src="manual/08-other-settings/16-edit-email-notifications/assets/screenshots/8.16-01-edit-email.jpg" width="500" height="738" alt="修改電子郵件通知設定的 SMTP、寄件者及變更後的第一位收件者" loading="lazy"></a><figcaption>圖 8.16-1　此例將顯示名稱改為 <code>AcroFlex Operations</code>，第一位收件者改為 <code>alerts@example.com</code>。</figcaption></figure>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/08-other-settings/16-edit-email-notifications/assets/screenshots/8.16-02-edit-delivery.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：修改後的安全連線、Outlook 類型、測試及套用按鈕"><img src="manual/08-other-settings/16-edit-email-notifications/assets/screenshots/8.16-02-edit-delivery.jpg" width="500" height="530" alt="修改後的安全連線、Outlook 類型、測試及套用按鈕" loading="lazy"></a><figcaption>圖 8.16-2　表單底部示範選擇 <strong>SSL/TLS</strong> 與 <strong>Outlook</strong>。實際配置時，連接埠及安全連線須配合所使用的 SMTP 服務。兩張圖均為未套用的測試資料。</figcaption></figure>`,
+  },
+  {
+    id: "8.17", number: "8.17.", title: "啟用/停用蜂鳴器", level: 2,
+    keywords: "蜂鳴器 聲音告警 AcroCube 啟用 停用 靜音",
+    lead: "從 AcroFlex Client 查看或切換 AcroCube 的蜂鳴器告警設定。",
+    body: `<p>蜂鳴器是 AcroCube 伺服器的現場聲音告警。此頁控制所連線 AcroFlex 系統的蜂鳴器通知設定，頁面上沒有個別主機選單。操作前先確認目前所連線的系統。</p>
+<h2>切換聲音告警</h2>
+<ol><li>在 AcroFlex Client 選 <strong>其它 → 通知 → 以蜂鳴器</strong>。等設定載入後，查看 <strong>啟用</strong> 或 <strong>停用</strong> 哪一項已選取。</li><li>選取所需狀態。選擇與目前不同的選項會直接送出，頁面沒有獨立的儲存按鈕。安排靜音維護時，也應確認值班人員仍有可用的告警管道。</li><li>等設定更新後，重新開啟頁面，確認選取狀態。維護結束需要恢復聲音時，選 <strong>啟用</strong> 並再次核對。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/08-other-settings/17-toggle-buzzer/assets/screenshots/8.17-01-buzzer-state.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：蜂鳴器頁面顯示啟用與停用選項，實機目前選取啟用"><img src="manual/08-other-settings/17-toggle-buzzer/assets/screenshots/8.17-01-buzzer-state.jpg" width="860" height="265" alt="蜂鳴器頁面顯示啟用與停用選項，實機目前選取啟用" loading="lazy"></a><figcaption>圖 8.17-1　已選取的圓鈕代表目前狀態。圖中的系統已「啟用」。</figcaption></figure>
+<p>畫面可驗證通知設定。個別 AcroCube 的聲響觸發條件與其他告警的實際接收狀態，須依主機與現場的告警配置確認。</p>`,
+  },
+  {
+    id: "8.18", number: "8.18.", title: "系統日誌(Syslog)列表說明", level: 2,
+    keywords: "Syslog 系統日誌 接收端 IPv4 埠號 啟用",
+    lead: "從 Syslog 列表核對日誌接收端的 IP、埠號及啟用狀態。",
+    body: `<p>在 AcroFlex Client 選 <strong>其它 → 通知 → Syslog</strong>，開啟「系統日誌（Syslog）」。列表每列是一個遠端日誌接收端，以 IP 與埠號的組合辨識。可用列表檢查 AcroFlex 要將日誌轉送到哪些接收端。</p>
+<div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">欄位</th><th scope="col">如何閱讀</th></tr></thead><tbody><tr><th scope="row"><strong>IP</strong></th><td>Syslog 接收端的 IPv4 位址。</td></tr><tr><th scope="row"><strong>埠號</strong></th><td>該接收端所使用的接收埠。</td></tr><tr><th scope="row"><strong>啟用</strong></th><td>勾選代表這筆目標設定為啟用。切換此欄會送出狀態變更。</td></tr><tr><th scope="row"><strong>操作</strong></th><td><strong>刪除</strong> 移除這列目標。清單最左側的核取方塊用於選取列，啟用狀態在獨立欄位。</td></tr></tbody></table></div>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/08-other-settings/18-syslog-server-list/assets/screenshots/8.18-01-syslog-list.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：Syslog 列表顯示測試環境的接收端 IP、埠號、啟用和刪除控制"><img src="manual/08-other-settings/18-syslog-server-list/assets/screenshots/8.18-01-syslog-list.jpg" width="620" height="192" alt="Syslog 列表顯示測試環境的接收端 IP、埠號、啟用和刪除控制" loading="lazy"></a><figcaption>圖 8.18-1　圖中的 <code>192.168.88.156:514</code> 為測試環境已有的目標。先比對 IP 與埠號，再查同一列的啟用狀態。</figcaption></figure>
+<p>如果列表沒有目標，核對目前所連線的 AcroFlex，並依 <a href="#8.19">8.19</a> 建立所需接收端。淘汰接收端時參考 <a href="#8.20">8.20</a>。資料是否抵達須從接收端確認，傳輸協定也應與部署配置核對。</p>`,
+  },
+  {
+    id: "8.19", number: "8.19.", title: "新增系統日誌伺服器", level: 2,
+    keywords: "新增 Syslog 日誌接收端 IPv4 514",
+    lead: "新增 Syslog 接收端，並從清單和接收伺服器核對轉送設定。",
+    body: `<p>設定新的 Syslog 接收端前，請取得其 IPv4 位址及正在監聽的接收埠，並確認接收端預期由這套 AcroFlex 傳送日誌。</p>
+<h2>輸入並核對新目標</h2>
+<ol><li>開啟 <strong>其它 → 通知 → Syslog</strong>。在列表上方的 <strong>Syslog 伺服器 IP</strong> 輸入接收端位址。</li><li>輸入接收端的 <strong>埠號</strong>。此介面預填 <code>514</code>，留空也會使用 <code>514</code>。新增前比對現有列表，相同 IP 與埠號的組合不可重複。</li><li>確認位址及埠號後按 <strong>新增</strong>。這個動作會直接儲存新目標，並將新目標設為啟用。</li><li>核對新列的 IP、埠號及 <strong>啟用</strong> 狀態。在接收端依送出來源及時間查閱日誌，確認收集正常。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/08-other-settings/19-add-syslog-server/assets/screenshots/8.19-01-syslog-add.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：系統日誌列表上方填入示範 IPv4 和接收埠，新增按鈕已可使用"><img src="manual/08-other-settings/19-add-syslog-server/assets/screenshots/8.19-01-syslog-add.jpg" width="860" height="160" alt="系統日誌列表上方填入示範 IPv4 和接收埠，新增按鈕已可使用" loading="lazy"></a><figcaption>圖 8.19-1　上方輸入區為新增入口。圖中填入示範 IPv4 位址 <code>192.0.2.50</code> 與埠號 <code>514</code>，顯示按「新增」前的畫面。</figcaption></figure>
+<p>若新列已出現但收集端沒有日誌，先核對目標列為啟用，再查兩端網路、接收端監聽埠、傳輸協定及接收規則。</p>`,
+  },
+  {
+    id: "8.20", number: "8.20.", title: "刪除系統日誌伺服器", level: 2,
+    keywords: "刪除 Syslog 系統日誌 接收端 保留 替代接收端",
+    lead: "按 IP 和埠號確認目標，移除指定的 Syslog 接收端。",
+    body: `<p>從 AcroFlex 移除 Syslog 目標後，該目標不再接收這套系統後續轉送的日誌。接收端既有日誌由接收端依其保留政策管理。</p>
+<p class="callout">若這是主要稽核或告警管道，應先確認替代接收端已可使用。</p>
+<h2>核對對象並移除</h2>
+<ol><li>開啟 <strong>其它 → 通知 → Syslog</strong>。同時核對待移除列的 <strong>IP</strong> 和 <strong>埠號</strong>。同一台伺服器可能有不同接收埠。</li><li>確認目標後，在該列的 <strong>操作</strong> 欄按 <strong>刪除</strong>。此版本的列內按鈕會直接送出更新，請在按下前完成核對。</li><li>等列表更新後，確認指定的 IP 與埠號組合已移除，再核對其他必要目標仍存在且狀態正確。</li></ol>
+<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/08-other-settings/20-delete-syslog-server/assets/screenshots/8.20-01-syslog-delete-entry.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：Syslog 列表中的示範目標和同列刪除按鈕"><img src="manual/08-other-settings/20-delete-syslog-server/assets/screenshots/8.20-01-syslog-delete-entry.jpg" width="620" height="192" alt="Syslog 列表中的示範目標和同列刪除按鈕" loading="lazy"></a><figcaption>圖 8.20-1　每列右側有自己的 <strong>刪除</strong> 按鈕。圖中已選取測試環境的 <code>192.168.88.156:514</code>，顯示按「刪除」前的狀態。</figcaption></figure>
+<p>如需重新送往該接收端，依 <a href="#8.19">8.19</a> 重新新增，並在接收端確認恢復收集。</p>`,
+  },
+  {
+    id: "8.21", number: "8.21.", title: "設定SNMP", level: 2,
+    keywords: "SNMP 監聽埠 查詢 社群 Community 通訊加密 驗證 AES",
+    lead: "設定監控端查詢用的監聽埠、V1/V2 社群和 V3 憑證。",
+    body: `<p>啟用 SNMP 後，SNMP Server 或 Monitor 可向 AcroFlex 發出查詢以讀取監控資料。監控端須能連到 AcroFlex，並使用與管理介面設定一致的版本、埠號及憑證。AcroFlex 主動送出的事件通知另見 <a href="#8.22">8.22 SNMP Trap</a>。</p>
+<h2>設定查詢版本與憑證</h2>
+<ol><li>開啟 <strong>其它 → 通知 → SNMP</strong>，在上方的 <strong>SNMP 啟用</strong> 列勾選 <strong>啟用</strong>。</li><li>設定 <strong>監聽埠</strong>。圖中為 <code>161</code>，本介面在各版本欄位上方提供一個共同的監聽埠設定。監控端查詢時應使用同一個埠號。</li><li>依監控端使用的版本填寫下表。表單同時顯示 V1/V2 與 V3 的欄位。</li></ol>
+<div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">欄位</th><th scope="col">填寫方式</th></tr></thead><tbody><tr><th scope="row"><strong>協定 V1/V2 社群</strong></th><td>V1 或 V2 監控端使用的共用社群名稱（Community）。與監控端填寫的值一致。</td></tr><tr><th scope="row"><strong>協定 V3 帳號</strong></th><td>V3 監控端查詢 AcroFlex 時使用的帳號。</td></tr><tr><th scope="row"><strong>啟用驗證</strong></th><td>使用 V3 密碼驗證時勾選，並選擇驗證演算法。此版本提供 <strong>MD5</strong>、<strong>SHA</strong>、<strong>SHA-224</strong>、<strong>SHA-256</strong>、<strong>SHA-384</strong>、<strong>SHA-512</strong>。</td></tr><tr><th scope="row"><strong>驗證密碼</strong></th><td>輸入與監控端一致的文字通行片語。介面驗證要求去除首尾空白後至少 8 個字元。</td></tr><tr><th scope="row"><strong>啟用通訊加密</strong></th><td>須先啟用驗證才可勾選。依監控端支援及組織規範選 <strong>AES-128</strong>、<strong>AES-192</strong> 或 <strong>AES-256</strong>。</td></tr><tr><th scope="row"><strong>加密參數</strong></th><td>輸入與監控端一致的加密通行片語。去除首尾空白後至少 8 個字元。</td></tr></tbody></table></div>
+<figure class="figure-card manual-screenshot"><a href="manual/08-other-settings/21-configure-snmp/assets/screenshots/8.21-01-snmp-v3.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：SNMP 草稿顯示監聽埠、V1/V2 社群、V3 帳號及驗證與加密"><img src="manual/08-other-settings/21-configure-snmp/assets/screenshots/8.21-01-snmp-v3.jpg" width="1013" height="320" alt="SNMP 草稿顯示監聽埠、V1/V2 社群、V3 帳號及驗證與加密" loading="lazy"></a><figcaption>圖 8.21-1　V3 可分別設定驗證與通訊加密。圖中使用 SHA 與 AES-128 確認欄位位置，密碼欄只顯示遮罩，示範設定未儲存。</figcaption></figure>
+<h2>儲存並由監控端查核</h2>
+<ol><li>核對資料後，按上方 SNMP 區塊底部的 <strong>確認</strong>。返回頁面核對啟用狀態、監聽埠、帳號及演算法。</li><li>由授權的監控端對 AcroFlex 發起查詢，確認能讀到預期資料。若逾時，檢查目標與監聽埠是否一致、管理網路是否可達。若驗證出錯，再比對協定版本、帳號、社群或 V3 的安全設定。</li></ol>`,
+  },
+  {
+    id: "8.22", number: "8.22.", title: "啟用SNMP Trap", level: 2,
+    keywords: "SNMP Trap 啟用 引擎 ID 回報目標 事件通知",
+    lead: "啟用事件通知，並核對至少一筆有效的回報目標。",
+    body: `<p>SNMP Trap 由 AcroFlex 在符合事件條件時主動傳送給監控端。可設定多個接收端，並依目標選擇接收的事件等級及協定。監控端定期向 AcroFlex 查詢資料的設定見 <a href="#8.21">8.21</a>。</p>
+<h2>啟用並核對回報目標</h2>
+<ol><li>開啟 <strong>其它 → 通知 → SNMP</strong>，向下找到 <strong>SNMP Trap</strong>。在 <strong>SNMP Trap 啟用</strong> 這一列勾選 <strong>啟用</strong>。</li><li>核對清單中的回報目標。若尚無目標，按 <strong>新增 Trap</strong>，依 <a href="#8.23">8.23</a> 至少填妥一筆後才可確認。可在同一次編輯中完成啟用和新增。</li><li>按 <strong>SNMP Trap</strong> 區塊底部的 <strong>確認</strong>。待畫面更新，重新查閱啟用狀態、引擎 ID 與各筆回報目標。</li><li>在受控維護時段從監控端檢查符合所選等級的事件，核對來源、事件時間和接收結果。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/08-other-settings/22-enable-snmp-trap/assets/screenshots/8.22-01-trap-enable.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：SNMP Trap 草稿勾選啟用但尚無目標，確認按鈕停用"><img src="manual/08-other-settings/22-enable-snmp-trap/assets/screenshots/8.22-01-trap-enable.jpg" width="1028" height="238" alt="SNMP Trap 草稿勾選啟用但尚無目標，確認按鈕停用" loading="lazy"></a><figcaption>圖 8.22-1　勾選了 <strong>啟用</strong>，但目標列表為空，須先新增一筆有效目標才能按 <strong>確認</strong>。圖中的 <strong>引擎 ID</strong> 為測試環境顯示值。</figcaption></figure>`,
+  },
+  {
+    id: "8.23", number: "8.23.", title: "新增SNMP Trap", level: 2,
+    keywords: "新增 SNMP Trap 遠端 IP 遠端埠號 Trap 等級 權杖 V3",
+    lead: "以兩筆示範目標比較 V1/V2 與 V3 的事件等級和憑證設定。",
+    body: `<p>Trap 回報目標定義 AcroFlex 將事件通知送到哪個接收端，以及使用的協定、等級和憑證。先向監控管理員取得每台接收端的 IP、接收埠與安全設定。</p>
+<h2>在列表新增目標</h2>
+<ol><li>開啟 <strong>其它 → 通知 → SNMP</strong>，到下方 <strong>SNMP Trap</strong> 區塊。</li><li>按 <strong>新增 Trap</strong> 在列表加入一列。填入 <strong>遠端 IP</strong> 和 <strong>遠端埠號</strong>。新列帶入 <code>162</code>，實際值須與接收端一致。</li><li>在 <strong>Trap 等級</strong> 選擇 <strong>正常</strong>、<strong>警告</strong>、<strong>錯誤</strong>。可全選，也可只勾選希望該目標收到的事件。</li><li>選擇 <strong>協定</strong> 及填寫對應 <strong>憑證</strong>。<strong>V1/V2</strong> 輸入接收端約定的 <strong>V1／V2 權杖</strong>。<strong>V3</strong> 填 <strong>V3 帳號</strong>，按接收端要求啟用驗證和通訊加密，選擇演算法並輸入通行片語。啟用密碼驗證或加密時，各自的通行片語去除首尾空白後至少 8 個字元。</li><li>如要新增第二個目標，再按一次 <strong>新增 Trap</strong>。核對完整清單和全域啟用狀態，再按 Trap 區塊底部的 <strong>確認</strong> 儲存。</li></ol>
+<h2>兩筆示範資料</h2>
+<div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">欄位</th><th scope="col">目標一</th><th scope="col">目標二</th></tr></thead><tbody><tr><th scope="row">遠端 IP</th><td><code>192.0.2.61</code></td><td><code>198.51.100.62</code></td></tr><tr><th scope="row">遠端埠號</th><td><code>162</code></td><td><code>162</code></td></tr><tr><th scope="row">Trap 等級</th><td>正常、警告、錯誤</td><td>警告、錯誤</td></tr><tr><th scope="row">協定</th><td>V1/V2</td><td>V3</td></tr><tr><th scope="row">憑證範例</th><td>權杖 <code>demo-trap-legacy</code></td><td>帳號 <code>demo-trap-user</code>，啟用 SHA 驗證與 AES-128 通訊加密</td></tr></tbody></table></div>
+<figure class="figure-card manual-screenshot"><a href="manual/08-other-settings/23-add-snmp-trap-target/assets/screenshots/8.23-01-two-trap-targets.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：SNMP Trap 表單同時顯示 V1/V2 與 V3 兩筆示範目標及不同等級"><img src="manual/08-other-settings/23-add-snmp-trap-target/assets/screenshots/8.23-01-two-trap-targets.jpg" width="1219" height="483" alt="SNMP Trap 表單同時顯示 V1/V2 與 V3 兩筆示範目標及不同等級" loading="lazy"></a><figcaption>圖 8.23-1　第一列勾選全部事件等級，第二列只勾選警告及錯誤。選擇 V3 時，同列可設定帳號、驗證與加密。兩筆都是未儲存的文件用資料。</figcaption></figure>
+<p>實際儲存後，重新開啟頁面核對各列。從監控端查驗通知時，要確認事件符合各列勾選的等級，並以接收端紀錄確認到達情形。</p>`,
+  },
+  {
+    id: "8.24", number: "8.24.", title: "刪除SNMP Trap", level: 2,
+    keywords: "刪除 SNMP Trap 回報目標 遠端 IP 遠端埠號 確認 取消",
+    lead: "移除指定的 Trap 目標，確認其餘目標及全域啟用狀態。",
+    body: `<p>移除已停用或已退役的監控接收端前，核對是否仍有值班流程依賴該目標。單筆刪除改的是目標清單，全域啟用狀態由 <strong>SNMP Trap 啟用</strong> 獨立控制。</p>
+<h2>刪除指定目標</h2>
+<ol><li>開啟 <strong>其它 → 通知 → SNMP</strong>，到 <strong>SNMP Trap</strong>。以 <strong>遠端 IP</strong>、<strong>遠端埠號</strong> 與 <strong>協定</strong> 確認待刪除列。刪除前的兩筆示範可參考 <a href="#8.23">8.23 圖 8.23-1</a>。</li><li>按該列右側的 <strong>刪除</strong>，該列立即從編輯中的清單移除。待刪除目標及其餘列都核對完畢後，按區塊底部的 <strong>確認</strong> 儲存。確認前如需還原，按 <strong>取消</strong>。</li><li>重新開啟頁面，核對目標已移除、其餘目標仍在，且啟用狀態符合預期。</li></ol>
+<figure class="figure-card manual-screenshot"><a href="manual/08-other-settings/24-delete-snmp-trap-target/assets/screenshots/8.24-01-trap-delete-draft.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：刪除一筆 Trap 草稿後剩下另一筆目標與確認、取消按鈕"><img src="manual/08-other-settings/24-delete-snmp-trap-target/assets/screenshots/8.24-01-trap-delete-draft.jpg" width="1219" height="284" alt="刪除一筆 Trap 草稿後剩下另一筆目標與確認、取消按鈕" loading="lazy"></a><figcaption>圖 8.24-1　刪除第二筆示範列後，清單仍保留第一筆，且可按 <strong>確認</strong> 儲存。圖中為尚未儲存的示範清單。</figcaption></figure>
+<p class="callout">此介面至少需要一筆有效目標，才可按 <strong>確認</strong>。若移除最後一列後按鈕停用，可先按 <strong>取消</strong> 復原清單，再依維護需求停用整體 Trap，或配置替代目標後移除原項目。</p>`,
+  },
+  {
+    id: "8.25", number: "8.25.", title: "關於說明", level: 2,
+    keywords: "AcroFlex Client AcroServer 關於 功能啟用列表 授權節點數 桌面雲授權數 智慧工作站 資料保全 停電防護",
+    lead: "在 AcroFlex Client 的「關於」頁面查看功能啟用狀態與授權數。",
+    body: `<p>在 AcroFlex Client 選 <strong>其它 → 關於</strong>，查看「功能啟用列表」。用 <strong>功能</strong> 欄辨識項目，再讀取右側 <strong>設定值</strong>。已啟用的項目會標示「已啟用」，授權數則需依各列顯示格式解讀。</p>
+<div class="table-scroll">
+  <table class="feature-table">
+    <thead><tr><th scope="col">功能區</th><th scope="col">查閱重點</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">主機雲</th><td>查看 AcroServer 版別、授權節點數，以及混合主機、運算主機與儲存主機的啟用狀態。圖中 <code>2 / 64</code> 表示目前 2 個節點，授權數為 64。</td></tr>
+      <tr><th scope="row">桌面雲</th><td>查看桌面雲功能及授權數。圖中 <code>2 / 60</code> 表示目前使用數為 2，授權數為 60。</td></tr>
+      <tr><th scope="row">智慧工作站</th><td>查看功能啟用狀態，以及文書工作站和繪圖工作站各自顯示的授權數。</td></tr>
+      <tr><th scope="row">資料保全</th><td>查看排程快照、備份及排程備份的授權功能狀態。</td></tr>
+      <tr><th scope="row">停電防護</th><td>查看斷電防護系統的授權功能狀態。</td></tr>
+    </tbody>
+  </table>
+</div>
+<figure class="figure-card manual-screenshot">
+  <a href="manual/08-other-settings/25-about-acroflex-license/assets/screenshots/8.25-01-about-license.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：關於頁面顯示主機雲版別、授權節點數及桌面雲授權數"><img src="manual/08-other-settings/25-about-acroflex-license/assets/screenshots/8.25-01-about-license.jpg" width="1120" height="568" alt="關於頁面顯示主機雲版別、授權節點數及桌面雲授權數" loading="lazy"></a>
+  <figcaption>圖 8.25-1　「功能」列與右側「設定值」應一起閱讀。圖中的授權數值屬於本次擷取的測試環境。</figcaption>
+</figure>
+<figure class="figure-card manual-screenshot">
+  <a href="manual/08-other-settings/25-about-acroflex-license/assets/screenshots/8.25-02-about-license-details.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：關於頁面下方顯示智慧工作站、資料保全與停電防護的設定值"><img src="manual/08-other-settings/25-about-acroflex-license/assets/screenshots/8.25-02-about-license-details.jpg" width="1219" height="505" alt="關於頁面下方顯示智慧工作站、資料保全與停電防護的設定值" loading="lazy"></a>
+  <figcaption>圖 8.25-2　向下捲動可查閱其他授權項目。此畫面可核對權限與用量，實際設定和運作情況則由對應管理頁核對。</figcaption>
+</figure>
+<p>需要更新畫面時選 <strong>動作 → 重新整理</strong>。要變更功能或授權容量時，依 <a href="#8.26">8.26 升級授權</a> 操作。圖示版本的列表未顯示有效期限，若需核對期限，請以組織持有的授權資料為準。</p>`,
+  },
+  {
+    id: "8.26", number: "8.26.", title: "升級授權", level: 2,
+    keywords: "AcroFlex AcroRed 關於 升級授權 系統授權識別碼 產生識別碼 複製 授權金鑰",
+    lead: "使用此流程更新目前 AcroFlex 系統的授權。",
+    body: `<p>作業前先在 <strong>其它 → 關於</strong> 核對所連線的系統、目前版別及欲變更的授權項目。</p>
+<h2>產生識別碼</h2>
+<ol>
+  <li>在 <strong>關於</strong> 選 <strong>動作 → 升級授權</strong>。</li>
+  <li>在「升級授權」視窗按 <strong>產生識別碼</strong>，等 <strong>系統授權識別碼</strong> 欄位出現內容。按 <strong>複製</strong> 可取得完整字串。</li>
+  <li>依組織及 AcroRed 約定的原廠聯繫方式，透過電子郵件或通訊軟體將該次的識別碼交給 AcroRed。原廠依客戶的授權需求回覆與此識別碼配對的授權金鑰。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/26-upgrade-license/assets/screenshots/8.26-01-generate-id.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：升級授權視窗已產生系統授權識別碼，複製按鈕可使用"><img src="manual/08-other-settings/26-upgrade-license/assets/screenshots/8.26-01-generate-id.jpg" width="500" height="382" alt="升級授權視窗已產生系統授權識別碼，複製按鈕可使用" loading="lazy"></a>
+  <figcaption>圖 8.26-1　產生的識別碼會顯示在 <strong>系統授權識別碼</strong> 欄位。按 <strong>複製</strong> 可取得完整字串。</figcaption>
+</figure>
+<h2>貼上金鑰並核對授權</h2>
+<ol>
+  <li>在同一套 AcroFlex 的「升級授權」視窗，將原廠回覆的完整字串貼入 <strong>授權金鑰</strong>。金鑰通常長於欄位可見範圍，貼上時保留原始字串。</li>
+  <li>核對金鑰對應這次申請後，按 <strong>升級授權</strong>。查看介面回應。成功後回 <strong>關於</strong>，必要時選 <strong>動作 → 重新整理</strong>，逐項比對授權版別、容量及功能狀態。</li>
+  <li>識別碼和金鑰僅限當次升級，完成後兩者同時失效。若識別碼失效，重新產生一組，並請 AcroRed 依新識別碼提供對應金鑰。</li>
+</ol>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/26-upgrade-license/assets/screenshots/8.26-02-paste-key-example.jpg?v=20261205-2" target="_blank" rel="noopener" aria-label="以原尺寸開啟：升級授權視窗同時顯示已產生的系統授權識別碼和下方的虛構金鑰"><img src="manual/08-other-settings/26-upgrade-license/assets/screenshots/8.26-02-paste-key-example.jpg?v=20261205-2" width="500" height="382" alt="升級授權視窗同時顯示已產生的系統授權識別碼和下方的虛構金鑰" loading="lazy"></a>
+  <figcaption>圖 8.26-2　上方顯示本次產生的系統授權識別碼，下方填入多行虛構金鑰，示範按下 <strong>升級授權</strong> 前的畫面。</figcaption>
+</figure>`,
+  },
+  {
+    id: "8.27", number: "8.27.", title: "顯示AcroFlex 用戶端版本", level: 2,
+    keywords: "AcroFlex Client 關於 AcroFlex 用戶端版本 版號 提交版本 分支 建置編號 建置時間 UTC",
+    lead: "查看目前瀏覽器載入的 AcroFlex Client 版本。",
+    body: `<p>排查不同環境的介面差異或回報問題時，可用完整版本資訊定位所使用的建置。</p>
+<h2>開啟版本視窗</h2>
+<ol>
+  <li>開啟 <strong>其它 → 關於</strong>。</li>
+  <li>選 <strong>動作 → AcroFlex 用戶端版本</strong>。</li>
+  <li>記錄需要的欄位後按 <strong>關閉</strong>。一併記下重現問題的時間及所管理的環境，方便支援人員比對。</li>
+</ol>
+<div class="table-scroll">
+  <table class="feature-table">
+    <thead><tr><th scope="col">欄位</th><th scope="col">用途</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">版號</th><td>目前 AcroFlex Client 的版本，例如 <code>flex-ui/v2.0.0-34-gd26cf4b</code>。</td></tr>
+      <tr><th scope="row">提交版本</th><td>對應程式碼的完整提交識別碼，適合比對來源版本。</td></tr>
+      <tr><th scope="row">分支</th><td>用戶端建置來源的分支名稱。</td></tr>
+      <tr><th scope="row">建置編號</th><td>建置系統提供的編號。圖中的環境顯示「未提供」。</td></tr>
+      <tr><th scope="row">建置時間</th><td>用戶端的建置時間。圖中時間末尾的 <code>Z</code> 代表 UTC。</td></tr>
+    </tbody>
+  </table>
+</div>
+<figure class="figure-card manual-screenshot compact-screenshot">
+  <a href="manual/08-other-settings/27-show-acroflex-client-version/assets/screenshots/8.27-01-client-version.jpg" target="_blank" rel="noopener" aria-label="以原尺寸開啟：AcroFlex 用戶端版本視窗顯示版號、提交版本、分支、建置編號與建置時間"><img src="manual/08-other-settings/27-show-acroflex-client-version/assets/screenshots/8.27-01-client-version.jpg" width="500" height="522" alt="AcroFlex 用戶端版本視窗顯示版號、提交版本、分支、建置編號與建置時間" loading="lazy"></a>
+  <figcaption>圖 8.27-1　將完整 <strong>版號</strong> 和 <strong>提交版本</strong> 一併記錄。這些欄位對應目前載入的 AcroFlex Client。若支援人員另需 AcroCube 或伺服器版本，應從對應的主機資訊取得。</figcaption>
+</figure>`,
+  },
+  {
+    id: "9", number: "9.", title: "例外處理", level: 1,
+    keywords: "例外處理 異常 復原 AcroFlex",
+    lead: "判讀 AcroFlex 異常提示，執行必要的復原操作並核對結果。",
+    body: `<h2>章節導覽</h2>
+<h3>AcroSAN 腦裂復原</h3><p>辨識腦裂狀態與可保留的資料來源，查閱送出修復後的同步進度和復原結果核對方式。</p>
+<ul class="chapter-directory" data-start="1"></ul>`,
+  },
+  {
+    id: "9.1", number: "9.1.", title: "腦裂處理", level: 2,
+    keywords: "腦裂處理 腦裂修復 AcroSAN Split-brain 保留主機 資料來源 RAID Gluster 未同步物件",
+    lead: "以 AcroFlex-131 為修復來源，查看資料同步、重開機及未同步物件歸零的確認流程。",
+    body: [
+      "<p>異常斷電或 SAN 網路中斷可能造成超融合主機上的資料副本不一致。當 AcroSAN 無法判斷哪一台主機的資料較新時，系統會進入腦裂狀態。此時，AcroFlex Client 會要求管理員指定要保留哪一台主機的資料。</p>",
+      "<h2>1. 核對腦裂提示與資料來源</h2>",
+      "<p>登入 AcroFlex Client。看到「點選要保留的主機」時，先核對畫面列出的兩台超融合主機，並確認要保留哪一份資料。修復同步可能覆蓋對端主機上與來源不同的資料。送出前應先確認異常斷電或 SAN 連線中斷的原因已排除。</p>",
+      "<p>本例在「保留主機」欄位選擇 <strong>AcroFlex-131</strong>。這台主機的管理位址是 <code>192.168.95.131</code>，對話框顯示的是叢集通訊 IP <code>192.168.190.131</code>。請用主機名稱和所屬配對核對選項。若 AcroSAN 在修復時仍無法判斷哪份資料較新，就以此欄位所選的主機作為同步來源。</p>",
+      "<figure class=\"figure-card manual-screenshot compact-screenshot\"><a href=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-01-reserve-source.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：點選要保留的主機對話框顯示 AcroFlex-131 和 AcroFlex-132，已選取 AcroFlex-131。\"><img src=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-01-reserve-source.jpg\" alt=\"點選要保留的主機對話框顯示 AcroFlex-131 和 AcroFlex-132，已選取 AcroFlex-131。\" loading=\"lazy\"></a><figcaption>圖 9.1-1　畫面列出配對中的兩台主機。「保留主機」選為 AcroFlex-131，其叢集通訊 IP 是 <code>192.168.190.131</code>。</figcaption></figure>",
+      "<h2>2. 送出修復並查看資料同步</h2>",
+      "<p>確認「保留主機」為 AcroFlex-131，並安排所有超融合主機重開機及服務中斷的時間，再按「確認」。在接著出現的「資訊」視窗查看「狀態」、「目前的配對」與「目前的 RAID ID」。當狀態為 <code>recovery</code> 時，AcroSAN 正在修復。下方表格依 RAID ID 和主機列出「未同步物件」，可用來追蹤資料同步進度。</p>",
+      "<figure class=\"figure-card manual-screenshot\"><a href=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-02-recovery-progress.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：腦裂修復資訊視窗顯示 recovery、配對 1、目前的 RAID ID 0，以及兩台主機的未同步物件。\"><img src=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-02-recovery-progress.jpg\" alt=\"腦裂修復資訊視窗顯示 recovery、配對 1、目前的 RAID ID 0，以及兩台主機的未同步物件。\" loading=\"lazy\"></a><figcaption>圖 9.1-2　畫面顯示配對 1 正在修復 RAID ID 0。擷取當下，AcroFlex-132 的 RAID ID 0 和 1 分別有 7 和 3 個未同步物件。AcroFlex-131 欄位中的「-」表示畫面當下未列出數字。</figcaption></figure>",
+      "<figure class=\"figure-card manual-screenshot\"><a href=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-03-recovery-later.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：腦裂修復進度已切換至 RAID ID 1，兩台主機在 RAID ID 0 的未同步物件均為 0。\"><img src=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-03-recovery-later.jpg\" alt=\"腦裂修復進度已切換至 RAID ID 1，兩台主機在 RAID ID 0 的未同步物件均為 0。\" loading=\"lazy\"></a><figcaption>圖 9.1-3　「目前的 RAID ID」已切換為 1。兩台主機在 RAID ID 0 的未同步物件均為 0，RAID ID 1 各剩 2 個。請等待其餘 RAID 的同步完成。</figcaption></figure>",
+      "<h2>3. 等待主機重新開機</h2>",
+      "<p>同步完成後，所有超融合主機會重新開機。若管理介面先回到登入頁，並顯示「登入狀態已失效，請重新登入」，可重新登入查看重開機進度。</p>",
+      "<figure class=\"figure-card manual-screenshot compact-screenshot\"><a href=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-04-login-again.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：AcroFlex Client 提示登入狀態已失效，請重新登入。\"><img src=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-04-login-again.jpg\" alt=\"AcroFlex Client 提示登入狀態已失效，請重新登入。\" loading=\"lazy\"></a><figcaption>圖 9.1-4　本例的修復進度視窗關閉後，管理介面回到登入頁。</figcaption></figure>",
+      "<p>畫面出現「腦裂修復已完成」與重新開機倒數時，等候系統自動重新開機。倒數秒數會隨時間更新。</p>",
+      "<figure class=\"figure-card manual-screenshot compact-screenshot\"><a href=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-05-reboot-countdown.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：AcroFlex Client 顯示腦裂修復已完成與伺服器重新開機倒數。\"><img src=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-05-reboot-countdown.jpg\" alt=\"AcroFlex Client 顯示腦裂修復已完成與伺服器重新開機倒數。\" loading=\"lazy\"></a><figcaption>圖 9.1-5　本例重新登入後看到修復完成提示，擷取當下距離重新開機尚有 238 秒。</figcaption></figure>",
+      "<figure class=\"figure-card manual-screenshot compact-screenshot\"><a href=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-06-rebooting.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：AcroFlex Client 顯示系統忙碌中及伺服器重啟中。\"><img src=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-06-rebooting.jpg\" alt=\"AcroFlex Client 顯示系統忙碌中及伺服器重啟中。\" loading=\"lazy\"></a><figcaption>圖 9.1-6　倒數結束後，系統顯示「伺服器重啟中」。待主機重新上線後，再確認叢集狀態。</figcaption></figure>",
+      "<h2>4. 核對修復結果</h2>",
+      "<p>等管理介面恢復連線後，回到 AcroFlex Client。如出現登入頁，請再次登入。在「基礎架構」→「超融合主機雲」檢查下列項目。</p>",
+      "<ul><li>腦裂提示已解除，主機狀態為「正常」，連線為「就緒」。</li><li>受影響配對的 RAID 狀態已就緒，未同步物件為 0。</li><li>相關雲主機與雲桌面的資料和服務符合預期。</li></ul>",
+      "<p>本例在重開機後第一次查看主機雲時，AcroFlex-131 和 AcroFlex-132 都顯示「正常」、「就緒」，RAID #1 顯示「就緒」。此時 AcroFlex-132 仍有 1 個未同步物件。</p>",
+      "<figure class=\"figure-card manual-screenshot\"><a href=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-07-pair-reconnected.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：重開機後配對兩台主機與 RAID #1 顯示就緒，AcroFlex-132 尚有 1 個未同步物件。\"><img src=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-07-pair-reconnected.jpg\" alt=\"重開機後配對兩台主機與 RAID #1 顯示就緒，AcroFlex-132 尚有 1 個未同步物件。\" loading=\"lazy\"></a><figcaption>圖 9.1-7　「主機雲資訊」列出重新上線的配對與剩餘未同步物件數。</figcaption></figure>",
+      "<p>若「未同步物件」仍大於 0，點選該主機，在「主機資訊」的「警示」區查看「Gluster 同步」狀態，並確認數量是否降至 0。</p>",
+      "<figure class=\"figure-card manual-screenshot compact-screenshot\"><a href=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-08-pending-sync-warning.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：AcroFlex-132 的主機資訊顯示 Gluster 同步警告，偵測到 1 個未同步物件。\"><img src=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-08-pending-sync-warning.jpg\" alt=\"AcroFlex-132 的主機資訊顯示 Gluster 同步警告，偵測到 1 個未同步物件。\" loading=\"lazy\"></a><figcaption>圖 9.1-8　AcroFlex-132 的「Gluster 同步」警示指出仍有 1 個未同步物件。</figcaption></figure>",
+      "<p>若未同步物件持續存在、主機未恢復就緒或再次出現腦裂提示，先核對供電、SAN 連線與叢集記錄，再判斷如何處理。</p>",
+      "<h3>同步完成確認</h3>",
+      "<p>本例後續在「超融合主機雲」展開「混合主機」，選取「配對 1」。AcroFlex-131 和 AcroFlex-132 的「未同步物件」均為 0，兩台主機的「主機狀態」為「正常」，「連線」與 RAID #1 均為「就緒」。下方的「Gluster 同步」警示列也顯示「正常」，說明兩台主機的資料同步已完成。</p>",
+      "<figure class=\"figure-card manual-screenshot\"><a href=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-09-sync-complete.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"以原尺寸開啟：配對 1 的兩台主機未同步物件均為 0，Gluster 同步顯示正常。\"><img src=\"manual/09-exception-handling/01-split-brain-recovery/assets/screenshots/9.1-09-sync-complete.jpg\" alt=\"配對 1 的兩台主機未同步物件均為 0，Gluster 同步顯示正常。\" loading=\"lazy\"></a><figcaption>圖 9.1-9　確認「主機資訊」中的未同步物件數已歸零，並在「警示」區看到「Gluster 同步」顯示「沒有未同步物件」。</figcaption></figure>"
+    ].join("\n"),
+  },
 ];
 
 const nav = document.querySelector("#chapter-nav");
@@ -2058,6 +3134,11 @@ const search = document.querySelector("#chapter-search");
 const searchStatus = document.querySelector("#search-status");
 const searchResults = document.querySelector("#search-results");
 const chapterGroups = new Map();
+const topLevelChapters = chapters.filter((chapter) => chapter.level === 1);
+const chapterChildren = new Map(topLevelChapters.map(({ id }) => [
+  id,
+  chapters.filter((chapter) => chapter.level === 2 && chapter.id.startsWith(`${id}.`)),
+]));
 const additionalSearchText = {
   "1.1": "供電規劃 1100W 1400W 1+1 熱備援 雙迴路 UPS PDU 110V 220V",
   "1.2": "供電規劃 1100W 1400W 1+1 熱備援 雙迴路 UPS PDU 110V 220V",
@@ -2129,7 +3210,7 @@ function renderSearchResults(matches, query) {
     const preview = document.createElement("small");
     preview.textContent = snippet;
     result.append(title, location, preview);
-    result.addEventListener("click", () => selectChapter(chapter.id, section.title, query));
+    result.addEventListener("click", () => selectChapter(chapter.id, { sectionTitle: section.title, query }));
     searchResults.append(result);
   });
 }
@@ -2160,6 +3241,43 @@ function highlightMatches(query) {
     }
     fragment.append(text.slice(cursor));
     node.replaceWith(fragment);
+  });
+}
+
+function appendChapterLabel(element, chapter) {
+  const number = document.createElement("span");
+  number.className = "chapter-number";
+  number.textContent = chapter.number;
+  const title = document.createElement("span");
+  title.className = "chapter-title";
+  title.textContent = chapter.title;
+  element.append(number, title);
+}
+
+function renderChapterDirectory(chapter) {
+  const children = chapterChildren.get(chapter.id);
+  if (!children?.length) return;
+
+  let lists = [...content.querySelectorAll(".chapter-directory")];
+  if (!lists.length) {
+    content.insertAdjacentHTML("beforeend", '<h2>章節導覽</h2><ul class="chapter-directory"></ul>');
+    lists = [content.lastElementChild];
+  }
+
+  lists.forEach((list, index) => {
+    const first = Number(list.dataset.start ?? 1);
+    const next = Number(lists[index + 1]?.dataset.start ?? Infinity);
+    children.forEach((child) => {
+      const sectionNumber = Number(child.id.split(".")[1]);
+      if (sectionNumber < first || sectionNumber >= next) return;
+
+      const entry = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = `#${child.id}`;
+      appendChapterLabel(link, child);
+      entry.append(link);
+      list.append(entry);
+    });
   });
 }
 
@@ -2196,6 +3314,7 @@ function renderContent(chapter, sectionTitle, query) {
     const createdRaidFigure = storageFigures[6];
     createdRaidFigure.insertAdjacentHTML("afterend", `<h3>磁碟陣列列表欄位說明</h3><table class="feature-table"><thead><tr><th scope="col">欄位</th><th scope="col">說明</th></tr></thead><tbody><tr><td>RAID ID</td><td>磁碟陣列的識別編號；後續查看、定位、擴充或維護時，可用此編號辨識目標陣列。</td></tr><tr><td>RAID 級別</td><td>顯示陣列所使用的 RAID 保護方式，例如 <code>RAID 5</code>；應與建置規劃相符。</td></tr><tr><td>已使用空間</td><td>顯示目前已由陣列使用的容量。新建立、尚未投入使用的陣列通常顯示為 <code>0.00 GB</code>。</td></tr><tr><td>總容量</td><td>顯示建立後可供使用的陣列容量，會受成員碟容量、RAID 級別與系統容量換算方式影響。</td></tr><tr><td>狀態</td><td>顯示磁碟陣列目前狀態；<code>Ready</code> 表示陣列已建立完成並可供後續部署流程使用。</td></tr></tbody></table>`);
   }
+  renderChapterDirectory(chapter);
   highlightMatches(query);
   document.querySelectorAll(".chapter-button").forEach((button) => button.classList.toggle("is-active", button.dataset.id === chapter.id));
   history.replaceState(null, "", `#${chapter.id}`);
@@ -2205,7 +3324,7 @@ function renderContent(chapter, sectionTitle, query) {
   }
 }
 
-function selectChapter(id, sectionTitle, query) {
+function selectChapter(id, { sectionTitle, query, scrollToStart = true } = {}) {
   const chapter = chapters.find((item) => item.id === id) || chapters[1];
   const parentId = chapter.level === 1 ? chapter.id : chapter.id.split(".")[0];
   const parentGroup = chapterGroups.get(parentId);
@@ -2214,59 +3333,50 @@ function selectChapter(id, sectionTitle, query) {
     parentGroup.toggle.setAttribute("aria-expanded", "true");
   }
   renderContent(chapter, sectionTitle, query);
-  content.focus({ preventScroll: Boolean(sectionTitle) });
+  content.focus({ preventScroll: true });
+  if (scrollToStart && (!sectionTitle || sectionTitle === "章節概述")) {
+    content.scrollIntoView({ block: "start" });
+  }
 }
 
-let activeGroup;
-chapters.forEach((chapter) => {
+function createChapterButton(chapter) {
   const button = document.createElement("button");
   button.type = "button";
   button.className = `chapter-button level-${chapter.level}`;
   button.dataset.id = chapter.id;
-  const chapterNumber = document.createElement("span");
-  chapterNumber.className = "chapter-number";
-  chapterNumber.textContent = chapter.number;
-  const chapterTitle = document.createElement("span");
-  chapterTitle.className = "chapter-title";
-  chapterTitle.textContent = chapter.title;
-  button.append(chapterNumber, chapterTitle);
+  appendChapterLabel(button, chapter);
   button.addEventListener("click", () => selectChapter(chapter.id));
+  return button;
+}
 
-  if (chapter.level === 1) {
-    const group = document.createElement("section");
-    group.className = "chapter-group";
-    const header = document.createElement("div");
-    header.className = "chapter-group-header";
-    const toggle = document.createElement("button");
-    toggle.type = "button";
-    toggle.className = "chapter-toggle";
-    toggle.setAttribute("aria-label", `展開或收合 ${chapter.title}`);
-    toggle.setAttribute("aria-expanded", "false");
-    toggle.textContent = "›";
-    const children = document.createElement("div");
-    children.className = "chapter-children";
-    children.hidden = true;
+topLevelChapters.forEach((chapter) => {
+  const group = document.createElement("section");
+  group.className = "chapter-group";
+  const header = document.createElement("div");
+  header.className = "chapter-group-header";
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "chapter-toggle";
+  toggle.setAttribute("aria-label", `展開或收合 ${chapter.title}`);
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.textContent = "›";
+  const children = document.createElement("div");
+  children.className = "chapter-children";
+  children.hidden = true;
+  children.append(...chapterChildren.get(chapter.id).map(createChapterButton));
+  if (children.childElementCount) {
     toggle.addEventListener("click", () => {
       children.hidden = !children.hidden;
       toggle.setAttribute("aria-expanded", String(!children.hidden));
     });
-    header.append(toggle, button);
-    group.append(header, children);
-    nav.append(group);
-    activeGroup = { content: children, toggle, group };
-    chapterGroups.set(chapter.id, activeGroup);
-    return;
-  }
-
-  if (activeGroup) activeGroup.content.append(button);
-  else nav.append(button);
-});
-
-chapterGroups.forEach(({ content, toggle }) => {
-  if (!content.childElementCount) {
+  } else {
     toggle.disabled = true;
     toggle.setAttribute("aria-hidden", "true");
   }
+  header.append(toggle, createChapterButton(chapter));
+  group.append(header, children);
+  nav.append(group);
+  chapterGroups.set(chapter.id, { content: children, toggle, group });
 });
 
 search.addEventListener("input", () => {
@@ -2297,4 +3407,4 @@ window.addEventListener("hashchange", () => {
   if (chapters.some((chapter) => chapter.id === chapterId)) selectChapter(chapterId);
 });
 
-selectChapter(decodeURIComponent(location.hash.slice(1)) || "1.1");
+selectChapter(decodeURIComponent(location.hash.slice(1)) || "1.1", { scrollToStart: Boolean(location.hash) });
