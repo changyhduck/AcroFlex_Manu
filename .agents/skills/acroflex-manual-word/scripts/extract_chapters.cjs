@@ -49,14 +49,6 @@ function addChapterDirectory(chapter) {
 const extra = source.slice(source.indexOf('function renderContent('), source.indexOf('function selectChapter('));
 for (const chapter of chapters) {
   if (!chosen.has(chapter.id.split('.')[0])) continue;
-  if (chapter.id === '1.1' || chapter.id === '1.2') {
-    const powerTemplates = [...extra.matchAll(/powerPlanning\.innerHTML = `([^`]+)`/g)];
-    const heading = chapter.body.indexOf('<h2>後面板與網路擴充</h2>');
-    const end = chapter.body.indexOf('</table>', heading);
-    if (heading < 0 || end < 0 || !powerTemplates[1]) throw new Error('Check hardware section supplements.');
-    const insert = powerTemplates[1][1].replaceAll('${chapter.title}', chapter.title);
-    chapter.body = chapter.body.slice(0, end + 8) + insert + chapter.body.slice(end + 8);
-  }
   if (chapter.id === '2' && chapter.body.includes('class="empty-state"')) {
     chapter.body = '<p>本章依序介紹 AcroCube 主機的登入、網路、磁碟陣列、叢集、快取與系統設定，並說明如何登出、關機及重新啟動。</p>';
   }
