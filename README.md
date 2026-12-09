@@ -41,6 +41,12 @@ AcroFlex 超融合系統使用手冊
 - 左側提供即時搜尋欄，可依章節編號、標題與關鍵字篩選章節。
 - 更新獨立版時，保留入口頁的 `data-hidden-chapters="9"` 設定。第 9 章會從左側導覽隱藏，讀者仍可透過搜尋或網址錨點 `#9`、`#9.1` 開啟。 [獨立版入口](Publish/index.html)
 
+### 產出 Publish 發行檔
+
+在手冊專案根目錄執行 `python3 scripts/build_publish.py`。需要 Python 3 及 Chromium、Chrome 或 Edge；可用 `--browser` 指定瀏覽器執行檔。腳本用本機瀏覽器渲染章節，將網站、內文引用的圖片與文件中心的 `manual-manifest.json` 一起輸出到 `Publish/`。更新 AcroWorkspace 使用的手冊版本時，請一併提交這些發行檔。
+
+若只要替現有發行版補上或更新 manifest，執行 `python3 scripts/build_publish.py --manifest-only`。若本次發行需要新增或變更其他檔案，腳本會在寫入前停止。NewAcroFlexAdmin 的開發與建置流程會直接複製這份發行目錄。
+
 ## 手冊章節規劃
 
 第一層章節如下；各章的第二、三級內容將依產品內容與使用情境逐步訂定。
