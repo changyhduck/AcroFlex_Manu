@@ -24,7 +24,7 @@ AcroFlex Client 是 AcroFlex 超融合系統的集中管理介面。使用者登
 
 下圖是 AcroFlex Client 的主畫面。閱讀畫面時，可先按照「由上到下」辨識三個主要區域，再按照「由左到右」辨識中央管理區中的三個欄位。
 
-![AcroFlex Client 主畫面](assets/screenshots/infra_main_page_chinese.png)
+![AcroFlex Client 主畫面](assets/screenshots/infra_main_page_chinese.jpg)
 
 圖 3.2-1　AcroFlex Client 主畫面。實際顯示的功能、名稱、狀態與可操作項目，會依系統版本、使用者權限及目前主機組態而不同。
 
@@ -412,4 +412,4 @@ AcroFlex Client 的操作可以整理成下列流程：
 ## 素材對照
 
 - 圖片：assets/images/
-- 螢幕快照：assets/screenshots/infra_main_page_chinese.png
+- 螢幕快照：assets/screenshots/infra_main_page_chinese.jpg

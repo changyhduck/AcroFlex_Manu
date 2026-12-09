@@ -39,12 +39,12 @@ VMS必須有一個獨立的IP位址，該IP位址必須和AcroCube超融合主�
 
 1. 請按“建立叢集”按鈕。
 
-   請用AcroCube_Create_Cluster_butten_Chinese.png來說明和解釋。
+   請用AcroCube_Create_Cluster_butten_Chinese.jpg來說明和解釋。
 
    圖片請放在說明和解釋之後。
 2. 檢查“建立新的主機雲”對話框內的資訊，確定主機狀態正確，並且磁碟陣列是Ready狀態。
 
-   請用AcroCube_Create_Cluster_VMSIP_Chinese.png來說明和解釋。圖片請放在說明和解釋之後。
+   請用AcroCube_Create_Cluster_VMSIP_Chinese.jpg來說明和解釋。圖片請放在說明和解釋之後。
 3. 按”確認“案件按鍵後開始建立AcroFlex超融合主機雲。
 4. 建立主機雲完成後請用新的AcroVMS IP來登入AcroFlex Client管理頁面。
 

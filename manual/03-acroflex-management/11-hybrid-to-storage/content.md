@@ -27,11 +27,11 @@ source: index.md
 1. 點選左側配對列旁的「…」，再於選單中選擇「轉換為儲存主機」。
 2. 選取配對後，在右側配對頁面標題旁開啟「動作」選單，再選擇「轉換為儲存主機」。
 
-![左側配對列旁的選單中，以紅框標示「轉換為儲存主機」](assets/screenshots/infra_to_storage1_chinese.png)
+![左側配對列旁的選單中，以紅框標示「轉換為儲存主機」](assets/screenshots/infra_to_storage1_chinese.jpg)
 
 圖 3.11-1　由左側配對列旁的選單開啟「轉換為儲存主機」。
 
-![右側配對頁面「動作」選單中，以紅框標示「轉換為儲存主機」](assets/screenshots/infra_to_storage2_chinese.png)
+![右側配對頁面「動作」選單中，以紅框標示「轉換為儲存主機」](assets/screenshots/infra_to_storage2_chinese.jpg)
 
 圖 3.11-2　由配對頁面標題旁的「動作」選單開啟「轉換為儲存主機」。
 
@@ -50,7 +50,7 @@ source: index.md
 
 轉換後的畫面應將目標配對移至「儲存主機」分類，並在該配對下列出原本的兩台主機。圖 3.11-3 中的配對 1 包含 `AcroFlex-131` 與 `AcroFlex-132`，兩個名稱僅為示例。
 
-![「儲存主機」分類下的配對 1，展開後可見兩台主機](assets/screenshots/infra_to_storage3_chinese.png)
+![「儲存主機」分類下的配對 1，展開後可見兩台主機](assets/screenshots/infra_to_storage3_chinese.jpg)
 
 圖 3.11-3　轉換後的結果範例：兩台主機列於「儲存主機」分類下的同一配對。
 

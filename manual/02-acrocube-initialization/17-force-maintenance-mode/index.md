@@ -29,7 +29,7 @@ status: outline
 
 <!-- 列出服務中斷、維護窗口與復原注意事項。 -->
 
-請先解釋AcroCube_force_maintenance_chinese.png後，再開始操作。
+請先解釋AcroCube_force_maintenace_chinese.jpg後，再開始操作。
 
 圖片放在解釋下。
 

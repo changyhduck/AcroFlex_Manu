@@ -27,7 +27,7 @@ source: index.md
 
 範例畫面中的 IP 位址僅供說明使用。SAMBA 服務帳號固定為 `manager`，出廠預設密碼為 `acrored`；首次使用後請立即變更預設密碼。
 
-![圖 2.10-1：AcroCube SAMBA 服務設定畫面](assets/screenshots/AcroCube_Samba_Chinese.png)
+![圖 2.10-1：AcroCube SAMBA 服務設定畫面](assets/screenshots/AcroCube_Samba_Chinese.jpg)
 
 ## 前置條件
 

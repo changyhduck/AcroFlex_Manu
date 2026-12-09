@@ -30,7 +30,7 @@ AcroFlex 管理員與機房電力維運人員。
 
 ## 圖片規劃
 
-- `../assets/screenshots/7.1-7.3-01-pfp-configured-20261204.png`：本次已儲存的停電防護設定摘要。
+- `../assets/screenshots/7.1-7.3-01-pfp-configured-20261204.jpg`：本次已儲存的停電防護設定摘要。
 - 本次不進行實際斷電測試，因此沒有封存工作或復原結果畫面。
 
 ## 注意事項與待確認事項

@@ -45,6 +45,6 @@ status: draft
 
 ## 素材與驗證狀態
 
-- 動作選單截圖：`../05-cloud-status/assets/screenshots/cloud-actions-20261126.png`。
+- 動作選單截圖：`../05-cloud-status/assets/screenshots/cloud-actions-20261126.jpg`。
 - 移除後狀態截圖：`assets/screenshots/3.27-02-no-cluster-20261126.jpg`。
 - 移除命令已提交，且「沒有Cluster(999)」狀態已在 AcroFlex-131 介面實際核對，作為 AcroFlex 系統已移除的結果證據。

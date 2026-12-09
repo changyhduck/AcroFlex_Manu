@@ -32,11 +32,11 @@ source: index.md
 1. 在左側「混合主機」項目旁點選「…」，再選擇「新增主機配對」。
 2. 選取左側「混合主機」項目，於右側內容區開啟「動作」選單，再選擇「新增主機配對」。
 
-![左側混合主機項目旁的選單中，標示「新增主機配對」功能](assets/screenshots/infra_add_2nd_pair1_chinese.png)
+![左側混合主機項目旁的選單中，標示「新增主機配對」功能](assets/screenshots/infra_add_2nd_pair1_chinese.jpg)
 
 圖 3.10-1　由左側「混合主機」項目旁的選單開啟「新增主機配對」。
 
-![混合主機內容頁的「動作」選單中，標示「新增主機配對」功能](assets/screenshots/infra_add_2nd_pair2_chinese.png)
+![混合主機內容頁的「動作」選單中，標示「新增主機配對」功能](assets/screenshots/infra_add_2nd_pair2_chinese.jpg)
 
 圖 3.10-2　由右側內容區的「動作」選單開啟「新增主機配對」。
 
@@ -46,7 +46,7 @@ source: index.md
 
 選取「新增主機配對」後，系統開啟標題為「增加主機配對」的表單。表單會同時顯示「主機 1」與「主機 2」兩個區域；兩個區域都須填入本次要加入的新主機，它們不是「既有主機」與「單台候選主機」的組合。
 
-![新增主機配對表單同時顯示主機 1、主機 2 的管理 IP、RAID 狀態、叢集加入狀態及叢集通訊 IP](assets/screenshots/infra_add_2nd_input_chinese.png)
+![新增主機配對表單同時顯示主機 1、主機 2 的管理 IP、RAID 狀態、叢集加入狀態及叢集通訊 IP](assets/screenshots/infra_add_2nd_input_chinese.jpg)
 
 圖 3.10-3　新增主機配對表單。圖中 IP 與主機名稱為畫面範例，實際操作須核對現場主機資訊。
 
@@ -68,7 +68,7 @@ source: index.md
 
 送出後，在頁面下方的「任務」區查看新增作業。作業列會顯示類型「新增主機配對」、狀態及進度；下圖顯示作業仍在處理中的範例，圖中百分比不是完成值。
 
-![任務區顯示「新增主機配對」作業處理中及其進度](assets/screenshots/infra_add_2nd_progress_chinese.png)
+![任務區顯示「新增主機配對」作業處理中及其進度](assets/screenshots/infra_add_2nd_progress_chinese.jpg)
 
 圖 3.10-4　「新增主機配對」作業進行中的任務列範例。
 
@@ -78,7 +78,7 @@ source: index.md
 
 作業完成後，檢查基礎架構樹狀目錄是否新增一個配對，並確認該配對下列出本次指定的兩台主機。下圖以「配對 2」為例，顯示新增主機配對後的結果；主機名稱及配對編號依實際系統而異。
 
-![混合主機清單中新增配對 2，並在其下顯示兩台新加入的主機](assets/screenshots/infra_add_2nd_finish_chinese.png)
+![混合主機清單中新增配對 2，並在其下顯示兩台新加入的主機](assets/screenshots/infra_add_2nd_finish_chinese.jpg)
 
 圖 3.10-5　新增第二對後的混合主機清單範例。
 

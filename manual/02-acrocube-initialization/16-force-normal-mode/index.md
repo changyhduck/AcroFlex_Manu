@@ -31,7 +31,7 @@ AcroCube超融合主機變成一般模式後才能提供服務，例如執行虛
 
 <!-- 列出角色切換、服務與資料風險。 -->
 
-請先解釋AcroCube_force_normal_chinese.png後，再開始操作。
+請先解釋AcroCube_force_normal_chinese.jpg後，再開始操作。
 
 圖片放在解釋下。
 

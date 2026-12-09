@@ -23,7 +23,7 @@ source: index.md
 
 畫面中按鈕的可操作狀態會依目前服務狀態而異。例如服務已啟用時，「啟用」按鈕可能不可操作，而可使用「停用」結束服務。
 
-![圖 2.11-1：AcroCube SSH 服務設定畫面](assets/screenshots/AcroCube_SSH_Chinese.png)
+![圖 2.11-1：AcroCube SSH 服務設定畫面](assets/screenshots/AcroCube_SSH_Chinese.jpg)
 
 ## 前置條件
 

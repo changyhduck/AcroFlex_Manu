@@ -21,7 +21,7 @@ AcroFlex Client 是 AcroFlex 超融合系統的管理介面。本節說明如何
 
 開始操作前，先查看 AcroFlex Client 的登入畫面。畫面會提供帳號與密碼輸入欄位，以及送出登入要求的按鈕。請依實際畫面確認欄位名稱；下圖為本節使用的登入畫面素材。
 
-![AcroFlex Client 登入畫面](assets/screenshots/Infra_Login.png)
+![AcroFlex Client 登入畫面](assets/screenshots/Infra_Login.jpg)
 
 圖 3.1-1　AcroFlex Client 登入畫面。實際連線網址、帳號與畫面內容可能依系統版本及部署環境而不同。
 
@@ -49,4 +49,4 @@ AcroFlex Client 是 AcroFlex 超融合系統的管理介面。本節說明如何
 ## 素材對照
 
 - 圖片：`assets/images/`
-- 螢幕快照：`assets/screenshots/Infra_Login.png`
+- 螢幕快照：`assets/screenshots/Infra_Login.jpg`

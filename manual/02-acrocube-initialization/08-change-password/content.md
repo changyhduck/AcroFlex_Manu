@@ -23,7 +23,7 @@ source: index.md
 | 確認 | 驗證欄位內容並儲存新的管理密碼。 |
 | 取消 | 放棄本次尚未儲存的變更。 |
 
-![圖 2.8-1：修改 AcroCube 管理密碼畫面](assets/screenshots/AcroCube_Password_Chinese.png)
+![圖 2.8-1：修改 AcroCube 管理密碼畫面](assets/screenshots/AcroCube_Password_Chinese.jpg)
 
 ## 前置條件
 

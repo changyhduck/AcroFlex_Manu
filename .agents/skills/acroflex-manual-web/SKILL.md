@@ -60,7 +60,7 @@ description: 將本專案 AcroFlex 手冊章節的 content.md 轉成 HTML 並整
 
 ## 圖片與連結
 
-- `content.md` 的相對圖片路徑以該文件目錄解析，再換成相對於網站入口的 URL。例如 `assets/screenshots/example.png` 轉為 `manual/03-acroflex-management/02-client-interface/assets/screenshots/example.png`。
+- `content.md` 的相對圖片路徑以該文件目錄解析，再換成相對於網站入口的 URL。例如 `assets/screenshots/example.jpg` 轉為 `manual/03-acroflex-management/02-client-interface/assets/screenshots/example.jpg`。
 - 保留檔名大小寫，對 URL 中必要字元做編碼，確認檔案存在。不能使用 `/Users/...` 等本機絕對路徑。
 - 圖片使用 `figure.figure-card`、`img` 與 `figcaption`，保留替代文字、圖號及完整圖說，圖說只顯示一次。
 - 操作截圖使用可用內容寬度與原始比例，必要時加入共用截圖樣式（`width: 100%; height: auto; max-height: none`）。現有 `.figure-card img` 固定高度為 205px，單用此 class 會使完整介面截圖過小；選用已有適合樣式或新增明確的截圖 class。

@@ -34,7 +34,7 @@ source: index.md
 
 圖 5.91-1　範例雲桌面的「音效」欄位目前為「無」；畫面左側摘要也顯示音效為「無」。這是目前設定值，不是所有雲桌面的預設值。
 
-![雲桌面音效下拉選單完整顯示無、ich6、ich9、ac97](assets/screenshots/5.91-02-audio-options-20261202.png)
+![雲桌面音效下拉選單完整顯示無、ich6、ich9、ac97](assets/screenshots/5.91-02-audio-options-20261202.jpg)
 
 圖 5.91-2　展開「音效」後可見四個完整選項：「無」、`ich6`、`ich9`、`ac97`。本圖只展開選單，未送出設定變更。
 

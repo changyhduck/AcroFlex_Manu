@@ -26,7 +26,7 @@ source: index.md
 
 下圖範例中，目前韌體版本為 `Acro7-HCI-V5.1.66.0`，尚未選取更新檔案，因此「選擇檔案」旁顯示「沒有選擇任何檔案」。
 
-![圖 2.14-1：AcroCube 系統更新頁面](assets/screenshots/AcroCube_firmware_chinese.png)
+![圖 2.14-1：AcroCube 系統更新頁面](assets/screenshots/AcroCube_firmware_chinese.jpg)
 
 ## 前置條件
 
@@ -44,7 +44,7 @@ source: index.md
 
 瀏覽管理電腦的檔案系統，選取要更新的 AcroCube 韌體檔案，再按「**上傳**」。下圖以 `Acro7-HCI-V5.1.66.0.bin` 為例，說明在檔案選擇視窗中選取韌體檔案後上傳的操作。
 
-![圖 2.14-2：選擇並上傳 AcroCube 韌體檔案](assets/screenshots/AcroCube_firmware_select_file_chinese.png)
+![圖 2.14-2：選擇並上傳 AcroCube 韌體檔案](assets/screenshots/AcroCube_firmware_select_file_chinese.jpg)
 
 ### 2. 確認目前與新韌體版本
 
@@ -52,7 +52,7 @@ source: index.md
 
 下圖範例顯示目前版本為 `Acro7-HCI-V5.1.66.0`，已選取檔案為 `Acro7-HCI-V5.1.66.0.bin`。實際操作時，應依組織的更新計畫，確認選取檔案的版本與目前版本及預期更新版本一致；若版本不符或無法確認，請不要繼續更新。
 
-![圖 2.14-3：確認目前韌體版本與已選取的韌體檔案](assets/screenshots/AcroCube_firmware_check_chinese.png)
+![圖 2.14-3：確認目前韌體版本與已選取的韌體檔案](assets/screenshots/AcroCube_firmware_check_chinese.jpg)
 
 ### 3. 上傳與更新韌體
 

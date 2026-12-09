@@ -21,8 +21,8 @@ status: outline
 
 1. 選擇目標儲存主機配對，確認配對中兩台主機及其授權狀態。
 2. 建議確認配對內兩台主機均為「正常」且沒有不同步的物件；建議備份 AcroFlex 系統內所有虛擬機器，並將其關機。若要關機，可由虛擬機器作業系統或 AcroFlex 管理介面執行；一般關機無法完成時，可使用 AcroFlex 管理介面的強制關機功能。上述備份與關機是建議措施，不是轉換必要條件。
-3. 參考 infra_to_hybrid1_chinese.png 或 infra_to_hybrid2_chinese.png，從配對操作選單選擇「轉換為混合主機」。
-4. 轉換後確認兩台主機都出現在「混合主機」分類，如 infra_to_hybrid3_chinese.png 所示。
+3. 參考 infra_to_hybrid1_chinese.jpg 或 infra_to_hybrid2_chinese.jpg，從配對操作選單選擇「轉換為混合主機」。
+4. 轉換後確認兩台主機都出現在「混合主機」分類，如 infra_to_hybrid3_chinese.jpg 所示。
 5. 轉換完成後是否立即重新啟動虛擬機器，由管理者依公司日常營運及服務需求決定。
 
 ## 注意事項與限制

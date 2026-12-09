@@ -48,7 +48,7 @@ source: index.md
 按主題需要選用：簡介與適用範圍、前置條件、介面或硬體說明、操作步驟、結果驗證、注意事項、疑難排解、參考資料與待確認事項。不建立沒有實質內容的空段落。
 
 - 以標準 Markdown 撰寫，避免依賴特定網頁 DOM、CSS、內嵌 JavaScript 或絕對本機路徑。
-- 圖片使用相對於 `content.md` 的路徑，例如 `![AcroFlex Client 主畫面](assets/screenshots/infra_main_page_chinese.png)`；保留原檔名大小寫。
+- 圖片使用相對於 `content.md` 的路徑，例如 `![AcroFlex Client 主畫面](assets/screenshots/infra_main_page_chinese.jpg)`；保留原檔名大小寫。
 - 圖片下方使用獨立圖說，例如 `圖 3.2-1　AcroFlex Client 主畫面。`；本節圖號連續，正文可用圖號參照。更新既有文章時維持圖文參照一致。
 - 替代文字說明圖片所呈現的介面、動作或狀態，不只重複檔名。僅引用與本節相關的圖片，不為使用全部素材而重複插圖。
 - 欄位表可包含「欄位／用途／限制或範例」，依已確認內容選擇欄位；若值未知，不建立推測的預設值欄。

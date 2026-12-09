@@ -29,7 +29,7 @@ source: index.md
 
 下圖為「主機雲設定」頁面範例。執行「清空主機雲」前，請先檢查並記錄上方的主機雲狀態；畫面按鈕名稱為「清空主機雲」。
 
-![圖 2.18-1：AcroCube 主機雲設定頁面的清空主機雲功能](assets/screenshots/AcroCube_force_remove_acroflex_chinese.png)
+![圖 2.18-1：AcroCube 主機雲設定頁面的清空主機雲功能](assets/screenshots/AcroCube_force_remove_acroflex_chinese.jpg)
 
 ## 前置條件
 

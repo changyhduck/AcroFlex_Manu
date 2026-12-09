@@ -18,13 +18,13 @@ AHC-F2000 是 AcroCube 的 2U 機架式超融合主機系列，包含 AHC-F2100 
 
 AHC-F2000 的前面板提供資料磁碟槽、系統控制與狀態區、前置維護介面及機架把手。依訂購組態，可採用 3.5 吋 12-bay、2.5 吋 24-bay 或 2.5 吋 16-bay 的磁碟槽配置；下列圖片展示 12-bay 與 24-bay 前面板範例。
 
-![圖 1.2-1：AHC-F2000 12-bay 前面板](assets/images/AHC-F2000-12b-front.png)
+![圖 1.2-1：AHC-F2000 12-bay 前面板](assets/images/AHC-F2000-12b-front.jpg)
 
-![圖 1.2-2：AHC-F2000 24-bay 前面板](assets/images/AHC-F2000-24b-front.png)
+![圖 1.2-2：AHC-F2000 24-bay 前面板](assets/images/AHC-F2000-24b-front.jpg)
 
 後面板配置備援電源供應器、散熱模組、I/O／管理連接埠及 PCIe 擴充卡插槽。實際可見的網路連接埠依已安裝網路卡而異。
 
-![圖 1.2-3：AHC-F2000 後面板](assets/images/AHC-F2000-Back.png)
+![圖 1.2-3：AHC-F2000 後面板](assets/images/AHC-F2000-Back.jpg)
 
 ## 主機組態重點
 

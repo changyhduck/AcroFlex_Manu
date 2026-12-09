@@ -30,7 +30,7 @@ status: outline
 
 <!-- 列出避免誤拔磁碟的注意事項。 -->
 
-請先解釋AcroCube_Locate_Disk_Chinese.png後，再開始操作。
+請先解釋AcroCube_Locate_Disk_Chinese.jpg後，再開始操作。
 
 圖片放在解釋下。
 

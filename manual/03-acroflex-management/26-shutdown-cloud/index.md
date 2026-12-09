@@ -26,8 +26,8 @@ status: draft
 
 ## 素材
 
-- `assets/screenshots/3.26-01-confirm-shutdown-20261126.png`：關閉主機雲確認對話框，含提交前混合主機狀態。
-- `assets/screenshots/3.26-02-command-submitted-20261126.png`：關機命令送出後的 AcroFlex Client 畫面。
+- `assets/screenshots/3.26-01-confirm-shutdown-20261126.jpg`：關閉主機雲確認對話框，含提交前混合主機狀態。
+- `assets/screenshots/3.26-02-command-submitted-20261126.jpg`：關機命令送出後的 AcroFlex Client 畫面。
 
 ## 撰寫注意
 

@@ -29,7 +29,7 @@ status: outline
 
 <!-- 列出名稱變更對系統的影響。 -->
 
-請先解釋AcroCube_Hostname_Chinese.png的內容後，在開始操作。
+請先解釋AcroCube_Hostname_Chinese.jpg的內容後，在開始操作。
 
 圖片建議放在解釋之下。
 

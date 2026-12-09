@@ -33,9 +33,9 @@ AcroFlex 管理員與負責虛擬機器、桌面或基礎架構維運的人員�
 - 修改雲主機的桌面設定頁。提示指出關機 VM 可使用五個設定頁籤；本次未送出修改。（assets/screenshots/5.3-02-cloud-host-edit-form-desktop.jpg）
 - 桌面設定下半部，涵蓋媒體、USB、音效、快照、安全性與連線欄位；值為當前 VM 範例。（assets/screenshots/5.3-03-desktop-settings-media-security.jpg）
 - 摘要下半部的其餘設定、磁碟清單、網路卡清單及主機 USB 綁定區；值為當前 VM 範例。（assets/screenshots/5.3-04-cloud-host-summary-lower.jpg）
-- 從摘要的快照排程數字進入只顯示 Windows10 關聯項目的排程快照列表。（assets/screenshots/5.3-05-snapshot-schedule-filter.png）
-- 從摘要的排程備份數字進入只顯示 Windows10 關聯項目的備份排程列表。（assets/screenshots/5.3-06-backup-schedule-filter.png）
-- 關機 VM 修改表單的資源群組頁籤；Windows10 的執行群組為「無」，預設執行主機為 AcroFlex-131。（assets/screenshots/5.3-07-resource-group-settings.png）
+- 從摘要的快照排程數字進入只顯示 Windows10 關聯項目的排程快照列表。（assets/screenshots/5.3-05-snapshot-schedule-filter.jpg）
+- 從摘要的排程備份數字進入只顯示 Windows10 關聯項目的備份排程列表。（assets/screenshots/5.3-06-backup-schedule-filter.jpg）
+- 關機 VM 修改表單的資源群組頁籤；Windows10 的執行群組為「無」，預設執行主機為 AcroFlex-131。（assets/screenshots/5.3-07-resource-group-settings.jpg）
 
 ## 注意事項與限制
 

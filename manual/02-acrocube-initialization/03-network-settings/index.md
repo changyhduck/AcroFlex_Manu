@@ -17,7 +17,7 @@ status: outline
 
 完成建立AcroFlex系統後，可以針對網路做更詳盡的設定。
 
-本節會先以AcroCube_IP_Setting_Chinese.png說明畫面上的資訊，然後再說明如何設定IP、啟用虛擬交換機等等作業。
+本節會先以AcroCube_IP_Setting_Chinese.jpg說明畫面上的資訊，然後再說明如何設定IP、啟用虛擬交換機等等作業。
 
 ## 前置條件
 

@@ -26,7 +26,7 @@ source: index.md
 
 截圖顯示「監控」是所選主機頁籤列中的一個頁籤；未提供的權限錯誤或入口差異不在本節推定。若頁面沒有顯示監控資訊，先確認所選主機與連線狀態，再依管理者權限及適用版本查證。
 
-![超融合主機監控概觀，顯示 CPU、記憶體、網路與 RAID 統計表](assets/screenshots/mon_overview_chinese.png)
+![超融合主機監控概觀，顯示 CPU、記憶體、網路與 RAID 統計表](assets/screenshots/mon_overview_chinese.jpg)
 
 圖 3.7-1　監控概觀範例。資料依所選主機及目前期間統計；畫面數值不是固定容量或告警門檻。
 
@@ -141,7 +141,7 @@ source: index.md
 
 選取「CPU」後，頁面以時間序列圖呈現所選 CPU 資料，圖下方另有可見資料序列統計表。左側資料序列區可搜尋、全選、清除及勾選要呈現的項目；截圖中可見「整體使用率」、「核心平均時脈」及 CPU 核心相關序列。勾選的項目會呈現在圖表中，左側清單可向下捲動查看更多核心序列。
 
-![CPU 監控頁面，顯示可選資料序列、時間序列圖與統計表](assets/screenshots/mon_cpu_chinese.png)
+![CPU 監控頁面，顯示可選資料序列、時間序列圖與統計表](assets/screenshots/mon_cpu_chinese.jpg)
 
 圖 3.7-2　CPU 資源詳細監控範例。圖例、縱軸單位與統計表應配合所選資料序列閱讀。
 
@@ -160,7 +160,7 @@ source: index.md
 
 選取「記憶體」後，頁面以時間序列圖呈現記憶體相關資料。左側清單可選取要顯示的序列，圖表下方的統計表列出所選資料的最新、最小、平均、最大及單位。
 
-![記憶體監控頁面，顯示記憶體資源序列、趨勢圖及統計值](assets/screenshots/mon_ram_chinese.png)
+![記憶體監控頁面，顯示記憶體資源序列、趨勢圖及統計值](assets/screenshots/mon_ram_chinese.jpg)
 
 圖 3.7-3　記憶體資源詳細監控範例。容量序列與百分比序列使用不同單位，請依圖例及縱軸判讀。
 
@@ -178,7 +178,7 @@ source: index.md
 
 選取「網路」後，可檢視整體網路統計，也可在左側依虛擬交換器選取該網路的指標。截圖顯示 `vSwitch1_VLAN0`、`vSwitch2_VLAN0` 等網路序列；實際名稱及數量依主機組態而異。
 
-![網路監控頁面，顯示整體與各虛擬交換器的傳送、接收速率及封包速率](assets/screenshots/mon_network_chinese.png)
+![網路監控頁面，顯示整體與各虛擬交換器的傳送、接收速率及封包速率](assets/screenshots/mon_network_chinese.jpg)
 
 圖 3.7-4　網路資源詳細監控範例。整體序列與個別虛擬交換器序列的統計範圍不同，應先確認所選序列。
 
@@ -196,7 +196,7 @@ source: index.md
 
 選取「RAID」後，可檢視磁碟陣列的整體統計，並依左側清單選擇特定 RAID 陣列及其讀寫指標。左側序列清單可能超出目前視窗，需在該區域捲動查看完整內容。
 
-![RAID 監控頁面，顯示磁碟陣列的讀寫速率、IOPS 與延遲圖表](assets/screenshots/mon_raid_chimese.png)
+![RAID 監控頁面，顯示磁碟陣列的讀寫速率、IOPS 與延遲圖表](assets/screenshots/mon_raid_chimese.jpg)
 
 圖 3.7-5　RAID 儲存資源詳細監控範例。磁碟陣列名稱及圖中數值為該主機的監控範例。
 
@@ -214,7 +214,7 @@ RAID 讀寫速率、IOPS 與延遲是不同維度：速率描述資料量，IOPS
 
 ## 時間範圍與自訂區間
 
-![監控範圍選單，顯示目前、日、週、月及年等時間範圍](assets/screenshots/mon_time_range_chinese.png)
+![監控範圍選單，顯示目前、日、週、月及年等時間範圍](assets/screenshots/mon_time_range_chinese.jpg)
 
 圖 3.7-6　監控範圍選單範例。可選範圍及自訂區間限制以畫面顯示為準。
 

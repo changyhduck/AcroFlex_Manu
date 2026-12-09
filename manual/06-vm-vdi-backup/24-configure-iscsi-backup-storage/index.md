@@ -33,4 +33,4 @@ AcroFlex 管理員與負責備份及還原的維運人員。
 
 ## 素材規劃
 
-- 已擷取 [加入磁碟入口](assets/screenshots/6.24-01-add-disk.png) 和 [填妥示例值的 iSCSI 表單](assets/screenshots/6.24-02-iscsi-connection-input.png)。圖說標明表單為連線測試前的狀態。
+- 已擷取 [加入磁碟入口](assets/screenshots/6.24-01-add-disk.jpg) 和 [填妥示例值的 iSCSI 表單](assets/screenshots/6.24-02-iscsi-connection-input.jpg)。圖說標明表單為連線測試前的狀態。

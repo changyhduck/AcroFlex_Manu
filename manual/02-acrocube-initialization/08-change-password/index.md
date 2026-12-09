@@ -28,7 +28,7 @@ status: outline
 
 <!-- 列出密碼安全與帳號存取注意事項。 -->
 
-請先解釋AcroCube_Password_Chinese.png的內容後，在開始操作。
+請先解釋AcroCube_Password_Chinese.jpg的內容後，在開始操作。
 
 圖片建議放在解釋之下。
 

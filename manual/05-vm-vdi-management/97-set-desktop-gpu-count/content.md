@@ -27,7 +27,7 @@ GPU 數量與「啟用虛擬 GPU」是兩個欄位。範例桌面原本為 GPU 0
 
 圖 5.97-1　範例桌面目前的 GPU 數量為 0；「啟用虛擬 GPU」已勾選且不可編輯。
 
-![雲桌面 GPU 數量選單完整列出零至五](assets/screenshots/5.97-02-gpu-options-20261202.png)
+![雲桌面 GPU 數量選單完整列出零至五](assets/screenshots/5.97-02-gpu-options-20261202.jpg)
 
 圖 5.97-2　「GPU 數量」下拉選單完整列出 0–5；這些是表單選項，不代表目前環境已有對應數量的可用 GPU。
 

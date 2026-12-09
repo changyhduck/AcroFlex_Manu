@@ -25,7 +25,7 @@ AcroCube 開機時，聽到 **3 聲** 代表作業系統開機完成；聽到 **
 
 畫面中按鈕的可操作狀態會依目前設定而異。例如蜂鳴器已啟用時，「啟用」按鈕可能不可操作，而可使用「停用」關閉功能。
 
-![圖 2.12-1：AcroCube 蜂鳴器設定畫面](assets/screenshots/AcroCube_buzzer_chinese.png)
+![圖 2.12-1：AcroCube 蜂鳴器設定畫面](assets/screenshots/AcroCube_buzzer_chinese.jpg)
 
 ## 前置條件
 

@@ -19,7 +19,7 @@ status: outline
 
 1. 按"登出"按鈕。
 
-   AcroCube_logout_chinese.png放在這。
+   AcroCube_logout_chinese.jpg放在這。
 
 ## 注意事項與限制
 

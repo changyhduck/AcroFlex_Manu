@@ -42,7 +42,7 @@ AcroCube 的管理介面名稱為 **AcroCube Client**。完成硬體安裝並啟
 
 ## 登入畫面
 
-![AcroCube Client 登入畫面](assets/screenshots/AcroCube_Login_Chinese.png)
+![AcroCube Client 登入畫面](assets/screenshots/AcroCube_Login_Chinese.jpg)
 
 圖 2.1-1　AcroCube Client 登入畫面。畫面中的 IP 位址僅為範例，實際登入時請使用目標主機的管理 IP。
 

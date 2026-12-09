@@ -22,7 +22,7 @@ status: complete
 2. 檢查所有主機、工作負載、未同步物件、RAID 與背景任務。記錄各項當下狀態；本次檢查數值見「執行前檢查」。
 3. 點選「超融合主機雲」標題旁的「動作」，再選「重新啟動主機雲」。選單項目作用於整個主機雲。
 
-![AcroFlex 主機雲動作選單，列出重新啟動、關閉、移除與韌體上傳項目](../05-cloud-status/assets/screenshots/cloud-actions-20261126.png)
+![AcroFlex 主機雲動作選單，列出重新啟動、關閉、移除與韌體上傳項目](../05-cloud-status/assets/screenshots/cloud-actions-20261126.jpg)
 
 圖 3.25-1　主機雲動作選單。選擇「重新啟動主機雲」前應再次確認作用範圍是整個主機雲。
 

@@ -16,7 +16,7 @@ source: index.md
 3. 選取「主機虛擬交換器資訊」頁籤。
 4. 依序檢視各網路群組、已指派與可指派網卡、聚合模式及虛擬交換器欄位。
 
-![混合主機虛擬交換器資訊，顯示網路群組、網卡指派、聚合模式及虛擬交換器欄位](../06-hybrid-host-status/assets/screenshots/cube_vswitch_chinese.png)
+![混合主機虛擬交換器資訊，顯示網路群組、網卡指派、聚合模式及虛擬交換器欄位](../06-hybrid-host-status/assets/screenshots/cube_vswitch_chinese.jpg)
 
 圖 3.24-1　主機虛擬交換器資訊範例。圖中的 IP、閘道、DNS、VLAN ID 及網卡指派為該截圖的設定值，不應直接套用至其他主機。
 

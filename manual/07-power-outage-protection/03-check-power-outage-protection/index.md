@@ -29,8 +29,8 @@ AcroFlex 管理員與值班維運人員。
 
 ## 圖片規劃
 
-- `../assets/screenshots/7.1-7.3-01-pfp-configured-20261204.png`：停電防護設定頁的已儲存值。
-- `assets/screenshots/7.3-01-cluster-ups-status-20261204.png`：主機雲的 UPS 當下讀值。
+- `../assets/screenshots/7.1-7.3-01-pfp-configured-20261204.jpg`：停電防護設定頁的已儲存值。
+- `assets/screenshots/7.3-01-cluster-ups-status-20261204.jpg`：主機雲的 UPS 當下讀值。
 
 ## 完成判準與待確認事項
 

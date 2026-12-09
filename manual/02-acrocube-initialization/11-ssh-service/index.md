@@ -30,7 +30,7 @@ AcroCube超融合主機網路必須先設定，SSH服務才可以正常運行。
 
 <!-- 列出遠端存取與資安注意事項。 -->
 
-請先解釋AcroCube_SSH_Chinese.png的內容後，在開始操作。
+請先解釋AcroCube_SSH_Chinese.jpg的內容後，在開始操作。
 
 圖片建議放在解釋之下。
 

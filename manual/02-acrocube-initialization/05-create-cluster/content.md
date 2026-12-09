@@ -39,7 +39,7 @@ source: index.md
 
 在進入下一步前，請確認目前已完成網路與 RAID 設定。若尚未建立 RAID，應先依第 2.4 節完成磁碟陣列建立，避免主機雲建立流程無法繼續。
 
-![圖 2.5-1：AcroCube Client 的建立叢集按鈕](assets/screenshots/AcroCube_Create_Cluster_butten_Chinese.png)
+![圖 2.5-1：AcroCube Client 的建立叢集按鈕](assets/screenshots/AcroCube_Create_Cluster_butten_Chinese.jpg)
 
 ## 2. 檢查「建立新的主機雲」資訊
 
@@ -56,7 +56,7 @@ source: index.md
 
 範例中，VMS IP 為 `192.168.95.108`，遮罩為 `255.255.248.0`；主機 IP 為 `192.168.95.107`，RAID 狀態為 `Ready`，已加入叢集為 `False`。這代表主機已符合建立新的主機雲所需的基本狀態。
 
-![圖 2.5-2：建立新的主機雲對話框](assets/screenshots/AcroCube_Create_Cluster_VMSIP_Chinese.png)
+![圖 2.5-2：建立新的主機雲對話框](assets/screenshots/AcroCube_Create_Cluster_VMSIP_Chinese.jpg)
 
 ## 3. 建立 AcroFlex 超融合主機雲
 

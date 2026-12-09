@@ -27,7 +27,7 @@ source: index.md
 
 範例畫面顯示時區為 `(GMT+08:00) Taipei`，並啟用「自動同步」，NTP 伺服器為 `2.fedora.pool.ntp.org`。畫面中的日期、時間與 NTP 主機名稱僅為範例，請依實際環境設定。
 
-![圖 2.7-1：AcroCube 時間與校時設定畫面](assets/screenshots/AcroCube_Time_Setting_Chinese.png)
+![圖 2.7-1：AcroCube 時間與校時設定畫面](assets/screenshots/AcroCube_Time_Setting_Chinese.jpg)
 
 ## 前置條件
 

@@ -13,7 +13,7 @@ source: index.md
 
 規劃稿指定使用飛瑞 UPS 與 USHA 卡，設定時需要 USHA 卡的 IP 位址。UPS 在市電中斷後提供暫時電力；USHA 卡向 AcroFlex 提供停電資訊。本次測試環境的 AcroFlex Client 顯示 UPS 類別為 **SNMP**、不斷電系統 IP 為 `192.168.92.178`。此位址是本次測試環境的設定值，其他部署應使用各自 USHA 卡的位址。
 
-![停電防護頁面顯示 SNMP 類別、UPS 位址、60 秒延遲及自動恢復選項](../assets/screenshots/7.1-7.3-01-pfp-configured-20261204.png)
+![停電防護頁面顯示 SNMP 類別、UPS 位址、60 秒延遲及自動恢復選項](../assets/screenshots/7.1-7.3-01-pfp-configured-20261204.jpg)
 
 圖 7.1-1　AcroFlex Client「資料保全 → 停電防護」的設定摘要。畫面可確認已儲存的設定，不能單憑此圖推定停電封存與關機流程已在本次操作中執行。
 

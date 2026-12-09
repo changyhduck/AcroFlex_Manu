@@ -34,7 +34,7 @@ AcroCube超融合主機管理介面採用網頁方式呈現，所以預設的通
 
 <!-- 列出連線中斷與防火牆調整注意事項。 -->
 
-請先解釋AcroCube_Port_Chinese.png的內容後，在開始操作。
+請先解釋AcroCube_Port_Chinese.jpg的內容後，在開始操作。
 
 圖片建議放在解釋之下。
 

@@ -23,7 +23,7 @@ source: index.md
 
 範例畫面顯示 SSL 埠號為 `443`，表示可使用預設的 HTTPS 網址連線，例如 `https://<AcroCube 管理 IP>/`。
 
-![圖 2.13-1：AcroCube 管理介面埠號設定畫面](assets/screenshots/AcroCube_Port_Chinese.png)
+![圖 2.13-1：AcroCube 管理介面埠號設定畫面](assets/screenshots/AcroCube_Port_Chinese.jpg)
 
 ## 前置條件
 

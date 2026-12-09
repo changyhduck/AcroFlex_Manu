@@ -32,7 +32,7 @@ AcroFlex 管理員與負責虛擬機器、桌面或基礎架構維運的人員�
 
 ## 圖片規劃
 
-- 雲主機與雲桌面架構示意。此圖依第五章規劃稿繪製，說明共用基底及個人資料磁碟關係，不是產品介面截圖。（assets/images/5.1-vm-desktop-architecture.svg）
+- 雲主機與雲桌面架構示意。此圖依第五章規劃稿繪製，說明共用基底及個人資料磁碟關係，不是產品介面截圖。（assets/images/5.1-vm-desktop-architecture.jpg）
 
 ## 注意事項與限制
 

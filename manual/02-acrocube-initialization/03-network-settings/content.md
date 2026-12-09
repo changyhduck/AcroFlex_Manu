@@ -110,6 +110,6 @@ AcroCube 的 **Active-Active** 綁定不採用 LACP，因此交換器端不需�
 
 ## IP 設定畫面
 
-![AcroCube Client IP 設定畫面](assets/screenshots/AcroCube_IP_Setting_Chinese.png)
+![AcroCube Client IP 設定畫面](assets/screenshots/AcroCube_IP_Setting_Chinese.jpg)
 
 圖 2.3-1　AcroCube Client「IP 設定」頁面範例。

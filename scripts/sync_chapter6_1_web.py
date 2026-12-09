@@ -71,8 +71,8 @@ def chapter() -> str:
 
     body = web.render(markdown, DIRECTORY)
     body = body.replace(
-        '<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/01-vm-snapshot-overview/assets/screenshots/6.1-01-snapshot-entry.png"',
-        '<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/06-vm-vdi-backup/01-vm-snapshot-overview/assets/screenshots/6.1-01-snapshot-entry.png"',
+        '<figure class="figure-card manual-screenshot"><a href="manual/06-vm-vdi-backup/01-vm-snapshot-overview/assets/screenshots/6.1-01-snapshot-entry.jpg"',
+        '<figure class="figure-card manual-screenshot compact-screenshot"><a href="manual/06-vm-vdi-backup/01-vm-snapshot-overview/assets/screenshots/6.1-01-snapshot-entry.jpg"',
         1,
     )
     if body.count("<figure ") != 3 or body.count("<table ") != 2:

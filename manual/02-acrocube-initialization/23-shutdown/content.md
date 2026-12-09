@@ -15,7 +15,7 @@ source: index.md
 
 關機功能位於 AcroCube Client 右上角的電源圖示選單。點選電源圖示後，選單會顯示「**關機**」與「**重開機**」兩個項目。本節僅說明「關機」功能。
 
-![圖 2.23-1：AcroCube Client 電源選單中的關機功能](assets/screenshots/AcroCube_shutdown_chinese.png)
+![圖 2.23-1：AcroCube Client 電源選單中的關機功能](assets/screenshots/AcroCube_shutdown_chinese.jpg)
 
 ## 前置條件
 
@@ -32,7 +32,7 @@ source: index.md
 3. 在選單中點選「**關機**」。
 4. 系統會顯示「您是否現在要關機？」確認對話框。
 
-   ![圖 2.23-2：確認關閉 AcroCube 主機](assets/screenshots/AcroCube_shutdown_confirm_chinese.png)
+   ![圖 2.23-2：確認關閉 AcroCube 主機](assets/screenshots/AcroCube_shutdown_confirm_chinese.jpg)
 
 5. 再次確認關機目標與服務影響無誤後，按下「**好**」開始關機；若不確定或尚未完成前置作業，請按「取消」。
 6. 等待 AcroCube 主機完成正常關機。關機期間請勿強制中斷電源或關閉仍在進行的管理作業。

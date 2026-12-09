@@ -19,4 +19,4 @@ status: draft
 
 ## 素材對照
 
-- 主機資訊實際畫面：`assets/screenshots/3.22-01-host-info.png`
+- 主機資訊實際畫面：`assets/screenshots/3.22-01-host-info.jpg`

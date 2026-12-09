@@ -23,7 +23,7 @@ source: index.md
 
 畫面中的按鈕可用狀態可能會隨目前設定而改變。例如監控已啟用時，「啟用」按鈕可能不可操作，而可使用「停用」結束監控。
 
-![圖 2.20-1：AcroCube 磁碟監控設定頁面](assets/screenshots/AcroCube_disk_monitor_chinese.png)
+![圖 2.20-1：AcroCube 磁碟監控設定頁面](assets/screenshots/AcroCube_disk_monitor_chinese.jpg)
 
 ## 前置條件
 

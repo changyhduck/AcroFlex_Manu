@@ -22,8 +22,8 @@ status: outline
 1. 確認一個pair內有2台混合主機，因為儲存主機是2台一對，所以一對pair若要從混合主機轉換成儲存主機，該pair內必須有2台混合主機。
 2. 選擇預計要轉換的pair，且pair內有2台混合主機。
 3. 轉換前，將該pair上的所有虛擬機器關閉，或轉移至其他混合主機或運算主機；不可有虛擬機器仍在待轉換的pair上執行。
-4. 請參考infra_to_storage1_chinese.png或infra_to_storage2_chinese.png的畫面，按紅色方框內的『轉換為儲存主機』。
-5. 完成轉換後，2台混合主機會變成儲存主機，如infra_to_storage3_chinese.png所示。
+4. 請參考infra_to_storage1_chinese.jpg或infra_to_storage2_chinese.jpg的畫面，按紅色方框內的『轉換為儲存主機』。
+5. 完成轉換後，2台混合主機會變成儲存主機，如infra_to_storage3_chinese.jpg所示。
 6. 儲存主機只能提供儲存空間，不能執行虛擬機器。
 
 ## 注意事項與限制

@@ -67,7 +67,7 @@ status: outline
 
 ## 操作畫面素材規劃
 
-- `assets/images/3.13-add-compute-host-dialog.svg`：依目前 React 元件欄位繪製的介面配置示意，標示輸入主機 IP、查詢後的主機資訊、叢集通訊 IP 選擇及確認／取消控制項。這是原始碼導出的示意圖，不是執行中的 AcroFlex 產品截圖；正式手冊發佈前應以核准環境的實際畫面替換或補充。
+- `assets/images/3.13-add-compute-host-dialog.jpg`：依目前 React 元件欄位繪製的介面配置示意，標示輸入主機 IP、查詢後的主機資訊、叢集通訊 IP 選擇及確認／取消控制項。這是原始碼導出的示意圖，不是執行中的 AcroFlex 產品截圖；正式手冊發佈前應以核准環境的實際畫面替換或補充。
 - `assets/screenshots/3.13-compute-host-live-precheck.jpg`：AcroFlex-134 加入前的實際查詢結果，顯示主機 IP、主機名稱、RAID 狀態、是否已加入叢集及叢集通訊 IP。
 - `assets/screenshots/3.13-compute-host-current-list.jpg`：已加入叢集的 AcroFlex-133，清單顯示「正常」與「就緒」。
 - `assets/screenshots/3.13-compute-host-action-menu.jpg`：已展開的「動作」選單與「增加運算主機」項目。

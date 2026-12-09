@@ -30,7 +30,7 @@ AcroFlex 管理員與負責虛擬機器、桌面或基礎架構維運的人員�
 
 ## 圖片規劃
 
-- 流程概念示意圖（assets/images/5.5-iso-test-flow.svg），不是產品介面截圖或測試結果證據。
+- 流程概念示意圖（assets/images/5.5-iso-test-flow.jpg），不是產品介面截圖或測試結果證據。
 - ISO 測試檔已上傳並完成大小／SHA-256 比對；檔案總管已拍到 Samba 分享的 `ISO` 目錄、完整檔名與檔案大小（assets/screenshots/5.5-02-samba-iso-directory-20261201.jpg），AcroFlex 建立表單的 CD-ROM 也可選取該 ISO（assets/screenshots/5.5-01-iso-in-create-form-20261201.jpg）。當次複製進度與 VM 掛載／讀取結果的實機畫面仍待補；截圖不得顯示密碼。
 
 ## 注意事項與限制

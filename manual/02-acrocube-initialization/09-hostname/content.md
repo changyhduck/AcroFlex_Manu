@@ -23,7 +23,7 @@ source: index.md
 
 範例畫面中的 `node95110` 為目前主機名稱，僅供說明使用。實際名稱請依環境、機房、用途、叢集或節點編號等組織規範設定。
 
-![圖 2.9-1：AcroCube 主機名稱設定畫面](assets/screenshots/AcroCube_Hostname_Chinese.png)
+![圖 2.9-1：AcroCube 主機名稱設定畫面](assets/screenshots/AcroCube_Hostname_Chinese.jpg)
 
 ## 前置條件
 

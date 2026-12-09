@@ -31,7 +31,7 @@ VMS 主機是執行 VMS 服務的 AcroCube 超融合主機。VMS 服務負責管
 
 下圖範例中，主機雲狀態顯示沒有 Cluster，且 `AcroVMS : No`、`Database : No`。此類資訊可協助管理者確認目前沒有可用的 VMS／資料庫服務；實際是否適合執行強制操作，仍應依完整系統狀態與維護程序判斷。
 
-![圖 2.15-1：AcroCube 主機雲設定頁面](assets/screenshots/AcroCube_force_vms_chinese.png)
+![圖 2.15-1：AcroCube 主機雲設定頁面](assets/screenshots/AcroCube_force_vms_chinese.jpg)
 
 ## 前置條件
 

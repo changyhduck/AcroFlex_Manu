@@ -41,7 +41,7 @@ GPU 數量為 0 且虛擬 GPU 已啟用時，範例表單可選上述三種模�
 
 圖 5.98-2　修改表單的「連線模式」目前為 `AcroSpice`；同一區可查看 GPU 數量、QXL 模式與虛擬 GPU 狀態。
 
-![雲桌面連線模式下拉選單完整顯示 AcroSpice、AcroRDP 與全部](assets/screenshots/5.98-03-connection-options-20261202.png)
+![雲桌面連線模式下拉選單完整顯示 AcroSpice、AcroRDP 與全部](assets/screenshots/5.98-03-connection-options-20261202.jpg)
 
 圖 5.98-3　完整選單列出 `AcroSpice`、`AcroRDP` 及「全部」三項；展開選單本身不會變更已儲存設定。
 

@@ -24,11 +24,11 @@ source: index.md
 3. 在確認視窗閱讀「現在要關閉主機雲嗎？」。核對目標及影響範圍後，輸入具管理權限的帳號與密碼，送出關機命令。
 4. 命令送出後，系統會自動關機。AcroFlex Client 不會再顯示可判斷關機完成狀態的訊息；本節操作流程到此結束。
 
-![送出前的關閉主機雲確認視窗](assets/screenshots/3.26-01-confirm-shutdown-20261126.png)
+![送出前的關閉主機雲確認視窗](assets/screenshots/3.26-01-confirm-shutdown-20261126.jpg)
 
 圖 3.26-1　AcroFlex Client 的「關閉主機雲」確認視窗。核對叢集範圍及提示內容後，輸入管理帳號與密碼送出命令。
 
-![送出命令後的 AcroFlex Client 主機雲畫面](assets/screenshots/3.26-02-command-submitted-20261126.png)
+![送出命令後的 AcroFlex Client 主機雲畫面](assets/screenshots/3.26-02-command-submitted-20261126.jpg)
 
 圖 3.26-2　命令送出後的實際畫面。系統接手後自動關機；管理介面不會再顯示可判斷關機完成狀態的訊息。
 

@@ -21,7 +21,7 @@ source: index.md
 
 1. 在「超融合主機雲」標題旁點選「動作」下拉選單。
 
-   ![主機雲動作選單中的移除主機雲命令](../05-cloud-status/assets/screenshots/cloud-actions-20261126.png)
+   ![主機雲動作選單中的移除主機雲命令](../05-cloud-status/assets/screenshots/cloud-actions-20261126.jpg)
 
    圖 3.27-1　主機雲「動作」下拉選單。選取「移除主機雲」以開啟確認視窗。
 

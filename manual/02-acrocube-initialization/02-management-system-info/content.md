@@ -92,6 +92,6 @@ CPU 資訊區位於畫面左側，提供下列內容：
 
 ## 系統資訊畫面
 
-![AcroCube Client 系統資訊頁面](assets/screenshots/AcroCube_Client_System_info_chinese.png)
+![AcroCube Client 系統資訊頁面](assets/screenshots/AcroCube_Client_System_info_chinese.jpg)
 
 圖 2.2-1　AcroCube Client「系統資訊」頁面範例。

@@ -29,11 +29,11 @@ source: index.md
 1. 在左側裝置樹狀目錄中，點選配對右側的「…」，再選擇「增加容錯主機」。
 2. 選取該配對，在右側內容區開啟「動作」選單，再選擇「增加容錯主機」。
 
-![由左側配對旁的「…」選單開啟「增加容錯主機」](assets/screenshots/infra_add_ha1_chinese.png)
+![由左側配對旁的「…」選單開啟「增加容錯主機」](assets/screenshots/infra_add_ha1_chinese.jpg)
 
 圖 3.8-1　由裝置樹狀目錄中配對旁的選單開啟「增加容錯主機」。
 
-![由配對內容區的「動作」選單開啟「增加容錯主機」](assets/screenshots/infra_add_ha2_chinese.png)
+![由配對內容區的「動作」選單開啟「增加容錯主機」](assets/screenshots/infra_add_ha2_chinese.jpg)
 
 圖 3.8-2　由配對內容區的「動作」選單開啟「增加容錯主機」。
 
@@ -43,7 +43,7 @@ source: index.md
 
 「加入容錯主機」視窗會顯示管理入口及主機列表。請在新主機的「主機 IP」欄位輸入該主機的管理 IP。畫面查詢到主機資料後，核對顯示的主機資訊是否屬於預定加入的設備。
 
-![「加入容錯主機」視窗，紅框標示新主機的主機 IP 欄位，綠框標示叢集通訊 IP 選單](assets/screenshots/infra_input_ha_chinese.png)
+![「加入容錯主機」視窗，紅框標示新主機的主機 IP 欄位，綠框標示叢集通訊 IP 選單](assets/screenshots/infra_input_ha_chinese.jpg)
 
 圖 3.8-3　輸入新主機管理 IP，並依網路規劃選擇叢集通訊 IP。畫面內 IP 與主機名稱為範例，實際操作應使用目前環境的設定。
 
@@ -57,13 +57,13 @@ source: index.md
 
 送出後，AcroFlex Client 會登出。重新登入時，若作業尚未開始同步，畫面可能顯示「資料同步中」，狀態為「處理中」，磁碟區狀態為「等待中」，進度為 `0%`。
 
-![資料同步作業正在等待，磁碟區狀態顯示「等待中」及 0% 進度](assets/screenshots/infra_add_ha_waiting_chinese.png)
+![資料同步作業正在等待，磁碟區狀態顯示「等待中」及 0% 進度](assets/screenshots/infra_add_ha_waiting_chinese.jpg)
 
 圖 3.8-4　資料同步開始前的等待狀態範例。
 
 開始同步後，畫面會顯示磁碟區狀態及同步進度。原主機上的資料量越大，同步所需時間越長。可以留在此畫面查看進度，也可以按「離開」關閉視窗後離開；關閉視窗不代表同步作業已完成或已取消。
 
-![資料同步作業正在處理，畫面顯示磁碟區狀態及同步進度](assets/screenshots/infra_add_ha_processing_chinese.png)
+![資料同步作業正在處理，畫面顯示磁碟區狀態及同步進度](assets/screenshots/infra_add_ha_processing_chinese.jpg)
 
 圖 3.8-5　資料同步進行中的狀態與進度範例。圖中百分比是截圖當時的進度，不代表完成所需時間。
 
@@ -73,7 +73,7 @@ source: index.md
 
 依本節操作綱要，作業完成後重新登入 AcroFlex Client，展開第一個配對，確認其中列出原主機及新加入的主機。下圖為配對下顯示兩台混合主機的結果範例。
 
-![第一個配對下列出原有與新加入的兩台超融合混合主機](assets/screenshots/infra_after_add_ha_chinese.png)
+![第一個配對下列出原有與新加入的兩台超融合混合主機](assets/screenshots/infra_after_add_ha_chinese.jpg)
 
 圖 3.8-6　第一個配對下顯示兩台超融合混合主機。主機名稱為畫面範例。
 

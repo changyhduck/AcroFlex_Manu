@@ -13,7 +13,7 @@ source: index.md
 
 在 AcroFlex Client 的**雲主機管理 → 雲主機操作**中選取目標雲主機，先確認摘要頁標題。按標題旁的 **快照** 相機圖示，並再次核對視窗的「在 *雲主機名稱* 上拍攝快照層」文字；同一視窗下方即為「快照層列表」。圖 6.3-1 的目標是 `Windows10`，因此列表中的項目都應以這台雲主機為操作對象。
 
-![Windows10 快照層列表顯示四筆快照的建立時間、大小、保留、狀態與描述](assets/screenshots/6.3-01-snapshot-list.png)
+![Windows10 快照層列表顯示四筆快照的建立時間、大小、保留、狀態與描述](assets/screenshots/6.3-01-snapshot-list.jpg)
 
 圖 6.3-1　`Windows10` 的快照層列表。左側欄位顯示四筆快照的時間、大小、保留方式、狀態與描述；橫向捲動可查看右側完整操作欄。
 
@@ -41,7 +41,7 @@ source: index.md
 | 還原快照層 | 以指定快照層執行復原，見 [6.9](../09-restore-vm-snapshot/index.md)。 |
 | 掛載並檢視此快照層 | 檢視指定快照層，見 [6.7](../07-view-vm-snapshot/index.md)；檢視設定見 [6.8](../08-configure-snapshot-view/index.md)。 |
 
-![快照層列表向右捲動後顯示每列的修改、刪除、還原及掛載檢視圖示](assets/screenshots/6.3-02-list-actions.png)
+![快照層列表向右捲動後顯示每列的修改、刪除、還原及掛載檢視圖示](assets/screenshots/6.3-02-list-actions.jpg)
 
 圖 6.3-2　向右捲動後可看見各快照列的操作圖示。畫面最右依序為修改、刪除、還原、掛載檢視；下方另有獨立的「停止檢視」按鈕，並非某一列的操作。此處僅辨識入口，沒有按下這些動作。
 

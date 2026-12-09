@@ -16,13 +16,13 @@ AHC-F3000 是 AcroCube 的 2U 機架式 All-Flash 超融合主機。所有資料
 
 AHC-F3000 的前面板提供磁碟槽、系統控制與狀態區、前置維護介面及機架把手。依訂購組態，可採用 3.5 吋 12-bay、2.5 吋 24-bay 或 2.5 吋 16-bay 的磁碟槽配置；下列圖片展示 12-bay 與 24-bay 前面板範例。
 
-![圖 1.1-1：AHC-F3000 12-bay 前面板](assets/images/AHC-F3000-12b-front.png)
+![圖 1.1-1：AHC-F3000 12-bay 前面板](assets/images/AHC-F3000-12b-front.jpg)
 
-![圖 1.1-2：AHC-F3000 24-bay 前面板](assets/images/AHC-F3000-24b-front.png)
+![圖 1.1-2：AHC-F3000 24-bay 前面板](assets/images/AHC-F3000-24b-front.jpg)
 
 後面板配置備援電源供應器、散熱模組、I/O／管理連接埠及 PCIe 擴充卡插槽。實際可見的網路連接埠會隨已安裝網路卡而不同。
 
-![圖 1.1-3：AHC-F3000 後面板](assets/images/AHC-F3000-Back.png)
+![圖 1.1-3：AHC-F3000 後面板](assets/images/AHC-F3000-Back.jpg)
 
 ## 主機組態重點
 

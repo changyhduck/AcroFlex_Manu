@@ -33,9 +33,9 @@ AcroFlex 管理員及 UPS 維護人員。
 
 ## 圖片規劃
 
-- `assets/screenshots/7.2-01-ups-settings-20261204.png`：設定不斷電系統視窗與本次輸入值。
-- `assets/screenshots/7.2-02-ups-delay-options-20261204.png`：此版本可選的延遲秒數。
-- `../assets/screenshots/7.1-7.3-01-pfp-configured-20261204.png`：儲存後的停電防護設定摘要。
+- `assets/screenshots/7.2-01-ups-settings-20261204.jpg`：設定不斷電系統視窗與本次輸入值。
+- `assets/screenshots/7.2-02-ups-delay-options-20261204.jpg`：此版本可選的延遲秒數。
+- `../assets/screenshots/7.1-7.3-01-pfp-configured-20261204.jpg`：儲存後的停電防護設定摘要。
 
 ## 注意事項與待確認事項
 

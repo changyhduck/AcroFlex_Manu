@@ -18,7 +18,7 @@ AcroFlex 以整台雲主機為備份單位。備份模式決定要保存哪些�
 | **僅磁碟** | 虛擬機器設定檔與虛擬磁碟。 |
 | **完整系統** | 虛擬機器設定檔、虛擬磁碟，以及雲主機執行中的記憶體與 CPU 狀態。若維運目標包含恢復執行中的狀態，須在目標部署版本確認適用的電源狀態及實際可還原的內容。 |
 
-![Windows10 修改畫面的快照模式提供僅磁碟與完整系統](../01-vm-snapshot-overview/assets/screenshots/6.1-02-snapshot-mode.png)
+![Windows10 修改畫面的快照模式提供僅磁碟與完整系統](../01-vm-snapshot-overview/assets/screenshots/6.1-02-snapshot-mode.jpg)
 
 圖 6.23-1　**快照模式** 位於雲主機修改畫面。圖中的 `Windows10` 選用 **僅磁碟**。
 
@@ -32,7 +32,7 @@ AcroFlex 以整台雲主機為備份單位。備份模式決定要保存哪些�
 | NAS 儲存器 | 以 `Samba` 連線至指定分享路徑。見 [6.25 設定備份連線-NAS備份儲存器](../25-configure-nas-backup-storage/content.md)。 |
 | USB 外接磁碟機 | 適用於單機版 AcroFlex，且須有對應功能授權。見 [6.26 設定備份連線-USB外接硬碟](../26-configure-usb-backup-disk/index.md)。 |
 
-![雲主機備份管理畫面列出容量摘要、左側來源與右側備份結果](../25-configure-nas-backup-storage/assets/screenshots/6.25-02-existing-backup.png)
+![雲主機備份管理畫面列出容量摘要、左側來源與右側備份結果](../25-configure-nas-backup-storage/assets/screenshots/6.25-02-existing-backup.jpg)
 
 圖 6.23-2　左側是來源雲主機，右側是備份端紀錄。`Windows10` 在右側顯示 **成功** 與備份時間，畫面上方的 **可用容量** 是目前備份空間的容量資訊。
 

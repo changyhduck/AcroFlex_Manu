@@ -23,10 +23,10 @@ status: outline
 
 1. 點選“關機”按鈕。會跳出讓您確認的對話框。
 
-   圖片AcroCube_shutdown_chinese.png放這。
+   圖片AcroCube_shutdown_chinese.jpg放這。
 2. 在對話框內點選“好”按鈕。
 
-   圖片AcroCube_shutdown_confirm_chinese.png放這。
+   圖片AcroCube_shutdown_confirm_chinese.jpg放這。
 3. AcroCube超融合主機將會關機。
 
 ## 注意事項與限制

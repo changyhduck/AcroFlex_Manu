@@ -15,7 +15,7 @@ AcroFlex 可將直接接在伺服器上的 USB 外接硬碟設為備份目的地
 2. 將外接硬碟接到這台伺服器的 USB 埠。若有多顆同型號硬碟，先記下目標磁碟的型號及序號，供選擇時比對。
 3. 若備份表單中的 **USB** 選項不可用，核對是否為單節點部署，以及是否具備 `BKLite` 授權。多節點環境可評估 [6.24 的 iSCSI](../24-configure-iscsi-backup-storage/content.md) 或 [6.25 的 NAS](../25-configure-nas-backup-storage/content.md)。
 
-![超融合主機雲的主機資訊列出一台混合主機 AcroFlex-133，狀態正常且連線就緒](assets/screenshots/6.26-01-single-node.png)
+![超融合主機雲的主機資訊列出一台混合主機 AcroFlex-133，狀態正常且連線就緒](assets/screenshots/6.26-01-single-node.jpg)
 
 圖 6.26-1　指定測試環境的「主機資訊」只有一筆主機紀錄。先確認部署為單節點，再核對伺服器上的 USB 裝置。
 
@@ -25,7 +25,7 @@ AcroFlex 可將直接接在伺服器上的 USB 外接硬碟設為備份目的地
 2. 將 **備份到** 選為 **USB**，在 **可用的本機 USB 磁碟** 選擇硬碟。清單項目顯示廠牌、產品名稱及括號內的序號。本例選用 `Western Digital My Passport 07A8`，畫面序號末六碼為 `4E4D35`。
 3. 按 **檢查磁碟**，等候 **備份空間狀態** 更新後，再核對版本和名稱。如果介面顯示「沒有可用的 USB 裝置」，先核對伺服器端的實體連接，再重新開啟新增表單查看裝置清單。
 
-![新增備份空間選取 USB，磁碟下拉清單顯示 Western Digital My Passport 07A8 及序號](assets/screenshots/6.26-02-usb-backup-device.png)
+![新增備份空間選取 USB，磁碟下拉清單顯示 Western Digital My Passport 07A8 及序號](assets/screenshots/6.26-02-usb-backup-device.jpg)
 
 圖 6.26-2　已選定 USB 磁碟，尚未執行檢查。此時狀態為「不適用」，兩個版本欄位顯示 `-`，**確認** 尚不可按。
 
@@ -37,7 +37,7 @@ AcroFlex 可將直接接在伺服器上的 USB 外接硬碟設為備份目的地
 | **本機版本**、**空間版本** | 本例兩欄均為 `3`，分別顯示本機與磁碟備份空間的版本。若介面提示版本不相容，先確認相容性及既有備份的處理方式。 |
 | **空間名稱** | 本例檢查後帶入磁碟既有的名稱 `abc`。套用前請核對名稱與磁碟序號，確定選的是預定的備份空間。 |
 
-![USB 磁碟檢查後顯示使用中，本機版本與空間版本均為 3，並帶入空間名稱 abc](assets/screenshots/6.26-03-usb-disk-check.png)
+![USB 磁碟檢查後顯示使用中，本機版本與空間版本均為 3，並帶入空間名稱 abc](assets/screenshots/6.26-03-usb-disk-check.jpg)
 
 圖 6.26-3　檢查完成後可讀到空間狀態、版本與既有名稱。此畫面停在套用前。
 

@@ -42,7 +42,7 @@ source: index.md
 
 ## 畫面說明
 
-![ISO 上傳與掛載驗證流程示意圖](assets/images/5.5-iso-test-flow.svg)
+![ISO 上傳與掛載驗證流程示意圖](assets/images/5.5-iso-test-flow.jpg)
 
 圖 5.5-1　ISO 檔案核對、複製至 `manager/ISO`、重新載入 AcroFlex 清單、掛載至測試 VM，最後在 Guest OS 確認可讀的流程示意。此圖不是實機畫面或操作結果證據。
 

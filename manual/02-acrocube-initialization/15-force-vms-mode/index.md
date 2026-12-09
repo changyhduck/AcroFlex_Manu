@@ -35,7 +35,7 @@ VMS服務是管理整個AcroFlex超融合主機雲的軟體，相當於VMware的
 
 <!-- 列出角色切換、服務與資料風險。 -->
 
-請先解釋AcroCube_force_vms_chinese.png後，再開始操作。
+請先解釋AcroCube_force_vms_chinese.jpg後，再開始操作。
 
 圖片放在解釋下。
 

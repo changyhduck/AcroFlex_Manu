@@ -23,7 +23,7 @@ source: index.md
 
 圖 5.66-1　另一個實機畫面中的 `RD_Seed` 已有一台衍生桌面，但「更新雲桌面」仍停用；衍生桌面數量本身不足以證明可更新。
 
-![Office_Seed 的動作選單顯示更新雲桌面停用](assets/screenshots/5.66-03-one-desktop-update-disabled-20261203.png)
+![Office_Seed 的動作選單顯示更新雲桌面停用](assets/screenshots/5.66-03-one-desktop-update-disabled-20261203.jpg)
 
 圖 5.66-2　本次測試環境的 `Office_Seed` 已建立一台桌面，但「更新雲桌面」仍停用。此圖不代表已執行更新。
 

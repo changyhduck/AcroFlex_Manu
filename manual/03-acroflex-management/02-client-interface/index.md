@@ -11,7 +11,7 @@ status: outline
 
 建立 AcroFlex Client 主畫面的導覽，讓讀者了解各功能入口與狀態資訊。
 
-藉由infra_main_page_chinese.png圖片解釋AcroFlex Client每一個區域的功能。
+藉由infra_main_page_chinese.jpg圖片解釋AcroFlex Client每一個區域的功能。
 
 ## 前置條件
 
@@ -41,7 +41,7 @@ status: outline
 
 實際功能會依系統版本、角色權限與主機組態而異；圖片與欄位名稱待素材確認。
 
-請依據infra_main_page_chinese.png詳細解釋AcroFlex Client的操作方式和操作邏輯。
+請依據infra_main_page_chinese.jpg詳細解釋AcroFlex Client的操作方式和操作邏輯。
 
 ## 素材對照
 

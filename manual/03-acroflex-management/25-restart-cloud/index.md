@@ -24,7 +24,7 @@ status: complete
 
 ## 螢幕快照
 
-- 動作選單：`../05-cloud-status/assets/screenshots/cloud-actions-20261126.png`
+- 動作選單：`../05-cloud-status/assets/screenshots/cloud-actions-20261126.jpg`
 - 重新啟動後管理連線逾時：`assets/screenshots/3.25-02-after-submit-1795660542536.jpg`
 - 重新連線後的主機雲總覽：`assets/screenshots/3.25-03-after-reconnect.jpg`
 - 待補：確認視窗與命令已送出訊息的原始清晰截圖。

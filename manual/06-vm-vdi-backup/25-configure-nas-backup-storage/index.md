@@ -33,4 +33,4 @@ AcroFlex 管理員與負責備份及還原的維運人員。
 
 ## 素材規劃
 
-- 已擷取 [填妥資料的 NAS 連線表單](assets/screenshots/6.25-nas-connection-input.png)、[先前已套用的 Samba 設定](assets/screenshots/6.25-01-nas-configured.jpg) 與 [容量及既有備份紀錄](assets/screenshots/6.25-02-existing-backup.png)。
+- 已擷取 [填妥資料的 NAS 連線表單](assets/screenshots/6.25-nas-connection-input.jpg)、[先前已套用的 Samba 設定](assets/screenshots/6.25-01-nas-configured.jpg) 與 [容量及既有備份紀錄](assets/screenshots/6.25-02-existing-backup.jpg)。

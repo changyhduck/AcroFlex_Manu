@@ -30,11 +30,11 @@ source: index.md
 
 ## 畫面總覽與摘要指標
 
-![整體營運總覽的摘要指標及資源與狀態卡片](assets/screenshots/op_cards_part1_chinese.png)
+![整體營運總覽的摘要指標及資源與狀態卡片](assets/screenshots/op_cards_part1_chinese.jpg)
 
 圖 3.3-1　整體營運總覽上半部：摘要指標、資源、基礎架構健康、系統工作與虛擬資源狀態。
 
-![整體營運總覽的雲桌面連線、CPU 趨勢與容量趨勢卡片](assets/screenshots/op_cards_part2_chinese.png)
+![整體營運總覽的雲桌面連線、CPU 趨勢與容量趨勢卡片](assets/screenshots/op_cards_part2_chinese.jpg)
 
 圖 3.3-2　整體營運總覽下半部：雲桌面連線狀態、CPU 趨勢及容量與趨勢。此圖上緣與圖 3.3-1 有重疊，並非另一組重複卡片。
 
@@ -143,7 +143,7 @@ CPU 標題旁有說明圖示；截圖未開啟說明內容，本節不自行補�
 
 ## 切換快速套用視角
 
-![快速套用視角選單中的整體營運總覽、基礎架構巡檢與桌面交付概況](assets/screenshots/op_group_info_chinese.png)
+![快速套用視角選單中的整體營運總覽、基礎架構巡檢與桌面交付概況](assets/screenshots/op_group_info_chinese.jpg)
 
 圖 3.3-3　快速套用視角選單。勾選符號標示目前選取「整體營運總覽」。
 
@@ -166,7 +166,7 @@ CPU 標題旁有說明圖示；截圖未開啟說明內容，本節不自行補�
 
 ## 自訂卡片的顯示與排列
 
-![自訂 Dashboard 的卡片清單、顯示切換、排列把手及回復預設按鈕](assets/screenshots/op_config_card_chinese.png)
+![自訂 Dashboard 的卡片清單、顯示切換、排列把手及回復預設按鈕](assets/screenshots/op_config_card_chinese.jpg)
 
 圖 3.3-4　自訂 Dashboard 編輯面板。頁面上方顯示「完成編輯」，面板內列出 11 張可設定卡片。
 
@@ -199,7 +199,7 @@ CPU 標題旁有說明圖示；截圖未開啟說明內容，本節不自行補�
 
 > 重要：綱要將本項稱為「CPU 歷史資料的閾值」，調整閾值後，CPU便會在閾值區域顯示綠色、橘色或紅色。此設定套用至 CPU 圓環、折線與熱圖，僅儲存在目前瀏覽器，不影響系統警告／嚴重統計，也不改變容量趨勢。
 
-![CPU 配色設定的兩個分界點、色段限制及儲存控制項](assets/screenshots/op_cpu_threshold_chinese.png)
+![CPU 配色設定的兩個分界點、色段限制及儲存控制項](assets/screenshots/op_cpu_threshold_chinese.jpg)
 
 圖 3.3-5　CPU 配色設定。截圖的綠色／橘色分界為 60%，橘色／紅色分界為 80%。
 

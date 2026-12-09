@@ -34,9 +34,9 @@ status: outline
 
 <!-- 列出時間差異對系統的影響。 -->
 
-AcroCube_Time_Setting_Chinese.png 操作綱要4之後即可
+AcroCube_Time_Setting_Chinese.jpg 操作綱要4之後即可
 
-在開始時，請先解釋AcroCube_Time_Setting_Chinese.png 的內容。之後再開始操作。
+在開始時，請先解釋AcroCube_Time_Setting_Chinese.jpg 的內容。之後再開始操作。
 
 ## 素材對照
 

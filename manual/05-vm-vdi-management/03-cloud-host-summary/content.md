@@ -73,19 +73,19 @@ source: index.md
 
 摘要的「快照排程」與「排程備份」數字可作為查看相關設定的入口。點選 Windows10 的快照排程「1」後，排程快照頁面只顯示與 Windows10 關聯的項目；圖 5.3-5 中名為 test 的排程顯示「啟用：是」、雲主機數 3、使用者磁碟數 2，以及每週星期日的易讀解析。這些是排程設定與關聯範圍，不代表快照任務已執行或成功。
 
-![只顯示與 Windows10 關聯的排程快照列表](assets/screenshots/5.3-05-snapshot-schedule-filter.png)
+![只顯示與 Windows10 關聯的排程快照列表](assets/screenshots/5.3-05-snapshot-schedule-filter.jpg)
 
 圖 5.3-5　從摘要的快照排程數字進入排程快照頁；列表已套用 Windows10 關聯篩選，顯示 test 排程的啟用與週期資訊。
 
 點選摘要的排程備份「1」後，備份排程頁面同樣只顯示與 Windows10 關聯的項目。圖 5.3-6 中名為 testbk 的排程顯示「啟用：是」、雲主機數 3、使用者磁碟數 2，以及每月「最後一個」的易讀解析。排程是否已執行及備份結果，須另看任務紀錄。
 
-![只顯示與 Windows10 關聯的備份排程列表](assets/screenshots/5.3-06-backup-schedule-filter.png)
+![只顯示與 Windows10 關聯的備份排程列表](assets/screenshots/5.3-06-backup-schedule-filter.jpg)
 
 圖 5.3-6　從摘要的排程備份數字進入備份排程頁；列表已套用 Windows10 關聯篩選，顯示 testbk 排程的啟用與週期資訊。
 
 關機 VM 的「修改」表單中可切換至「資源群組」頁籤。圖 5.3-7 顯示此 Windows10 VM 當時的「執行群組」為「無」、「預設執行主機」為 AcroFlex-131；圖中沒有展開兩個選單，不能據此判斷其他可選項目。摘要以「-」顯示當時未列出執行群組，與表單中的「無」相符。後來建立的資源群組及候選主機見 5.42–5.43；不同日期的畫面值不應視為同一時間的設定。
 
-![Windows10 修改表單的資源群組頁籤，顯示執行群組與預設執行主機](assets/screenshots/5.3-07-resource-group-settings.png)
+![Windows10 修改表單的資源群組頁籤，顯示執行群組與預設執行主機](assets/screenshots/5.3-07-resource-group-settings.jpg)
 
 圖 5.3-7　資源群組頁籤。Windows10 的執行群組選為「無」，預設執行主機選為 AcroFlex-131；這是檢視當下的設定值。
 

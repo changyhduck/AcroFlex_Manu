@@ -20,4 +20,4 @@ status: draft
 
 ## 素材對照
 
-- 主機虛擬交換器畫面：`../06-hybrid-host-status/assets/screenshots/cube_vswitch_chinese.png`
+- 主機虛擬交換器畫面：`../06-hybrid-host-status/assets/screenshots/cube_vswitch_chinese.jpg`

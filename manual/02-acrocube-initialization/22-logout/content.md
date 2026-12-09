@@ -15,7 +15,7 @@ AcroCube Client 的「**登出**」按鈕位於頁面上方的主功能列，靠
 
 下圖顯示 AcroCube Client 上方功能列中的「登出」按鈕位置。
 
-![圖 2.22-1：AcroCube Client 的登出按鈕](assets/screenshots/AcroCube_logout_chinese.png)
+![圖 2.22-1：AcroCube Client 的登出按鈕](assets/screenshots/AcroCube_logout_chinese.jpg)
 
 ## 登出步驟
 

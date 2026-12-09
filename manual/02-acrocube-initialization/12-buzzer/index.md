@@ -32,7 +32,7 @@ AcroCube超融合主機開機時，3聲表示作業系統開機完成，9聲表�
 
 <!-- 列出告警辨識相關注意事項。 -->
 
-請先解釋AcroCube_buzzer_chinese.png的內容後，在開始操作。
+請先解釋AcroCube_buzzer_chinese.jpg的內容後，在開始操作。
 
 圖片建議放在解釋之下。
 

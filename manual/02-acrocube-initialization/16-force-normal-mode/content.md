@@ -29,7 +29,7 @@ source: index.md
 
 下圖為「主機雲設定」頁面範例。可先查看「主機雲狀態」中的維護模式、節點模式及節點狀態等資訊，再決定是否可以按下「一般模式」。
 
-![圖 2.16-1：AcroCube 主機雲設定頁面的一般模式功能](assets/screenshots/AcroCube_force_normal_chinese.png)
+![圖 2.16-1：AcroCube 主機雲設定頁面的一般模式功能](assets/screenshots/AcroCube_force_normal_chinese.jpg)
 
 ## 前置條件
 

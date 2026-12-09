@@ -44,11 +44,11 @@ source: index.md
 
 兩個入口都會顯示配對可用的動作。操作前仍須核對配對對象；不要因選單是從單一主機旁開啟，就誤以為只會轉換該台主機。
 
-![儲存配對中選取主機後開啟的選單，紅框標示「轉換為混合主機」](assets/screenshots/infra_to_hybrid1_chinese.png)
+![儲存配對中選取主機後開啟的選單，紅框標示「轉換為混合主機」](assets/screenshots/infra_to_hybrid1_chinese.jpg)
 
 圖 3.12-1　由儲存配對內的主機列旁開啟選單；選單標題顯示配對 1，並標示「轉換為混合主機」。
 
-![儲存配對頁面標題旁的「動作」選單，紅框標示「轉換為混合主機」](assets/screenshots/infra_to_hybrid2_chinese.png)
+![儲存配對頁面標題旁的「動作」選單，紅框標示「轉換為混合主機」](assets/screenshots/infra_to_hybrid2_chinese.jpg)
 
 圖 3.12-2　由配對頁面標題旁的「動作」選單開啟轉換功能。
 
@@ -70,7 +70,7 @@ source: index.md
 
 轉換完成後，目標配對應出現在「混合主機」分類下，並包含原本的兩台主機。圖 3.12-3 以配對 1 為例，紅框標示混合主機分類、配對及兩台主機。
 
-![混合主機分類下的配對 1，展開後顯示 AcroFlex-131 與 AcroFlex-132](assets/screenshots/infra_to_hybrid3_chinese.png)
+![混合主機分類下的配對 1，展開後顯示 AcroFlex-131 與 AcroFlex-132](assets/screenshots/infra_to_hybrid3_chinese.jpg)
 
 圖 3.12-3　轉換後的結果範例：原配對中的兩台主機列於「混合主機」分類。
 

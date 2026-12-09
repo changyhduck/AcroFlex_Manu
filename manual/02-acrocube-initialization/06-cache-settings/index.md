@@ -27,13 +27,13 @@ status: outline
 
 1. 點選快取欄位下的設定鍵。
 
-   請用AcroCube_Cache_Button_chinese.png解釋要如何操作。圖片放在解釋之下。
+   請用AcroCube_Cache_Button_chinese.jpg解釋要如何操作。圖片放在解釋之下。
 2. 請閱讀快取設定的對話框，了解現在快取裝置的狀態。
 
-   請用AcroCube_Cache_Before_Chinese.png解釋快取設定對話框，包括欄位。圖片放在解釋之下。
+   請用AcroCube_Cache_Before_Chinese.jpg解釋快取設定對話框，包括欄位。圖片放在解釋之下。
 3. 選擇NVMe裝置的快取狀態。
 
-   請用AcroCube_Cache_Set_type_chinese.png解釋要如何操作，並解釋下拉選單的選項。圖片放在解釋之下。
+   請用AcroCube_Cache_Set_type_chinese.jpg解釋要如何操作，並解釋下拉選單的選項。圖片放在解釋之下。
 
    none=沒有被設定為快取。
 

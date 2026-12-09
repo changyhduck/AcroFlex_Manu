@@ -16,7 +16,7 @@ source: index.md
 3. 核對頁面標題及主機名稱，確認檢視對象正確。
 4. 選取「主機資訊」頁籤。
 
-![AcroFlex-131 的主機資訊頁面，顯示警示、基本資訊、CPU、記憶體與網路卡資訊](assets/screenshots/3.22-01-host-info.png)
+![AcroFlex-131 的主機資訊頁面，顯示警示、基本資訊、CPU、記憶體與網路卡資訊](assets/screenshots/3.22-01-host-info.jpg)
 
 圖 3.22-1　AcroFlex-131 的主機資訊範例。截圖擷取於 2026 年 11 月 26 日；主機當時處於「可維護」狀態，韌體版本為 AcroFlex-v5.1.111.0。畫面數值僅代表截圖當下狀態。
 

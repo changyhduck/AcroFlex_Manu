@@ -35,7 +35,7 @@ status: outline
 
 <!-- 列出效能與穩定性影響。 -->
 
-請先解釋AcroCube_disk_queue_depth_chinese.png的內容後，在開始操作。
+請先解釋AcroCube_disk_queue_depth_chinese.jpg的內容後，在開始操作。
 
 圖片建議放在解釋之下。
 

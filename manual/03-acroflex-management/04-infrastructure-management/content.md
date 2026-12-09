@@ -34,7 +34,7 @@ AcroCube 指實體超融合主機硬體；AcroFlex 指由一台或多台 AcroCub
 
 ## 畫面分區與裝置導覽
 
-![超融合基礎架構的裝置樹狀目錄、主機雲頁籤、混合主機列表及統計卡片](assets/screenshots/infra_manager_chinese.png)
+![超融合基礎架構的裝置樹狀目錄、主機雲頁籤、混合主機列表及統計卡片](assets/screenshots/infra_manager_chinese.jpg)
 
 圖 3.4-1　超融合基礎架構管理頁面。圖中選取「超融合主機雲」及「主機雲資訊」；主機名稱、資源數值與狀態均為截圖示例。
 

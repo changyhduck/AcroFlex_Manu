@@ -33,7 +33,7 @@ source: index.md
 
 下圖範例中，每顆磁碟的 Command Depth 欄位均顯示 `30`，且每列都有獨立的「確認」按鈕。調整前應以插槽、型號、狀態及原廠建議值核對目標，不要直接複製其他磁碟的數值。
 
-![圖 2.21-1：AcroCube 磁碟機 Command Depth 設定頁面](assets/screenshots/AcroCube_disk_queue_depth_chinese.png)
+![圖 2.21-1：AcroCube 磁碟機 Command Depth 設定頁面](assets/screenshots/AcroCube_disk_queue_depth_chinese.jpg)
 
 ## 前置條件
 

@@ -28,7 +28,7 @@ source: index.md
 
 請先確認目標 RAID 的狀態為 `Ready`。畫面中的 RAID ID、RAID 等級、使用容量與總容量可協助確認目前操作的是預期的磁碟陣列。
 
-![圖 2.6-1：RAID 管理頁面的 Cache 設定按鈕](assets/screenshots/AcroCube_Cache_Button_chinese.png)
+![圖 2.6-1：RAID 管理頁面的 Cache 設定按鈕](assets/screenshots/AcroCube_Cache_Button_chinese.jpg)
 
 ## 2. 檢查 NVMe Cache 設定對話框
 
@@ -42,7 +42,7 @@ source: index.md
 
 範例中共有三顆 NVMe 裝置，類型皆為 `none`，代表尚未指派讀取或寫入快取。
 
-![圖 2.6-2：尚未設定的 NVMe Cache 對話框](assets/screenshots/AcroCube_Cache_Before_Chinese.png)
+![圖 2.6-2：尚未設定的 NVMe Cache 對話框](assets/screenshots/AcroCube_Cache_Before_Chinese.jpg)
 
 ## 3. 選擇 NVMe 快取類型
 
@@ -54,13 +54,13 @@ source: index.md
 | `readCache`  | 將該 NVMe 裝置設定為讀取快取。至少需要 1 顆 NVMe 裝置；容量應依日常讀取工作負載與常用資料量規劃。           |
 | `writeCache` | 將該 NVMe 裝置設定為寫入快取。至少需要 1 顆 NVMe 裝置；正式環境建議使用 2 顆，以提高單顆裝置故障時的保護與可用性。 |
 
-![圖 2.6-3：選擇 NVMe 快取類型](assets/screenshots/AcroCube_Cache_Set_type_chinese.png)
+![圖 2.6-3：選擇 NVMe 快取類型](assets/screenshots/AcroCube_Cache_Set_type_chinese.jpg)
 
 設定時，應避免將所有 NVMe 裝置都指派為同一用途而忽略實際工作負載需求。讀取工作負載較大時，可增加讀取快取容量；寫入快取則應優先考量備援配置。若讀取快取裝置損壞，通常不會直接造成資料安全問題，但讀取效能可能下降；寫入快取裝置則建議採兩顆配置。
 
 範例中，前兩顆 NVMe 設為 `writeCache`，第三顆 NVMe 設為 `readCache`，符合兩顆寫入快取加一顆讀取快取的規劃方式。
 
-![圖 2.6-4：完成 NVMe 快取類型選擇](assets/screenshots/AcroCube_Cache_Finish_chinese.png)
+![圖 2.6-4：完成 NVMe 快取類型選擇](assets/screenshots/AcroCube_Cache_Finish_chinese.jpg)
 
 ## 4. 儲存快取設定
 

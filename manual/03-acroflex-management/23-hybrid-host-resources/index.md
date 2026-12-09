@@ -19,4 +19,4 @@ status: draft
 
 ## 素材對照
 
-- 主機資源畫面：`../06-hybrid-host-status/assets/screenshots/cube_resource_chinese.png`
+- 主機資源畫面：`../06-hybrid-host-status/assets/screenshots/cube_resource_chinese.jpg`

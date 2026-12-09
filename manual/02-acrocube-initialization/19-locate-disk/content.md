@@ -32,7 +32,7 @@ source: index.md
 
 下圖範例顯示上方磁碟列表中的各磁碟列皆有「定位」按鈕；例如要定位插槽 3 的磁碟，應先確認該列的插槽、狀態、容量與型號，再按該列最右側的「定位」。
 
-![圖 2.19-1：AcroCube 磁碟管理頁面的定位功能](assets/screenshots/AcroCube_Locate_Disk_Chinese.png)
+![圖 2.19-1：AcroCube 磁碟管理頁面的定位功能](assets/screenshots/AcroCube_Locate_Disk_Chinese.jpg)
 
 ## 前置條件
 

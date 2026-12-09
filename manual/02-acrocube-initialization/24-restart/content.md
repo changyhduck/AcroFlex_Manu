@@ -15,7 +15,7 @@ source: index.md
 
 重開機功能位於 AcroCube Client 右上角的電源圖示選單。點選電源圖示後，選單會顯示「關機」與「**重開機**」兩個項目。本節僅說明「重開機」功能。
 
-![圖 2.24-1：AcroCube Client 電源選單中的重開機功能](assets/screenshots/AcroCube_reboot_chinese.png)
+![圖 2.24-1：AcroCube Client 電源選單中的重開機功能](assets/screenshots/AcroCube_reboot_chinese.jpg)
 
 ## 前置條件
 
@@ -32,7 +32,7 @@ source: index.md
 3. 在選單中點選「**重開機**」。
 4. 系統會顯示「您是否現在要重新開機？」確認對話框。
 
-   ![圖 2.24-2：確認重新啟動 AcroCube 主機](assets/screenshots/AcroCube_reboot_confirm_chinese.png)
+   ![圖 2.24-2：確認重新啟動 AcroCube 主機](assets/screenshots/AcroCube_reboot_confirm_chinese.jpg)
 
 5. 再次確認重新開機目標與服務影響無誤後，按下「**好**」開始重新開機；若不確定或尚未完成前置作業，請按「取消」。
 6. 等待 AcroCube 主機完成關機與啟動流程。重新開機期間，管理介面會暫時無法連線；請勿強制中斷電源或重複發送重開機指令。

@@ -48,8 +48,8 @@ status: outline
 
 ## 素材對照
 
-- 前面板（12-bay）：`assets/images/AHC-F3000-12b-front.png`
-- 前面板（24-bay）：`assets/images/AHC-F3000-24b-front.png`
-- 後面板：`assets/images/AHC-F3000-Back.png`
+- 前面板（12-bay）：`assets/images/AHC-F3000-12b-front.jpg`
+- 前面板（24-bay）：`assets/images/AHC-F3000-24b-front.jpg`
+- 後面板：`assets/images/AHC-F3000-Back.jpg`
 - 圖片：`assets/images/`
 - 螢幕快照：`assets/screenshots/`

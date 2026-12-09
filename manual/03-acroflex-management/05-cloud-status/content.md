@@ -26,7 +26,7 @@ source: index.md
 4. 檢查主機列表與智慧工作站列表，核對裝置名稱、角色、連線及狀態。
 5. 查看下方的快取、授權、虛擬資源及 UPS 資訊卡片。
 
-![主機雲資訊頁面的混合主機、智慧工作站列表及授權與 UPS 資訊](assets/screenshots/infra_cloud_status_chinese.png)
+![主機雲資訊頁面的混合主機、智慧工作站列表及授權與 UPS 資訊](assets/screenshots/infra_cloud_status_chinese.jpg)
 
 圖 3.5-1　超融合主機雲狀態總覽。主機名稱、帳號名稱、資源數值與狀態均為示例，應以實際環境為準。
 
@@ -149,7 +149,7 @@ source: index.md
 
 在右側「超融合主機雲」標題旁點選「動作」，可展開主機雲層級的下拉選單。
 
-![主機雲動作選單中的重新啟動、關閉、移除及兩種韌體上傳入口](assets/screenshots/infra_cloud_status_act_chinese.png)
+![主機雲動作選單中的重新啟動、關閉、移除及兩種韌體上傳入口](assets/screenshots/infra_cloud_status_act_chinese.jpg)
 
 圖 3.5-2　主機雲的「動作」下拉選單。重新啟動、關閉與移除的操作範圍是主機雲，不是列表中單一主機。
 

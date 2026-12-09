@@ -36,7 +36,7 @@ source: index.md
 
 畫面右上角的「**重新整理**」可重新讀取磁碟狀態。範例下方的 NVMe 區域顯示 `NO NVMe Data`，表示此範例環境未偵測到可列出的 NVMe 磁碟；這不是錯誤訊息。若實際安裝了 NVMe 磁碟卻未顯示，請先確認硬體安裝與系統偵測狀態。
 
-![圖 2.4-1：磁碟管理頁面](assets/screenshots/1_AcroCube_Storage_Disk_Manager_Chinese.png)
+![圖 2.4-1：磁碟管理頁面](assets/screenshots/1_AcroCube_Storage_Disk_Manager_Chinese.jpg)
 
 ### 磁碟列表欄位說明
 
@@ -64,7 +64,7 @@ source: index.md
 
 請確認目前沒有需要保留的既有陣列後，再進行建立作業。
 
-![圖 2.4-2：尚未建立陣列的 RAID 管理頁面](assets/screenshots/2_AcroCube_Storage_RAID_Empty_Chinese.png)
+![圖 2.4-2：尚未建立陣列的 RAID 管理頁面](assets/screenshots/2_AcroCube_Storage_RAID_Empty_Chinese.jpg)
 
 ## 3. 開啟建立磁碟陣列對話框
 
@@ -75,13 +75,13 @@ source: index.md
 
 系統會依選擇的 RAID 級別顯示最低磁碟數量。在尚未選擇符合條件的磁碟前，「**確認後開始建立**」無法使用。
 
-![圖 2.4-3：建立磁碟陣列對話框](assets/screenshots/3_AcroCube_Storage_RAID_Create_1_Chinese.png)
+![圖 2.4-3：建立磁碟陣列對話框](assets/screenshots/3_AcroCube_Storage_RAID_Create_1_Chinese.jpg)
 
 ## 4. 選擇 RAID 級別
 
 開啟「RAID 級別」下拉選單後，可選擇 `Single Disk / JBOD`、`RAID 1`、`RAID 5`、`RAID 6` 或 `RAID 7`。請依資料保護需求、可接受的容量利用率與硬碟數量進行選擇。
 
-![圖 2.4-4：RAID 級別下拉選單](assets/screenshots/4_AcroCube_Storage_RAID_Select_RAID_Level_Chinese.png)
+![圖 2.4-4：RAID 級別下拉選單](assets/screenshots/4_AcroCube_Storage_RAID_Select_RAID_Level_Chinese.jpg)
 
 下表為規劃時的通用參考；實際可選項目、最低磁碟數量與可用容量仍以管理介面及核准的產品部署規格為準。
 
@@ -107,13 +107,13 @@ source: index.md
 
 確認無誤後，按下「**確認後開始建立**」。
 
-![圖 2.4-5：選擇 RAID 5 與成員磁碟](assets/screenshots/5_AcroCube_Storage_RAID_Select_Disks_Chinese.png)
+![圖 2.4-5：選擇 RAID 5 與成員磁碟](assets/screenshots/5_AcroCube_Storage_RAID_Select_Disks_Chinese.jpg)
 
 範例中的紅字提示指出，沒有被選擇的磁碟將自動成為熱備援磁碟。熱備援磁碟可在成員碟故障時提供後續替補使用；其容量必須大於或等於陣列內最小成員碟的容量。因此，若要保留某顆磁碟作熱備援，請不要在此步驟勾選它，並先確認其容量符合條件。
 
 送出建立要求後，系統會顯示「資料處理中，請稍候」。建立期間請等待作業完成，不要關閉管理頁面、重新啟動主機、拔除磁碟或變更相關儲存設定，以免中斷作業。
 
-![圖 2.4-6：正在建立磁碟陣列](assets/screenshots/6_AcroCube_Storage_RAID_Creating_Chinese.png)
+![圖 2.4-6：正在建立磁碟陣列](assets/screenshots/6_AcroCube_Storage_RAID_Creating_Chinese.jpg)
 
 ## 6. 確認磁碟陣列已建立
 
@@ -123,7 +123,7 @@ source: index.md
 
 此時頁面的「擴充」、「定位」、「硬碟資訊」與「刪除」等功能會依陣列狀態提供操作。建立後應先確認 RAID 級別、狀態與容量均符合規劃，再繼續建立或加入 AcroFlex 超融合系統。
 
-![圖 2.4-7：已建立完成的 RAID 5 磁碟陣列](assets/screenshots/7_AcroCube_Storage_RAID_Created_Chinese.png)
+![圖 2.4-7：已建立完成的 RAID 5 磁碟陣列](assets/screenshots/7_AcroCube_Storage_RAID_Created_Chinese.jpg)
 
 ### 磁碟陣列列表欄位說明
 
@@ -143,7 +143,7 @@ source: index.md
 
 下方 NVMe 清單會另外列出偵測到的 NVMe 裝置及其狀態。本範例中的 NVMe 裝置類型顯示為 `none`、狀態為 `NA`；請依實際硬體規劃判讀，並以儲存部署設計為準。
 
-![圖 2.4-8：建立陣列後的磁碟管理狀態](assets/screenshots/8_AcroCube_Storage_Disk_Manager_used_chinese.png)
+![圖 2.4-8：建立陣列後的磁碟管理狀態](assets/screenshots/8_AcroCube_Storage_Disk_Manager_used_chinese.jpg)
 
 ## 注意事項
 

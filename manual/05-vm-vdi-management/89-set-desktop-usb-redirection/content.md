@@ -24,7 +24,7 @@ source: index.md
 
 圖 5.89-1　範例雲桌面 `VD7961836674760` 的修改表單。「USB 重新導向數量」目前為 `0`，旁邊是「USB 模式 1」，下方是「USB 模式 2」。
 
-![雲桌面 USB 重新導向數量選單顯示 0 至 4](assets/screenshots/5.89-02-usb-count-options-20261202.png)
+![雲桌面 USB 重新導向數量選單顯示 0 至 4](assets/screenshots/5.89-02-usb-count-options-20261202.jpg)
 
 圖 5.89-2　在 Chrome 展開的完整數量選單，顯示 `0`、`1`、`2`、`3`、`4`。本圖只展開選單，沒有送出變更。
 

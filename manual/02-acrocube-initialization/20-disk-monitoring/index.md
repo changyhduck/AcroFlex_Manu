@@ -30,7 +30,7 @@ status: outline
 
 <!-- 列出監控停用可能造成的風險。 -->
 
-請先解釋AcroCube_disk_monitor_chinese.png的內容後，在開始操作。
+請先解釋AcroCube_disk_monitor_chinese.jpg的內容後，在開始操作。
 
 圖片建議放在解釋之下。
 

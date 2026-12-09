@@ -38,7 +38,7 @@ status: outline
 
 <!-- 列出服務中斷、版本相容性與復原注意事項。 -->
 
-請先解釋AcroCube_firmware_chinese.png的內容後，在開始操作。
+請先解釋AcroCube_firmware_chinese.jpg的內容後，在開始操作。
 
 圖片建議放在解釋之下。
 

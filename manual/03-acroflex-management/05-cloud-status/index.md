@@ -26,16 +26,16 @@ status: outline
 ## 說明內容
 
 - 說明本頁面的目的
-- 插入 infra_cloud_status_chinese.png圖片。
-- 請說明 infra_cloud_status_chinese.png 的內容。
+- 插入 infra_cloud_status_chinese.jpg圖片。
+- 請說明 infra_cloud_status_chinese.jpg 的內容。
   * VMS欄位=VMS服務執行在這台主機上。
   * 未同步物件=有尚未同步的資料，還沒有同步到另一台主機上。
   * 執行中的虛擬機器=目前在這台主機上運行的虛擬機器數量。
   * 智慧工作站=目前連接到主機上運行的智慧工作站數量。
   * 其他欄位請說明。
   * 在智慧工作站欄位中，擁有者表示這台智慧工作站的擁有者，綁定顯示該智慧工作站綁定執行的虛擬機器。該智慧工作站的擁有者和該虛擬機器的擁有者必須是同一個帳號。
-- 插入 infra_cloud_status_act_chinese.png圖片。
-- 請說明 infra_cloud_status_act_chinese.png 的內容。
+- 插入 infra_cloud_status_act_chinese.jpg圖片。
+- 請說明 infra_cloud_status_act_chinese.jpg 的內容。
   * 重新啟動主機雲＝將主機雲中的所有主機進行重新啟動。詳細前置檢查、執行步驟及結果確認請參閱第 3.25 節。
   * 關閉主機雲＝將主機雲中的所有主機進行關閉。詳細前置檢查、執行步驟及結果確認請參閱第 3.26 節。
   * 移除主機雲＝移除主機雲及相關叢集設定。移除範圍、資料保留、復原條件與執行步驟請參閱第 3.27 節；尚未確認的產品行為不得視為可復原保證。

@@ -23,11 +23,11 @@ source: index.md
 
 在裝置樹狀目錄選取目標主機後，可由該主機旁的「…」開啟操作選單；右側主機頁面標題旁也有「動作」選單。下圖分別展示這兩個入口。選單中的「定位」是本節使用的功能；其餘選項屬於不同操作，不在本節執行。
 
-![基礎架構樹狀目錄中選取 AcroFlex-8818，並開啟主機旁的操作選單；「定位」項目以紅框標示](assets/screenshots/locate_1_chinese.png)
+![基礎架構樹狀目錄中選取 AcroFlex-8818，並開啟主機旁的操作選單；「定位」項目以紅框標示](assets/screenshots/locate_1_chinese.jpg)
 
 圖 3.9-1　由裝置樹狀目錄中目標主機旁的「…」開啟操作選單；範例主機為 AcroFlex-8818 (VMS)。
 
-![AcroFlex-8818 主機頁面標題旁的「動作」選單，並以紅框標示「定位」項目](assets/screenshots/locate_2_chinese.png)
+![AcroFlex-8818 主機頁面標題旁的「動作」選單，並以紅框標示「定位」項目](assets/screenshots/locate_2_chinese.jpg)
 
 圖 3.9-2　由主機頁面標題旁的「動作」選單選取「定位」。
 

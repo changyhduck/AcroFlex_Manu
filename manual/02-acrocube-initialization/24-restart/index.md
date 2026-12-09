@@ -23,10 +23,10 @@ status: outline
 
 1. 點選“重開機”按鈕。會跳出讓您確認的對話框。
 
-   圖片AcroCube_reboot_chinese.png放這。
+   圖片AcroCube_reboot_chinese.jpg放這。
 2. 在對話框內點選“好”按鈕。
 
-   圖片AcroCube_reboot_confirm_chinese.png放這。
+   圖片AcroCube_reboot_confirm_chinese.jpg放這。
 3. AcroCube超融合主機將會重新啟動。
 
 ## 注意事項與限制

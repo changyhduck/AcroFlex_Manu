@@ -33,11 +33,11 @@ source: index.md
 
 圖 5.90-1　範例雲桌面的「USB 模式 1」為 `USB 3.0 (Nec)`，「USB 模式 2」為「不適用」；左側另有重新導向數量欄位。
 
-![雲桌面 USB 模式 1 的完整控制器選單](assets/screenshots/5.90-02-usb-mode1-options-20261202.png)
+![雲桌面 USB 模式 1 的完整控制器選單](assets/screenshots/5.90-02-usb-mode1-options-20261202.jpg)
 
 圖 5.90-2　「USB 模式 1」展開後，完整列出 USB 3.0、USB 2.0 與 USB 1.0 控制器；目前選取 `USB 3.0 (Nec)`。
 
-![雲桌面 USB 模式 2 的完整控制器選單](assets/screenshots/5.90-03-usb-mode2-options-20261202.png)
+![雲桌面 USB 模式 2 的完整控制器選單](assets/screenshots/5.90-03-usb-mode2-options-20261202.jpg)
 
 圖 5.90-3　「USB 模式 2」在相同控制器選項之外，多了「不適用」；本例維持「不適用」。兩張選單圖均未送出設定變更。
 

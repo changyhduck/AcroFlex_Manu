@@ -16,7 +16,7 @@ source: index.md
 3. 選取「主機資源」頁籤。
 4. 記錄主機名稱與檢視時間，再判讀各資源區塊。
 
-![混合主機資源頁面，顯示 CPU 使用率、網路流量、記憶體使用率及 GPU 資源分配量](../06-hybrid-host-status/assets/screenshots/cube_resource_chinese.png)
+![混合主機資源頁面，顯示 CPU 使用率、網路流量、記憶體使用率及 GPU 資源分配量](../06-hybrid-host-status/assets/screenshots/cube_resource_chinese.jpg)
 
 圖 3.23-1　混合主機資源頁面範例。CPU、流量、記憶體及 GPU 數值會隨系統負載改變；圖中數值不是固定規格。
 

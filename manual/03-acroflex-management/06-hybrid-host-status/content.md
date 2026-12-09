@@ -31,7 +31,7 @@ source: index.md
 
 主機資訊頁面將警示、主機基本資料、CPU、記憶體及網路卡資訊分區顯示。
 
-![混合主機資訊頁面，包含警示、主機基本資料、CPU、記憶體與網路卡資訊](assets/screenshots/cube_info_chinese.png)
+![混合主機資訊頁面，包含警示、主機基本資料、CPU、記憶體與網路卡資訊](assets/screenshots/cube_info_chinese.jpg)
 
 圖 3.6-1　混合主機資訊頁面範例。主機名稱、IP 位址、硬體規格及網路卡資料為截圖中的公開範例，實際值依部署環境而異。
 
@@ -57,7 +57,7 @@ source: index.md
 
 「主機資源」頁面將 CPU 使用率、網路流量、記憶體使用率及 GPU 資源分區呈現。
 
-![超融合混合主機資源頁面，顯示 CPU 使用率、網路流量、記憶體與 GPU 資源摘要](assets/screenshots/cube_resource_chinese.png)
+![超融合混合主機資源頁面，顯示 CPU 使用率、網路流量、記憶體與 GPU 資源摘要](assets/screenshots/cube_resource_chinese.jpg)
 
 圖 3.6-2　主機資源頁面範例。CPU、流量與記憶體數值會隨系統負載變化，不是固定規格或效能保證。
 
@@ -79,7 +79,7 @@ source: index.md
 
 此頁面依網路群組顯示實體網路卡指派、聚合模式及虛擬交換器資料。截圖中的 IP、閘道及 DNS 為可公開的設定範例，不應直接套用至其他環境。
 
-![混合主機虛擬交換器資訊，顯示網路群組、已指派與可指派網卡、聚合模式及虛擬交換器欄位](assets/screenshots/cube_vswitch_chinese.png)
+![混合主機虛擬交換器資訊，顯示網路群組、已指派與可指派網卡、聚合模式及虛擬交換器欄位](assets/screenshots/cube_vswitch_chinese.jpg)
 
 圖 3.6-3　主機虛擬交換器資訊範例。IP 位址、閘道、DNS、VLAN ID 與網卡指派均應依實際網路規劃設定。
 
@@ -114,7 +114,7 @@ source: index.md
 
 「Volume 資源」頁面可檢視 RAID、磁碟及 NVMe 裝置資訊。依本節綱要，NVMe 裝置作為磁碟陣列快取使用，因此此區也用於查看相關快取裝置狀態。請以畫面所選主機為對象閱讀；本節只判讀狀態，不執行定位、重建、移除或其他儲存操作。
 
-![Volume 資源頁面，顯示 RAID 狀態、HDD 清單與 NVMe 裝置資訊](assets/screenshots/cube_volume_chinese.png)
+![Volume 資源頁面，顯示 RAID 狀態、HDD 清單與 NVMe 裝置資訊](assets/screenshots/cube_volume_chinese.jpg)
 
 圖 3.6-4　Volume 資源頁面範例。磁碟型號、序號、容量與狀態均依實際設備而異，不應單憑截圖作為採購或維修規格依據。
 
@@ -143,7 +143,7 @@ source: index.md
 
 「雲主機資訊」頁面列出執行於該主機的雲主機／虛擬機器。截圖中的帳號及雲主機名稱是公開範例；實際環境應以管理介面所顯示的資料為準。
 
-![雲主機資訊清單，顯示擁有者、雲主機名稱、狀態、連線狀態及其他欄位](assets/screenshots/cube_vminfo_chinese.png)
+![雲主機資訊清單，顯示擁有者、雲主機名稱、狀態、連線狀態及其他欄位](assets/screenshots/cube_vminfo_chinese.jpg)
 
 圖 3.6-5　雲主機資訊清單範例。連線狀態與電源狀態是不同欄位，應分別判讀。
 
@@ -164,7 +164,7 @@ source: index.md
 
 「智慧工作站連線」頁面包含已連線智慧工作站清單，以及同步數量上限、外部通訊頻道與外部快取頻道等資訊。
 
-![智慧工作站連線頁面，顯示工作站清單、同步設定與外部通訊及快取頻道](assets/screenshots/cube_idvinfo_chinese.png)
+![智慧工作站連線頁面，顯示工作站清單、同步設定與外部通訊及快取頻道](assets/screenshots/cube_idvinfo_chinese.jpg)
 
 圖 3.6-6　智慧工作站連線頁面範例。工作站名稱、擁有者及頻道設定為截圖中的公開範例。
 
@@ -209,7 +209,7 @@ source: index.md
 
 「外部 IP 設定」頁面用於設定外部 AcroViewer 透過 Spice Protocol 連線至此主機上虛擬機器時使用的對外位址及埠號範圍。以下截圖中的外部 IP 為公開範例，實際設定應依部署的防火牆及網路規劃核對。
 
-![外部 IP 設定頁面，顯示外部位址、起始埠號、埠號個數及既有設定清單](assets/screenshots/cube_external_ip_chinese.png)
+![外部 IP 設定頁面，顯示外部位址、起始埠號、埠號個數及既有設定清單](assets/screenshots/cube_external_ip_chinese.jpg)
 
 圖 3.6-7　外部 IP 與埠號範圍設定範例。請勿將截圖中的位址與埠號直接套用到其他環境。
 
@@ -235,7 +235,7 @@ source: index.md
 
 ### 一般模式
 
-![一般模式下混合主機的動作選單](assets/screenshots/cube_normal_chinese.png)
+![一般模式下混合主機的動作選單](assets/screenshots/cube_normal_chinese.jpg)
 
 圖 3.6-8　一般模式下的「動作」選單範例；灰色項目代表此畫面中不可操作。
 
@@ -273,7 +273,7 @@ source: index.md
 
 ### 維護模式
 
-![維護模式下混合主機的動作選單](assets/screenshots/cube_maintance_chinese.png)
+![維護模式下混合主機的動作選單](assets/screenshots/cube_maintance_chinese.jpg)
 
 圖 3.6-9　維護模式下的「動作」選單範例；灰色項目代表此畫面中不可操作。
 
