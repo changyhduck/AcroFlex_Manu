@@ -2007,7 +2007,7 @@ const chapters = [
 <ul><li>來源清單沒有顯示作業系統版本、逐顆磁碟映射、分割區或韌體資訊；不能僅由目的表單預選的 <code>Microsoft Windows 10</code>、<code>Q35</code> 或 <code>UEFI</code> 判定來源設定相符。</li><li>來源清單顯示 8192 MB 記憶體與 3 顆 SSD，目的摘要顯示 2048 MB 記憶體與一顆 932 GB 的 <code>hda</code> 開機磁碟。畫面未提供形成差異的轉換設定，不能推定來源每顆磁碟與目的磁碟的一對一關係。</li><li>背景工作成功表示 AcroFlex 已完成這次轉移工作；客體作業系統開機、資料一致性與應用服務仍須依現場驗收清單另外確認。</li></ul>`
   },
   // END generated chapter 5.108
-  { id: "6", number: "6.", title: "雲主機和雲桌面備份", level: 1, keywords: "備份 快照 雲主機 使用者磁碟 雲桌面 VM VDI", lead: "說明雲主機與使用者磁碟的快照及復原、排程快照管理與備份連線設定。", body: `<h2>章節導覽</h2>
+  { id: "6", number: "6.", title: "快照、備份和還原", level: 1, keywords: "備份 快照 雲主機 使用者磁碟 雲桌面 VM VDI", lead: "說明雲主機與使用者磁碟的快照及復原、排程快照管理與備份連線設定。", body: `<h2>章節導覽</h2>
 <h3>雲主機快照</h3><p>認識雲主機快照模式，學習拍攝、查看、修改、刪除、掛載檢視及復原快照。</p>
 <ul class="chapter-directory" data-start="1"></ul>
 <h3>使用者磁碟快照</h3><p>辨識使用者私有磁碟與快照範圍，學習拍攝、查閱列表、調整保留期限、修改描述、刪除及復原快照。</p>
@@ -3134,6 +3134,7 @@ const search = document.querySelector("#chapter-search");
 const searchStatus = document.querySelector("#search-status");
 const searchResults = document.querySelector("#search-results");
 const chapterGroups = new Map();
+const hiddenNavigationChapters = (nav.dataset.hiddenChapters || "").split(/\s+/);
 const topLevelChapters = chapters.filter((chapter) => chapter.level === 1);
 const chapterChildren = new Map(topLevelChapters.map(({ id }) => [
   id,
@@ -3350,6 +3351,8 @@ function createChapterButton(chapter) {
 }
 
 topLevelChapters.forEach((chapter) => {
+  if (hiddenNavigationChapters.includes(chapter.id)) return;
+
   const group = document.createElement("section");
   group.className = "chapter-group";
   const header = document.createElement("div");
