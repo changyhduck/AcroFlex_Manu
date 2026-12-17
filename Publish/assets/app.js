@@ -3201,6 +3201,13 @@ const content = document.querySelector("#manual-content");
 const search = document.querySelector("#chapter-search");
 const searchStatus = document.querySelector("#search-status");
 const searchResults = document.querySelector("#search-results");
+const contentSearchForm = document.querySelector("#content-search-form");
+const contentSearchInput = document.querySelector("#content-search-input");
+const contentSearchStatus = document.querySelector("#content-search-status");
+const previousContentMatch = document.querySelector("#content-search-prev");
+const nextContentMatch = document.querySelector("#content-search-next");
+let contentMatches = [];
+let activeContentMatch = -1;
 const chapterGroups = new Map();
 const hiddenNavigationChapters = (nav.dataset.hiddenChapters || "").split(/\s+/);
 const topLevelChapters = chapters.filter((chapter) => chapter.level === 1);
@@ -3214,6 +3221,92 @@ const additionalSearchText = {
 
 function normalizeSearchText(value) {
   return value.replace(/\s+/g, " ").trim().toLowerCase();
+}
+
+function contentSearchPassages() {
+  const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+  const passages = [];
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    const parent = node.parentElement;
+    if (!node.length || parent.closest("[hidden], script, style")) continue;
+    const block = parent.closest("p, li, h1, h2, h3, h4, h5, h6, th, td, figcaption, dt, dd, pre, blockquote, div, section") || content;
+    if (passages.at(-1)?.block !== block) passages.push({ block, nodes: [] });
+    passages.at(-1).nodes.push(node);
+  }
+  return passages;
+}
+
+function highlightContentPassage(nodes, pattern) {
+  const text = nodes.map((node) => node.data).join("");
+  const ranges = [...text.matchAll(pattern)].map((match) => [match.index, match.index + match[0].length]);
+  if (!ranges.length) return [];
+  const highlights = [];
+  let offset = 0;
+  for (const node of nodes) {
+    const endOffset = offset + node.length;
+    const marks = [];
+    // Mark from right to left so offsets stay valid within each original text node.
+    for (const [start, end] of ranges.filter(([start, end]) => start < endOffset && end > offset).reverse()) {
+      const localEnd = Math.min(node.length, end - offset);
+      if (localEnd < node.length) node.splitText(localEnd);
+      const match = node.splitText(Math.max(0, start - offset));
+      const mark = document.createElement("mark");
+      mark.className = "content-search-hit";
+      match.replaceWith(mark);
+      mark.append(match);
+      marks.unshift(mark);
+    }
+    highlights.push(...marks);
+    offset = endOffset;
+  }
+  return highlights;
+}
+
+function showContentMatch(index) {
+  contentMatches[activeContentMatch]?.forEach((mark) => mark.classList.remove("is-current"));
+  activeContentMatch = index;
+  const highlights = contentMatches[index];
+  highlights.forEach((mark) => mark.classList.add("is-current"));
+  contentSearchStatus.textContent = `${index + 1} / ${contentMatches.length} 段`;
+  highlights[0].scrollIntoView({ block: "center", inline: "nearest" });
+}
+
+function moveContentMatch(direction) {
+  const count = contentMatches.length;
+  if (!count) return;
+  const index = activeContentMatch < 0
+    ? (direction < 0 ? count - 1 : 0)
+    : (activeContentMatch + direction + count) % count;
+  showContentMatch(index);
+}
+
+function refreshContentSearch(scrollToMatch = false) {
+  const parents = new Set();
+  for (const marks of contentMatches) {
+    for (const mark of marks) {
+      parents.add(mark.parentNode);
+      mark.replaceWith(...mark.childNodes);
+    }
+  }
+  parents.forEach((parent) => parent?.normalize());
+  activeContentMatch = -1;
+  const query = contentSearchInput.value.trim();
+  const matchesByBlock = new Map();
+  if (query) {
+    const keywords = query.split(/\s+/).map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    const pattern = new RegExp(keywords.join("\\s+"), "giu");
+    for (const { block, nodes } of contentSearchPassages()) {
+      const highlights = highlightContentPassage(nodes, pattern);
+      if (!highlights.length) continue;
+      if (!matchesByBlock.has(block)) matchesByBlock.set(block, []);
+      matchesByBlock.get(block).push(...highlights);
+    }
+  }
+  contentMatches = [...matchesByBlock.values()];
+  previousContentMatch.disabled = nextContentMatch.disabled = !contentMatches.length;
+  contentSearchStatus.textContent = contentMatches.length ? `共 ${contentMatches.length} 段` : (query ? "沒有符合段落" : "");
+  if (scrollToMatch) moveContentMatch(1);
 }
 
 function createChapterSearchIndex(chapter) {
@@ -3255,12 +3348,32 @@ function findSearchMatches(query) {
     .map((section) => ({ chapter, section, snippet: makeSearchSnippet(section.text, query) })));
 }
 
+function openSearchResult({ chapter, section }, { focusContent = true } = {}) {
+  contentSearchInput.value = search.value.trim();
+  selectChapter(chapter.id, { scrollToStart: false, focusContent });
+
+  const headings = [...content.querySelectorAll(":scope > h2")];
+  const headingIndex = section.title === "章節概述" ? -1 : headings.findIndex((heading) => heading.textContent.trim() === section.title);
+  const heading = headings[headingIndex];
+  const nextHeading = headings[headingIndex + 1];
+  const matchIndex = contentMatches.findIndex(([mark]) =>
+    (!heading || (heading.compareDocumentPosition(mark) & Node.DOCUMENT_POSITION_FOLLOWING))
+    && (!nextHeading || (mark.compareDocumentPosition(nextHeading) & Node.DOCUMENT_POSITION_FOLLOWING)));
+
+  if (matchIndex >= 0) {
+    showContentMatch(matchIndex);
+  } else {
+    (heading || content).scrollIntoView({ block: "start" });
+  }
+}
+
 function renderSearchResults(matches, query) {
   searchResults.replaceChildren();
   searchResults.hidden = !query;
   if (!query) return;
 
-  matches.slice(0, 30).forEach(({ chapter, section, snippet }) => {
+  matches.slice(0, 30).forEach((match) => {
+    const { chapter, section, snippet } = match;
     const result = document.createElement("button");
     result.type = "button";
     result.className = "search-result";
@@ -3277,37 +3390,8 @@ function renderSearchResults(matches, query) {
     const preview = document.createElement("small");
     preview.textContent = snippet;
     result.append(title, location, preview);
-    result.addEventListener("click", () => selectChapter(chapter.id, { sectionTitle: section.title, query }));
+    result.addEventListener("click", () => openSearchResult(match));
     searchResults.append(result);
-  });
-}
-
-function highlightMatches(query) {
-  if (!query) return;
-  const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
-  const textNodes = [];
-  while (walker.nextNode()) {
-    const node = walker.currentNode;
-    if (node.parentElement && !["MARK", "SCRIPT", "STYLE"].includes(node.parentElement.tagName)) textNodes.push(node);
-  }
-  textNodes.forEach((node) => {
-    const text = node.nodeValue;
-    const normalized = text.toLowerCase();
-    if (!normalized.includes(query)) return;
-    const fragment = document.createDocumentFragment();
-    let cursor = 0;
-    let matchAt = normalized.indexOf(query, cursor);
-    while (matchAt >= 0) {
-      fragment.append(text.slice(cursor, matchAt));
-      const mark = document.createElement("mark");
-      mark.className = "search-highlight";
-      mark.textContent = text.slice(matchAt, matchAt + query.length);
-      fragment.append(mark);
-      cursor = matchAt + query.length;
-      matchAt = normalized.indexOf(query, cursor);
-    }
-    fragment.append(text.slice(cursor));
-    node.replaceWith(fragment);
   });
 }
 
@@ -3348,7 +3432,7 @@ function renderChapterDirectory(chapter) {
   });
 }
 
-function renderContent(chapter, sectionTitle, query) {
+function renderContent(chapter) {
   document.title = `${chapter.number} ${chapter.title}｜AcroFlex 使用手冊`;
   const parentChapter = chapter.number.split(".")[0];
   content.innerHTML = `<p class="eyebrow">章節 ${chapter.number}</p><h1 class="chapter-heading"><span class="chapter-number" aria-hidden="true">${chapter.number}</span><span class="chapter-title">${chapter.title}</span></h1><p class="lead">${chapter.lead}</p><div class="metadata"><span class="tag">AcroFlex 使用手冊</span>${chapter.level === 2 ? `<span class="tag">第 ${parentChapter} 章子章節</span>` : '<span class="tag">第一層章節</span>'}</div>${chapter.body}`;
@@ -3368,16 +3452,11 @@ function renderContent(chapter, sectionTitle, query) {
     createdRaidFigure.insertAdjacentHTML("afterend", `<h3>磁碟陣列列表欄位說明</h3><table class="feature-table"><thead><tr><th scope="col">欄位</th><th scope="col">說明</th></tr></thead><tbody><tr><td>RAID ID</td><td>磁碟陣列的識別編號；後續查看、定位、擴充或維護時，可用此編號辨識目標陣列。</td></tr><tr><td>RAID 級別</td><td>顯示陣列所使用的 RAID 保護方式，例如 <code>RAID 5</code>；應與建置規劃相符。</td></tr><tr><td>已使用空間</td><td>顯示目前已由陣列使用的容量。新建立、尚未投入使用的陣列通常顯示為 <code>0.00 GB</code>。</td></tr><tr><td>總容量</td><td>顯示建立後可供使用的陣列容量，會受成員碟容量、RAID 級別與系統容量換算方式影響。</td></tr><tr><td>狀態</td><td>顯示磁碟陣列目前狀態；<code>Ready</code> 表示陣列已建立完成並可供後續部署流程使用。</td></tr></tbody></table>`);
   }
   renderChapterDirectory(chapter);
-  highlightMatches(query);
   document.querySelectorAll(".chapter-button").forEach((button) => button.classList.toggle("is-active", button.dataset.id === chapter.id));
   history.replaceState(null, "", `#${chapter.id}`);
-  if (sectionTitle && sectionTitle !== "章節概述") {
-    const targetHeading = [...content.querySelectorAll("h2")].find((heading) => heading.textContent === sectionTitle);
-    if (targetHeading) targetHeading.scrollIntoView({ behavior: "smooth", block: "start" });
-  }
 }
 
-function selectChapter(id, { sectionTitle, query, scrollToStart = true } = {}) {
+function selectChapter(id, { scrollToStart = true, focusContent = true } = {}) {
   const chapter = chapters.find((item) => item.id === id) || chapters[0];
   const parentId = chapter.level === 1 ? chapter.id : chapter.id.split(".")[0];
   const parentGroup = chapterGroups.get(parentId);
@@ -3385,9 +3464,10 @@ function selectChapter(id, { sectionTitle, query, scrollToStart = true } = {}) {
     parentGroup.content.hidden = false;
     parentGroup.toggle.setAttribute("aria-expanded", "true");
   }
-  renderContent(chapter, sectionTitle, query);
-  content.focus({ preventScroll: true });
-  if (scrollToStart && (!sectionTitle || sectionTitle === "章節概述")) {
+  renderContent(chapter);
+  refreshContentSearch();
+  if (focusContent) content.focus({ preventScroll: true });
+  if (scrollToStart) {
     content.scrollIntoView({ block: "start" });
   }
 }
@@ -3434,7 +3514,23 @@ topLevelChapters.forEach((chapter) => {
   chapterGroups.set(chapter.id, { content: children, toggle, group });
 });
 
-search.addEventListener("input", () => {
+contentSearchForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  moveContentMatch(1);
+});
+previousContentMatch.addEventListener("click", () => moveContentMatch(-1));
+contentSearchInput.addEventListener("input", (event) => {
+  if (!event.isComposing) refreshContentSearch(true);
+});
+contentSearchInput.addEventListener("compositionend", () => refreshContentSearch(true));
+contentSearchInput.addEventListener("keydown", (event) => {
+  if (event.key === "Enter" && event.shiftKey && !event.isComposing) {
+    event.preventDefault();
+    moveContentMatch(-1);
+  }
+});
+
+function updateChapterSearch() {
   const query = normalizeSearchText(search.value);
   const matches = query ? findSearchMatches(query) : [];
   const matchingChapterIds = new Set(matches.map(({ chapter }) => chapter.id));
@@ -3455,7 +3551,13 @@ search.addEventListener("input", () => {
   });
   renderSearchResults(matches, query);
   searchStatus.textContent = query ? `找到 ${matches.length} 個相關段落，分布於 ${matchingChapterIds.size} 個章節` : "";
+  if (matches.length) openSearchResult(matches[0], { focusContent: false });
+}
+
+search.addEventListener("input", (event) => {
+  if (!event.isComposing) updateChapterSearch();
 });
+search.addEventListener("compositionend", updateChapterSearch);
 
 window.addEventListener("hashchange", () => {
   const chapterId = location.hash.slice(1);
