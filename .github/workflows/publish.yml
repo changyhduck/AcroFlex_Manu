@@ -1,0 +1,23 @@
+name: Verify manual release
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Rebuild the standalone site and document center index
+        run: |
+          python3 scripts/build_publish.py --browser google-chrome
+          git diff --exit-code --stat -- Publish
+          test -z "$(git ls-files --others --exclude-standard -- Publish)"

@@ -1,7 +1,16 @@
 {
   "schemaVersion": 1,
   "source": "AcroFlex_Manu/Publish",
-  "sourceSha256": "66a14c543583ec42835e7e0029a6255688baaae9ac500502bcb3050a54464a3e",
+  "sourceSha256": "d1d96d204b351b8a9f527e6a8bb6c8f2c2011d440c3aa84f6e4386b7ff96dc3e",
+  "readerVersion": "1.0.0",
+  "capabilities": [
+    "global-search",
+    "chapter-search",
+    "search-highlight",
+    "match-navigation",
+    "search-linking",
+    "chapter-navigation"
+  ],
   "chapters": [
     {
       "id": "1",

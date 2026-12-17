@@ -1,2 +1,6 @@
 # The Publish manifest hashes the exact release bytes.
 Publish/** -text
+# Source files copied into Publish must also be stable on Windows.
+/assets/*.js text eol=lf
+/assets/*.css text eol=lf
+/index.html text eol=lf

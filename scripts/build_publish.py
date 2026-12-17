@@ -38,6 +38,13 @@ def release_index():
     value, count = tag.subn(lambda m: m[0][:-1] + b' data-hidden-chapters="9">', source)
     if count != 1:
         raise ValueError("Expected one chapter navigation element in index.html")
+    # Invalidate each cached reader asset whenever its actual release bytes change.
+    for filename in ("assets/reader-core.js", "assets/app.js", "assets/styles.css"):
+        fingerprint = hashlib.sha256((ROOT / filename).read_bytes()).hexdigest()[:12]
+        asset = filename.encode()
+        value, count = re.subn(re.escape(asset) + rb'(?:\?[^"]*)?"', asset + b'?v=' + fingerprint.encode() + b'"', value)
+        if count != 1:
+            raise ValueError(f"Expected one reference to {filename} in index.html")
     return value
 
 
@@ -60,7 +67,8 @@ def render(index, browser, scratch):
 
 def build(browser, scratch, manifest_only):
     index = release_index()
-    chapters = render(index, browser, scratch)
+    reader = render(index, browser, scratch)
+    chapters = reader["chapters"]
     ids = {item["id"] for item in chapters}
     parents = {item["id"] for item in chapters if item["level"] == 1}
     if not parents or len(ids) != len(chapters):
@@ -87,7 +95,7 @@ def build(browser, scratch, manifest_only):
         source = stage / path if (stage / path).is_file() else PUBLISH / path
         digest.update(path.as_posix().encode() + b"\0" + source.read_bytes() + b"\0")
     manifest = dict(schemaVersion=1, source="AcroFlex_Manu/Publish",
-                    sourceSha256=digest.hexdigest(), chapters=chapters)
+                    sourceSha256=digest.hexdigest(), **reader)
     (stage / MANIFEST).write_bytes((json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode())
     if manifest_only:
         for path in paths:
