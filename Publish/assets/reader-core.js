@@ -143,6 +143,7 @@ const AcroFlexReader = (() => {
     const { signal } = controller;
     let contentMatches = [];
     let activeContentMatch = -1;
+    let hasLinkedQuery = false;
 
     function showContentMatch(index) {
       contentMatches[activeContentMatch]?.forEach((mark) => mark.classList.remove("is-current"));
@@ -194,8 +195,18 @@ const AcroFlexReader = (() => {
       status.textContent = query ? formatStatus(0, contentMatches.length) : "";
     }
 
+    function clearLinkedQuery() {
+      if (!hasLinkedQuery) return;
+      input.value = "";
+      hasLinkedQuery = false;
+      refresh();
+    }
+
     function open(chapter, sectionId, query) {
-      if (query !== undefined) input.value = query.trim();
+      if (query !== undefined) {
+        input.value = query.trim();
+        hasLinkedQuery = Boolean(input.value);
+      }
       refresh();
       if (!sectionId) return false;
       const sectionIndex = chapter.sections.findIndex((section) => section.id === sectionId);
@@ -220,6 +231,7 @@ const AcroFlexReader = (() => {
 
     function searchInput(event) {
       if (event.isComposing) return;
+      hasLinkedQuery = false;
       refresh();
       moveContentMatch(1);
     }
@@ -240,6 +252,7 @@ const AcroFlexReader = (() => {
 
     return {
       open,
+      clearLinkedQuery,
       dispose() {
         controller.abort();
         clear();

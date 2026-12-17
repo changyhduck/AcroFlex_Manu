@@ -3379,7 +3379,11 @@ function updateChapterSearch() {
   });
   renderSearchResults(results, query);
   searchStatus.textContent = query ? `找到 ${total} 個相關段落，分布於 ${chapterCount} 個章節` : "";
-  if (results.length) openSearchResult(results[0], { focusContent: false });
+  if (results.length) {
+    openSearchResult(results[0], { focusContent: false });
+  } else if (!query) {
+    chapterSearch.clearLinkedQuery();
+  }
 }
 
 search.addEventListener("input", (event) => {
